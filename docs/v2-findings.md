@@ -35,7 +35,10 @@ So poidh.xyz numbering covers v2 and v3 only. Interim-contract bounties have **n
   - [`0x2a7da55c…`](https://arbiscan.io/tx/0x2a7da55ca55d98a099cffd6daab85b7295afec68ebae532502689602414a84ce), 2026-04-21
 
   Neither claim was accepted, no ETH moved, and there were no other 2026 events.
-- **Base `0xb502…`**: *pending the full-year Tenderly log scan.*
+- **Base `0xb502…`**: 11 logs in 2026, found by the full-year Tenderly scan (blocks 40,218,127 → 69,674,912, 1,000-block windows):
+  - 4 `BountyCreated`, all 2026-04-01 → 04-03: v2 bounty ids **986, 987, 988, 989**. These are exactly the four v2 ids that collide with the Base frontend offset (986), so poidh.xyz can't link to them. 0.002, 0.0044, 0.0044 and 0.001 Ξ. 986, 987 and 988 were cancelled the same day ([`0x81573309…`](https://basescan.org/tx/0x81573309baa0f8734f9760fb84fa7c0a9e68f0fb128a896d65a449beefb17de6), [`0x6b35f417…`](https://basescan.org/tx/0x6b35f417dbe02e68fa10f50f0731dc14317b2216affc1ef73a5b48eb98a5a063), [`0x1d5ec921…`](https://basescan.org/tx/0x1d5ec921197ae93d12bbfcfae5dcdf215283ed38203019f96411b84eff700cd9)).
+  - 3 `ClaimCreated` (claims 5317, 5318 on 2026-04-21; 5319 on 2026-07-22).
+  - 1 `ClaimAccepted` on v2 bounty 450, in the same tx as claim 5319: [`0xa5f6a492…`](https://basescan.org/tx/0xa5f6a49223b7c46d7b383307d16cdb76cf3acaa24b92532927025b564c202a38) (2026-07-22).
 
   > **Correction.** The first version of this document said Base v2 had "no bounties or claims created in 2026". That came from comparing counters at block 52,376,595, which I had taken to be the first 2026 block. That block is actually from 2026-10-09: my first binary search assumed 2-second Base blocks and stopped at its lower bound. So that comparison only covered Oct 9 onward. The correct first 2026 block is 40,218,127, and the full-year log scan replaces the earlier claim.
 
@@ -46,10 +49,17 @@ So poidh.xyz numbering covers v2 and v3 only. Interim-contract bounties have **n
   - 14 claims
   - 3 `ClaimAccepted`, with 0.00378 Ξ paid out after fees
   - 3 `Withdrawal`
-- **Base**: *pending the full-year Tenderly log scan (see the correction above).*
+- **Base**: 154 logs, all between 2026-01-14 19:09 and 2026-01-21 08:37 UTC (first: [`0x961d92b8…`](https://basescan.org/tx/0x961d92b89a8a94edfac48210e01e1b5ae2609221222c226cdef777b9be954708), "First v3 bounty?"):
+  - 8 bounties (several titled "test" or "V3 Staging Test", all 0.001–0.00155 Ξ), 4 cancelled
+  - 121 claims, 4 `ClaimAccepted` (0.01092 Ξ paid out after fees)
+  - 5 `BountyJoined`, 6 `Withdrawal`, 1 voting round with 4 votes
 
 ### When v3 started
 
 - **Arbitrum:** the first v3 event is a `BountyCreated` at 2026-01-20 19:37 UTC.
 - **Mainnet:** the first v3 event is a `BountyCreated` at 2026-05-14 05:16 UTC.
-- **Base:** pending the full-year scan.
+- **Base:** the first v3 event is a `BountyCreated` at 2026-01-20 17:32 UTC, block 41,070,501 ([`0x820316aa…`](https://basescan.org/tx/0x820316aaa715e7f89bcc6f2e3c03c04fd166bc63f7040b62f6b442874562ac75)).
+
+### Decision
+
+Only v3 counts (see /method). The v2 and interim 2026 activity above is listed on /method with tx links but is not in any wrap or total. `data/legacy.json` is regenerated on every snapshot.

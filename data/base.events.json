@@ -4,10 +4,10 @@
  "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
  "source": "rpc:base.gateway.tenderly.co",
  "fromBlock": 40218127,
- "lastBlock": 69724006,
- "lastBlockTs": 1797135176,
+ "lastBlock": 69726613,
+ "lastBlockTs": 1797135698,
  "complete": false,
- "updatedAt": "2026-12-13T04:13:10.014Z",
+ "updatedAt": "2026-12-13T04:21:50.898Z",
  "events": [
   {
    "chain": "base",
@@ -143054,6 +143054,25 @@
     "imageUri": "https://pbs.twimg.com/media/HZZBBYMakAAN0Fc?format=jpg&name=large",
     "round": "0"
    }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69725173,
+   "logIndex": 35,
+   "tx": "0xa95831f8843f62f4637e87fec56f05c7585a3592ddc65321417c8486c0df68af",
+   "ts": 1797135410,
+   "args": {
+    "id": "5265",
+    "issuer": "0xcd2523e1ea097aec34dfff62312bf27568a17643",
+    "bountyId": "608",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "river fishing today, landed a big one 🎣",
+    "description": "do something fun, right now: river fishing with a friend today and we just landed this one. Real pic, no AI, no downloads.",
+    "createdAt": "1797135410",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmapkrJDGbH3sW2E6GsmeVw6q23PxoK9uybcDeLs36GxCL",
+    "round": "0"
+   }
   }
  ],
  "legacyEvents": [
@@ -146225,12 +146244,12 @@
   "claimCreated": 0
  },
  "completeness": {
-  "atBlock": 69724006,
+  "atBlock": 69726613,
   "bountyCounter": 609,
   "bountyCreatedEvents": 609,
   "bountyIdsMissing": [],
-  "claimCounter": 5265,
-  "claimCreatedEvents": 5264,
+  "claimCounter": 5266,
+  "claimCreatedEvents": 5265,
   "claimIdsMissing": [],
   "ok": true
  }

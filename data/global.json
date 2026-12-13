@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T04:13:56.658Z",
+ "generatedAt": "2026-12-13T04:22:34.392Z",
  "window": {
   "from": "2026-01-01T00:00:00Z",
   "to": "2026-12-31T23:59:59Z"
@@ -9,8 +9,8 @@
    "contract": "0xe731dfadbff20542e10d09d26fc71445c70d4232",
    "source": "etherscan-v2",
    "fromBlock": 24136053,
-   "lastBlock": 26618851,
-   "lastBlockTime": "2026-12-13T04:10:35.000Z",
+   "lastBlock": 26618894,
+   "lastBlockTime": "2026-12-13T04:19:11.000Z",
    "complete": false,
    "firstEvent": {
     "ts": 1778735771,
@@ -20,7 +20,7 @@
    },
    "events": 791,
    "completeness": {
-    "atBlock": 26618851,
+    "atBlock": 26618894,
     "bountyCounter": 54,
     "bountyCreatedEvents": 54,
     "bountyIdsMissing": [],
@@ -34,8 +34,8 @@
    "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
    "source": "etherscan-v2",
    "fromBlock": 416593974,
-   "lastBlock": 532849168,
-   "lastBlockTime": "2026-12-13T04:11:41.000Z",
+   "lastBlock": 532850767,
+   "lastBlockTime": "2026-12-13T04:20:17.000Z",
    "complete": false,
    "firstEvent": {
     "ts": 1768937835,
@@ -45,7 +45,7 @@
    },
    "events": 1394,
    "completeness": {
-    "atBlock": 532849168,
+    "atBlock": 532850767,
     "bountyCounter": 166,
     "bountyCreatedEvents": 166,
     "bountyIdsMissing": [],
@@ -57,7 +57,7 @@
    "crossCheck": {
     "source": "rpc:arb1.arbitrum.io",
     "fromBlock": 416593974,
-    "toBlock": 532849168,
+    "toBlock": 532850767,
     "primary": 1394,
     "secondary": 1394,
     "ok": true
@@ -67,8 +67,8 @@
    "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
    "source": "rpc:base.gateway.tenderly.co",
    "fromBlock": 40218127,
-   "lastBlock": 69724006,
-   "lastBlockTime": "2026-12-13T04:12:56.000Z",
+   "lastBlock": 69726613,
+   "lastBlockTime": "2026-12-13T04:21:38.000Z",
    "complete": false,
    "firstEvent": {
     "ts": 1768930349,
@@ -76,14 +76,14 @@
     "tx": "0x820316aaa715e7f89bcc6f2e3c03c04fd166bc63f7040b62f6b442874562ac75",
     "name": "BountyCreated"
    },
-   "events": 8021,
+   "events": 8022,
    "completeness": {
-    "atBlock": 69724006,
+    "atBlock": 69726613,
     "bountyCounter": 609,
     "bountyCreatedEvents": 609,
     "bountyIdsMissing": [],
-    "claimCounter": 5265,
-    "claimCreatedEvents": 5264,
+    "claimCounter": 5266,
+    "claimCreatedEvents": 5265,
     "claimIdsMissing": [],
     "ok": true
    }
@@ -97,7 +97,7 @@
   "joins": 672,
   "bountiesWithContributors": 337,
   "ethJoinedWei": "8204474842525220000",
-  "claimsSubmitted": 6452,
+  "claimsSubmitted": 6453,
   "claimsAccepted": 515,
   "ethPaidOutWei": "13685476062089234048",
   "feesWei": "350909642617672667",
@@ -149,7 +149,7 @@
    "joins": 506,
    "bountiesWithContributors": 261,
    "ethJoinedWei": "3441837842525220000",
-   "claimsSubmitted": 5264,
+   "claimsSubmitted": 5265,
    "claimsAccepted": 364,
    "ethPaidOutWei": "6203887662089234048",
    "feesWei": "159074042617672667",
@@ -300,7 +300,7 @@
   },
   "2026-12": {
    "BountyCreated": 26,
-   "ClaimCreated": 479,
+   "ClaimCreated": 480,
    "RefundClaimed": 1,
    "Withdrawal": 31,
    "ClaimAccepted": 24,
@@ -1206,7 +1206,7 @@
    "4",
    "4",
    "4",
-   "3",
+   "4",
    "3",
    "3",
    "3",

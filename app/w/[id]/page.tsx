@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { SearchForm } from '@/components/SearchForm';
 import { ArchetypeSlide, ClaimsSlide, EarnedSlide, HeatmapSlide, IntroSlide, MomentsSlide, PostedSlide, RankSlide, ShareSlide } from '@/components/slides';
 import { Story } from '@/components/Story';
-import { getWrap, summarize } from '@/lib/data';
+import { getNames, getWrap, summarize } from '@/lib/data';
 import { resolveInput } from '@/lib/ens';
 import { shortAddr } from '@/lib/format';
 import { embedMeta } from '@/lib/farcaster';
@@ -16,7 +16,7 @@ export const revalidate = 3600;
 async function load(id: string) {
   const r = await resolveInput(decodeURIComponent(id));
   const stored = r.address ? getWrap(r.address) : null;
-  const name = r.ensName ?? (r.address ? shortAddr(r.address) : r.input);
+  const name = r.ensName ?? (r.address ? (getNames()[r.address] ?? shortAddr(r.address)) : r.input);
   return { r, wrap: stored ? summarize(stored) : null, name };
 }
 

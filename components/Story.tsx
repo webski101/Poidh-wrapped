@@ -45,7 +45,7 @@ export function Story({ slides, labels }: { slides: React.ReactNode[]; labels: s
         aria-live="polite"
         aria-roledescription="slide"
         aria-label={`${i + 1} of ${n}: ${labels[i]}`}
-        className="card relative flex-1 overflow-y-auto overflow-x-hidden"
+        className="card relative flex-1 overflow-y-auto overflow-x-hidden p-0"
         onClick={(e) => {
           if (isInteractive(e.target)) return;
           const r = (e.currentTarget as HTMLElement).getBoundingClientRect();

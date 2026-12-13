@@ -76,6 +76,8 @@ export interface Global {
   months: Record<string, Record<string, number>>;
   percentileTables: Record<string, string[]>;
   archetypes: Record<string, number>;
+  ruleChecks: Record<string, import('./checks').RuleChecks>;
+  highlights: import('./highlights').Highlights & { biggestPayout?: { media: Media } };
   leaderboard: Record<'earners' | 'posters' | 'claimers' | 'funders' | 'patrons' | 'jurors', LeaderRow[]>;
 }
 export interface Totals {
@@ -90,5 +92,22 @@ export function getGlobal(): Global {
   return globalCache;
 }
 
-export const getReconcile = () => readJson<Record<string, unknown>>('reconcile.json');
+export interface ReconcileDiff { field: string; item: string; side: 'poidh_only' | 'onchain_only'; reason: string; tx?: string; txUrl?: string; poidhUrl?: string }
+export interface Reconcile {
+  generatedAt: string; source: string; scope: string; snapshotCutoff: Record<string, string>;
+  wallets: number; walletsFetched: number; walletsFullyMatched: number; fieldsCompared: number; fieldsMatched: number; matchRate: number | null;
+  perField: Record<string, { matched: number; compared: number }>; differences: number; differenceReasons: Record<string, number>; reasonGlossary: Record<string, string>;
+  results: { address: string; allMatch?: boolean; differences?: (ReconcileDiff & { address?: string })[]; error?: string }[];
+}
+export const getReconcile = () => readJson<Reconcile>('reconcile.json');
 export const getLegacy = () => readJson<{ contracts: { chain: string; label: string; address: string; events2026: number }[]; events: { chain: string; label: string; contract: string; name: string; tx: string; ts: number; args: Record<string, string | boolean> }[] }>('legacy.json');
+
+let namesCache: Record<string, string> | null = null;
+/** ENS reverse names resolved at snapshot time (data/names.json), for lists that can't afford live lookups. */
+export function getNames(): Record<string, string> {
+  if (!namesCache) {
+    const raw = readJson<Record<string, { name: string | null }>>('names.json') ?? {};
+    namesCache = Object.fromEntries(Object.entries(raw).filter(([, v]) => v.name).map(([a, v]) => [a, v.name!]));
+  }
+  return namesCache;
+}

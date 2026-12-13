@@ -1,4 +1,4 @@
-import { getGlobal, getWrap, summarize } from '@/lib/data';
+import { getGlobal, getNames, getWrap, summarize } from '@/lib/data';
 import { resolveInput } from '@/lib/ens';
 import { shortAddr } from '@/lib/format';
 import { Frame, GlobalCard, inlineImage, parseFormat, render, WalletCard } from '@/lib/og';
@@ -16,7 +16,7 @@ export async function GET(req: Request, { params }: { params: Promise<{ address:
   }
   const r = await resolveInput(decodeURIComponent(raw));
   const stored = r.address ? getWrap(r.address) : null;
-  const name = r.ensName ?? (r.address ? shortAddr(r.address) : 'poidh');
+  const name = r.ensName ?? (r.address ? (getNames()[r.address] ?? shortAddr(r.address)) : 'poidh');
   const download = q.has('download') ? `poidh-wrapped-2026-${(r.ensName ?? r.address ?? 'wallet').replace(/[^a-z0-9.-]/gi, '')}-${format === 'x' ? '1200x675' : '1200x800'}.png` : undefined;
 
   if (!stored) {

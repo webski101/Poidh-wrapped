@@ -1,9 +1,12 @@
 /* Build data/wallets/*.json, data/global.json and data/legacy.json from the per-chain event files. */
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { ruleChecks } from '../../lib/checks';
+import { highlights } from '../../lib/highlights';
 import { CHAIN_KEYS, CHAINS, type ChainKey } from '../../lib/chains';
 import { buildIndex, groupByActor, walletCore, type WalletCore } from '../../lib/stats';
 import { buildWrap, percentileTables, type Wrap } from '../../lib/wrap';
 import { loadMediaCache, resolveAll } from './media';
+import { resolveNames } from './names';
 import type { ChainEventsFile, LegacyEvent, PoidhEvent } from '../../lib/types';
 
 type ChainFile = ChainEventsFile & { legacyEvents: LegacyEvent[] };
@@ -64,8 +67,9 @@ export async function derive(dir: string) {
 
   // Proof image for each wallet's biggest win (cached; network failures retried next run).
   const mediaPath = `${dir}/media.json`;
+  const hl = highlights(events, idx);
   const media = await resolveAll(
-    wraps.map((w) => w.standouts.biggestWin?.imageUri ?? '').filter(Boolean),
+    [...wraps.map((w) => w.standouts.biggestWin?.imageUri ?? ''), hl.biggestPayout?.imageUri ?? ''].filter(Boolean),
     loadMediaCache(mediaPath),
   );
   writeFileSync(mediaPath, JSON.stringify(media, null, 1) + '\n');
@@ -111,6 +115,8 @@ export async function derive(dir: string) {
     /** every wallet's value per metric, largest first: lets the app rank any wallet without loading all wallet files */
     percentileTables: Object.fromEntries(Object.entries(tables).map(([m, xs]) => [m, xs.filter((x) => x > 0n).map(String)])),
     archetypes: wraps.reduce<Record<string, number>>((m, w) => ((m[w.archetype.key] = (m[w.archetype.key] ?? 0) + 1), m), {}),
+    ruleChecks: Object.fromEntries(files.map((f) => [f.chain, ruleChecks(f.events)])),
+    highlights: hl.biggestPayout ? { ...hl, biggestPayout: { ...hl.biggestPayout, media: media[hl.biggestPayout.imageUri] ?? null } } : hl,
     leaderboard: {
       earners: leaderboard(cores, (w) => BigInt(w.earned.wei), (w) => w.claims.won),
       posters: leaderboard(cores, (w) => BigInt(w.posted.count), (w) => w.posted.count),
@@ -120,6 +126,9 @@ export async function derive(dir: string) {
       jurors: leaderboard(cores, (w) => BigInt(w.votes.count), (w) => w.votes.decisive),
     },
   };
+  // Display names for every wallet the public pages list.
+  const shown = [...Object.values(global.leaderboard).flat().map((r) => r.address), ...Object.values(hl).map((x) => (x as { who?: string }).who ?? '')].filter(Boolean);
+  if (process.env.SKIP_ENS !== '1') await resolveNames(shown, `${dir}/names.json`);
   writeFileSync(`${dir}/global.json`, JSON.stringify(global, null, 1) + '\n');
 
   const legacy = files.flatMap((f) => f.legacyEvents ?? []);

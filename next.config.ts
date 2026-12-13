@@ -12,7 +12,7 @@ const nextConfig: NextConfig = {
     '/method': ['./data/global.json', './data/names.json', './data/reconcile.json', './data/legacy.json'],
   },
   outputFileTracingExcludes: {
-    '/**': ['./data/*.events.json', './data/probe/**'],
+    '/**': ['./data/*.events.json'],
   },
   images: {
     remotePatterns: [{ protocol: 'https', hostname: '**' }],

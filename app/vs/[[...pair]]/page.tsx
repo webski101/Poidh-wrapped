@@ -61,7 +61,7 @@ export default async function Vs({ params }: Props) {
     return { ...row, win };
   });
   const verdict = scoreA === scoreB ? 'dead even. rematch in 2027.' : `${scoreA > scoreB ? A.name : B.name} takes it, ${Math.max(scoreA, scoreB)}–${Math.min(scoreA, scoreB)}.`;
-  const cell = (on: boolean) => `px-3 py-2 text-right ${on ? 'bg-poidh-red font-bold' : ''}`;
+  const cell = (on: boolean) => `px-3 py-2 text-right ${on ? 'bg-poidh-red-deep font-bold' : ''}`;
   return (
     <Page title={`${A.name} vs ${B.name}`} kicker="poidh 2026, head to head">
       <p className="pixel text-2xl">{verdict}</p>
@@ -69,7 +69,7 @@ export default async function Vs({ params }: Props) {
         <table className="w-full text-sm">
           <thead>
             <tr className="border-b-2 border-white/60">
-              <th className="px-3 py-2 text-left" />
+              <th className="px-3 py-2 text-left"><span className="sr-only">stat</span></th>
               <th className="px-3 py-2 text-right"><Link className="keep-case underline" href={`/w/${A.r.ensName ?? A.r.address}`}>{A.name}</Link></th>
               <th className="px-3 py-2 text-right"><Link className="keep-case underline" href={`/w/${B.r.ensName ?? B.r.address}`}>{B.name}</Link></th>
             </tr>

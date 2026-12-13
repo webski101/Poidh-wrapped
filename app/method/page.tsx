@@ -198,7 +198,7 @@ export default function Method() {
           <table className="w-full text-left">
             <thead>
               <tr className="border-b-2 border-white/60">
-                <th className="py-1 pr-2" />
+                <th className="py-1 pr-2"><span className="sr-only">item</span></th>
                 {chains.map((c) => (
                   <th key={c} className="py-1 pr-2">{CHAINS[c].name.toLowerCase()}</th>
                 ))}

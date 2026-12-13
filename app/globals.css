@@ -7,6 +7,9 @@
   --color-poidh-blue: #2a81d5;
   --color-poidh-sky: #70aae2;
   --color-poidh-red: #f15e5f;
+  /* same hue, dark enough for white text (4.9:1, WCAG AA) */
+  --color-poidh-red-deep: #cf3a3b;
+  --color-poidh-blue-deep: #1d69b5;
   --color-poidh-ink: #0d1b2e;
   --color-poidh-cream: #fff8ec;
 }
@@ -66,11 +69,11 @@ body {
     box-shadow: 1px 1px 0 rgb(13 27 46 / 0.4);
   }
   .btn-red {
-    background: var(--color-poidh-red);
+    background: var(--color-poidh-red-deep);
   }
   .btn-white {
     background: white;
-    color: var(--color-poidh-blue);
+    color: var(--color-poidh-blue-deep);
   }
   .btn-ghost {
     background: rgb(255 255 255 / 0.12);

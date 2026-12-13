@@ -69,13 +69,13 @@ export function Story({ slides, labels }: { slides: React.ReactNode[]; labels: s
         </div>
       </section>
       <div className="mt-3 flex items-center justify-between text-xs text-white/90">
-        <button type="button" onClick={() => go(-1)} disabled={i === 0} className="rounded-full px-3 py-2 disabled:opacity-30" aria-label="previous slide">
+        <button type="button" onClick={() => go(-1)} disabled={i === 0} className="rounded-full px-3 py-2 disabled:opacity-30">
           ← back
         </button>
         <span>
           {i + 1} / {n}
         </span>
-        <button type="button" onClick={() => go(1)} disabled={i === n - 1} className="rounded-full px-3 py-2 disabled:opacity-30" aria-label="next slide">
+        <button type="button" onClick={() => go(1)} disabled={i === n - 1} className="rounded-full px-3 py-2 disabled:opacity-30">
           next →
         </button>
       </div>

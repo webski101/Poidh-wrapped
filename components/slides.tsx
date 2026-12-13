@@ -21,7 +21,7 @@ function Stat({ value, label, children }: { value: React.ReactNode; label: strin
 }
 
 function ChainChip({ chain }: { chain: ChainKey }) {
-  const color = chain === 'base' ? 'bg-[#0052ff]' : chain === 'arbitrum' ? 'bg-[#213147]' : 'bg-[#627eea]';
+  const color = chain === 'base' ? 'bg-[#0052ff]' : chain === 'arbitrum' ? 'bg-[#213147]' : 'bg-[#4c66d6]';
   return <span className={`rounded-full border-2 border-white px-3 py-1 text-sm font-bold ${color}`}>{CHAINS[chain].name.toLowerCase()}</span>;
 }
 
@@ -61,7 +61,7 @@ export function PostedSlide({ w }: P) {
           </Stat>
         </>
       )}
-      <div className="rounded-2xl border-2 border-white bg-poidh-red/90 p-4">
+      <div className="rounded-2xl border-2 border-white bg-poidh-red-deep p-4">
         <div className="text-sm font-bold">net eth you put in</div>
         <Big>{eth(w.netContributed.wei)} Ξ</Big>
         <p className="mt-2 text-xs text-white/95">
@@ -90,7 +90,7 @@ export function ClaimsSlide({ w }: P) {
           <Stat value={w.claims.won} label="claims won">
             <Receipts address={w.address} stat="won" title="claims won" count={w.claims.won} />
           </Stat>
-          <div className="rounded-2xl border-2 border-white bg-white p-4 text-poidh-blue">
+          <div className="rounded-2xl border-2 border-white bg-white p-4 text-poidh-blue-deep">
             <div className="text-sm font-bold">win rate</div>
             <Big>{pct(w.claims.winRate)}</Big>
           </div>

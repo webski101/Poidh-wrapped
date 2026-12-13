@@ -129,7 +129,7 @@ export default function All() {
         <table className="w-full text-left text-sm">
           <thead>
             <tr className="border-b-2 border-white/60">
-              <th className="py-2 pr-2" />
+              <th className="py-2 pr-2"><span className="sr-only">stat</span></th>
               <th className="py-2 pr-2 text-right">all</th>
               {chains.map((c) => (
                 <th key={c} className="py-2 pr-2 text-right">{CHAINS[c].name.toLowerCase()}</th>

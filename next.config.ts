@@ -22,6 +22,9 @@ const nextConfig: NextConfig = {
       '*.css': { loaders: ['@tailwindcss/turbopack'] },
     },
   },
+  // Always put metadata in <head>: Farcaster's and other link unfurlers aren't all in Next's default bot list,
+  // and a wrap page waits for the same data its metadata needs anyway.
+  htmlLimitedBots: /.*/,
   poweredByHeader: false,
 };
 

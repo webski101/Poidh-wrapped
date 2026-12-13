@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-13T00:39:42.288Z",
+  "ranAt": "2026-12-13T00:40:32.141Z",
   "keyPresent": true,
   "v3": {
     "1": {
@@ -244,6 +244,29 @@
           "tx": "0x883e5dc56766fffaf752bae6133a7d0304ee37b237b3a8c67c3a852187150ffc"
         }
       ]
+    }
+  },
+  "blockscoutBase": {
+    "v3": {
+      "logsFetched": 0,
+      "logsIn2026": 0,
+      "err": " <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam",
+      "byTopic0": {},
+      "sample": []
+    },
+    "v2 0xb502": {
+      "logsFetched": 0,
+      "logsIn2026": 0,
+      "err": " <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam",
+      "byTopic0": {},
+      "sample": []
+    },
+    "interim 0xF387": {
+      "logsFetched": 0,
+      "logsIn2026": 0,
+      "err": " <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam",
+      "byTopic0": {},
+      "sample": []
     }
   }
 }

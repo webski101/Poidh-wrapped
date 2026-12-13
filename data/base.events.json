@@ -4,10 +4,10 @@
  "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
  "source": "rpc:base.gateway.tenderly.co",
  "fromBlock": 40218127,
- "lastBlock": 69720834,
- "lastBlockTs": 1797134542,
+ "lastBlock": 69724006,
+ "lastBlockTs": 1797135176,
  "complete": false,
- "updatedAt": "2026-12-13T04:02:56.013Z",
+ "updatedAt": "2026-12-13T04:13:10.014Z",
  "events": [
   {
    "chain": "base",
@@ -143035,6 +143035,25 @@
     "imageUri": "https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/poidh-meme-dec/index.html",
     "round": "0"
    }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69721522,
+   "logIndex": 36,
+   "tx": "0xc3ab9935a3abbadb3348d8ee633370690f911c9baa063fb5736cf718f841cc9e",
+   "ts": 1797134680,
+   "args": {
+    "id": "5264",
+    "issuer": "0x4f23d635e560380fa8a465eed1712d5337d9b068",
+    "bountyId": "607",
+    "bountyIssuer": "0xb3a54d49f039b1f5ee50ed644d84551194cfec82",
+    "title": "So signed — Instrument of Ratification, Schedule of Schedules",
+    "description": "So signed. My reply to the Clanker Vault petition, with the full Instrument of Ratification, Schedule of Schedules attached: five clauses, a footnote that outranks the instrument, countersignatures, witnesses, P.S. and P.P.S. signed separately. Bonus quotes included: \"the vault is the token\" and \"indexes inside indexes\", with a shout-out to dev @0xFA57E57. Filed under: filed.\n\nReply: https://x.com/vmousjr/status/2131963195242012884",
+    "createdAt": "1797134680",
+    "imageUri": "https://pbs.twimg.com/media/HZZBBYMakAAN0Fc?format=jpg&name=large",
+    "round": "0"
+   }
   }
  ],
  "legacyEvents": [
@@ -146206,12 +146225,12 @@
   "claimCreated": 0
  },
  "completeness": {
-  "atBlock": 69720834,
+  "atBlock": 69724006,
   "bountyCounter": 609,
   "bountyCreatedEvents": 609,
   "bountyIdsMissing": [],
-  "claimCounter": 5264,
-  "claimCreatedEvents": 5263,
+  "claimCounter": 5265,
+  "claimCreatedEvents": 5264,
   "claimIdsMissing": [],
   "ok": true
  }

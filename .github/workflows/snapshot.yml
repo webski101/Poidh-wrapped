@@ -1,0 +1,73 @@
+name: snapshot
+
+# Rebuilds data/ from the chain once a day until every chain is indexed past 2026-12-31 23:59:59 UTC,
+# then becomes a no-op. Also runs when the snapshot code changes, and on demand.
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main, claude/nice-shannon-93jgq6]
+    paths:
+      - 'scripts/**'
+      - 'lib/chains.ts'
+      - 'lib/stats.ts'
+      - 'lib/types.ts'
+      - 'lib/abi.ts'
+      - '.github/workflows/snapshot.yml'
+
+concurrency:
+  group: snapshot-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Year fully indexed?
+        id: done
+        run: |
+          node -e "
+            const fs = require('fs');
+            const all = ['mainnet', 'arbitrum', 'base'].every((c) => {
+              try { return JSON.parse(fs.readFileSync('data/' + c + '.events.json', 'utf8')).complete === true; } catch { return false; }
+            });
+            console.log('complete=' + all);
+          " >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-node@v4
+        if: steps.done.outputs.complete != 'true'
+        with:
+          node-version: 22
+          cache: npm
+
+      - if: steps.done.outputs.complete != 'true'
+        run: npm ci --ignore-scripts
+
+      - name: Snapshot (fails if completeness or the Arbitrum cross-check fails)
+        if: steps.done.outputs.complete != 'true'
+        run: npm run snapshot
+        env:
+          ETHERSCAN_API_KEY: ${{ secrets.ETHERSCAN_API_KEY }}
+
+      - name: Reconcile against poidh.xyz
+        if: steps.done.outputs.complete != 'true'
+        continue-on-error: true
+        run: npm run reconcile
+
+      - name: Commit data
+        if: steps.done.outputs.complete != 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then echo "no data changes"; exit 0; fi
+          git commit -m "data: snapshot $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3 4; do git pull --rebase -q && git push && exit 0; sleep $((i * 5)); done
+          exit 1

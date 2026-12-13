@@ -1,11 +1,11 @@
 # Pre-v3 poidh contracts: 2026 activity check
 
-Checked on 2026-12-13. The window is 2026-01-01 00:00 UTC to now. The first 2026 block on each chain was found by binary search on block timestamps:
+Checked on 2026-12-13. The window is 2026-01-01 00:00 UTC to now. The first 2026 block on each chain was found by a full-range binary search on block timestamps, and verified by `scripts/year-blocks.ts` (block − 1 is before the boundary):
 
 | Chain    | First 2026 block |
 | -------- | ---------------: |
 | Mainnet  |       24,136,053 |
-| Base     |       52,376,595 |
+| Base     |       40,218,127 |
 | Arbitrum |      416,593,974 |
 
 ## Which contracts existed before v3
@@ -35,7 +35,9 @@ So poidh.xyz numbering covers v2 and v3 only. Interim-contract bounties have **n
   - [`0x2a7da55c…`](https://arbiscan.io/tx/0x2a7da55ca55d98a099cffd6daab85b7295afec68ebae532502689602414a84ce), 2026-04-21
 
   Neither claim was accepted, no ETH moved, and there were no other 2026 events.
-- **Base `0xb502…`**: `bountyCounter` was 990 and `claimCounter` was 5320 both at the first 2026 block and now, so **no bounties or claims were created in 2026**. Other event types (accepts, cancels, withdrawals) could not be log-scanned yet, because Base's public RPC refuses `eth_getLogs`. The Etherscan snapshot in step 2 will confirm this.
+- **Base `0xb502…`**: *pending the full-year Tenderly log scan.*
+
+  > **Correction.** The first version of this document said Base v2 had "no bounties or claims created in 2026". That came from comparing counters at block 52,376,595, which I had taken to be the first 2026 block. That block is actually from 2026-10-09: my first binary search assumed 2-second Base blocks and stopped at its lower bound. So that comparison only covered Oct 9 onward. The correct first 2026 block is 40,218,127, and the full-year log scan replaces the earlier claim.
 
 ### Interim contract `0xF387…`
 
@@ -44,8 +46,10 @@ So poidh.xyz numbering covers v2 and v3 only. Interim-contract bounties have **n
   - 14 claims
   - 3 `ClaimAccepted`, with 0.00378 Ξ paid out after fees
   - 3 `Withdrawal`
-- **Base**: `bountyCounter` was 8 and `claimCounter` was 122 both at the first 2026 block and now, so no new bounties or claims in 2026. Other event types will be confirmed in step 2.
+- **Base**: *pending the full-year Tenderly log scan (see the correction above).*
 
 ### When v3 started
 
-The first v3 event on Arbitrum is a `BountyCreated` at 2026-01-20 19:37 UTC. Base and mainnet start dates will be confirmed in the step 2 snapshot.
+- **Arbitrum:** the first v3 event is a `BountyCreated` at 2026-01-20 19:37 UTC.
+- **Mainnet:** the first v3 event is a `BountyCreated` at 2026-05-14 05:16 UTC.
+- **Base:** pending the full-year scan.

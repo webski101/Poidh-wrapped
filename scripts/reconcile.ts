@@ -14,6 +14,8 @@ import { fetchJson, sleep, withRetry } from './lib/net';
 
 const DATA = 'data';
 const TOP = Number(process.env.RECONCILE_TOP ?? 50);
+/** Spot-check mode: RECONCILE_ADDRESSES=0xa,0xb writes data/spotcheck.json instead of the top-N report. */
+const PICK = (process.env.RECONCILE_ADDRESSES ?? '').toLowerCase().split(',').filter(Boolean);
 const CHAIN_BY_NAME: Record<string, ChainKey> = { mainnet: 'mainnet', ethereum: 'mainnet', arbitrum: 'arbitrum', base: 'base' };
 
 interface PoidhBounty {
@@ -63,7 +65,8 @@ async function main() {
   const cutoff = Object.fromEntries(files.map((f) => [f.chain, f.lastBlockTs])) as Record<ChainKey, number>;
   const events = files.flatMap((f) => f.events);
   const idx = buildIndex(events);
-  const groups = [...groupByActor(events)].sort((a, b) => b[1].length - a[1].length).slice(0, TOP);
+  const all = [...groupByActor(events)];
+  const groups = PICK.length ? all.filter(([a]) => PICK.includes(a)) : all.sort((a, b) => b[1].length - a[1].length).slice(0, TOP);
 
   const inScope = (chain: string | undefined, createdAt: string | number, version: string) => {
     const c = chain ? CHAIN_BY_NAME[chain] : undefined;
@@ -185,7 +188,7 @@ async function main() {
     chainsCovered: Object.keys(CHAINS).filter((c) => c in cutoff),
     results,
   };
-  writeFileSync(`${DATA}/reconcile.json`, JSON.stringify(out, null, 1) + '\n');
+  writeFileSync(`${DATA}/${PICK.length ? 'spotcheck' : 'reconcile'}.json`, JSON.stringify(out, null, 1) + '\n');
   console.log(`\nmatch rate ${(100 * (out.matchRate ?? 0)).toFixed(1)}% (${matched}/${compared} fields), ${out.walletsFullyMatched}/${ok.length} wallets fully matched`);
   console.log(JSON.stringify(perField));
   console.log('differences by reason', JSON.stringify(reasons));

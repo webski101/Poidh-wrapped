@@ -1,0 +1,281 @@
+{
+  "ranAt": "2026-12-13T00:43:20.219Z",
+  "rpcs": {
+    "https://mainnet.base.org": {
+      "tests": [
+        {
+          "label": "recent",
+          "span": 1000,
+          "ok": false,
+          "ms": 32,
+          "err": "{\"code\":-32011,\"message\":\"request limit reached\"}"
+        },
+        {
+          "label": "jan2026",
+          "span": 1000,
+          "ok": false,
+          "ms": 24,
+          "err": "{\"code\":-32011,\"message\":\"request limit reached\"}"
+        }
+      ],
+      "maxSpanRecent": 0,
+      "maxSpanJan2026": 0
+    },
+    "https://developer-access-mainnet.base.org": {
+      "tests": [
+        {
+          "label": "recent",
+          "span": 1000,
+          "ok": false,
+          "ms": 10,
+          "err": "TypeError: fetch failed"
+        },
+        {
+          "label": "jan2026",
+          "span": 1000,
+          "ok": false,
+          "ms": 1,
+          "err": "TypeError: fetch failed"
+        }
+      ],
+      "maxSpanRecent": 0,
+      "maxSpanJan2026": 0
+    },
+    "https://base.llamarpc.com": {
+      "tests": [
+        {
+          "label": "recent",
+          "span": 1000,
+          "ok": false,
+          "ms": 30,
+          "err": "http 403: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/htm"
+        },
+        {
+          "label": "jan2026",
+          "span": 1000,
+          "ok": false,
+          "ms": 20,
+          "err": "http 403: <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/htm"
+        }
+      ],
+      "maxSpanRecent": 0,
+      "maxSpanJan2026": 0
+    },
+    "https://base.drpc.org": {
+      "tests": [
+        {
+          "label": "recent",
+          "span": 1000,
+          "ok": false,
+          "ms": 15,
+          "err": "{\"message\":\"ranges over 100 blocks are not supported on free plan\",\"code\":35}"
+        },
+        {
+          "label": "jan2026",
+          "span": 1000,
+          "ok": false,
+          "ms": 17,
+          "err": "{\"message\":\"ranges over 100 blocks are not supported on free plan\",\"code\":35}"
+        }
+      ],
+      "maxSpanRecent": 0,
+      "maxSpanJan2026": 0
+    },
+    "https://base.meowrpc.com": {
+      "tests": [
+        {
+          "label": "recent",
+          "span": 1000,
+          "ok": false,
+          "ms": 127,
+          "err": "{\"code\":-32000,\"message\":\"The method eth_getLogs is not supported.\"}"
+        },
+        {
+          "label": "jan2026",
+          "span": 1000,
+          "ok": false,
+          "ms": 94,
+          "err": "http 429: Too Many Requests"
+        }
+      ],
+      "maxSpanRecent": 0,
+      "maxSpanJan2026": 0
+    },
+    "https://base-mainnet.public.blastapi.io": {
+      "tests": [
+        {
+          "label": "recent",
+          "span": 1000,
+          "ok": false,
+          "ms": 39,
+          "err": "{\"code\":-32600,\"message\":\"You can make eth_getLogs requests with up to a 10 block range. Based on your parameters, this block range should work: [0x4256b24, 0x4"
+        },
+        {
+          "label": "jan2026",
+          "span": 1000,
+          "ok": false,
+          "ms": 27,
+          "err": "{\"code\":-32600,\"message\":\"You can make eth_getLogs requests with up to a 10 block range. Based on your parameters, this block range should work: [0x337f980, 0x3"
+        }
+      ],
+      "maxSpanRecent": 0,
+      "maxSpanJan2026": 0
+    },
+    "https://1rpc.io/base": {
+      "tests": [
+        {
+          "label": "recent",
+          "span": 1000,
+          "ok": false,
+          "ms": 4994,
+          "err": "http 502: <!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]-->\n<!--[if IE 7]>    <html class"
+        },
+        {
+          "label": "jan2026",
+          "span": 1000,
+          "ok": false,
+          "ms": 5300,
+          "err": "{\"code\":-32602,\"message\":\"eth_getLogs is limited to 0 - 50 blocks range\"}"
+        }
+      ],
+      "maxSpanRecent": 0,
+      "maxSpanJan2026": 0
+    },
+    "https://base.gateway.tenderly.co": {
+      "tests": [
+        {
+          "label": "recent",
+          "span": 1000,
+          "ok": true,
+          "ms": 80,
+          "logs": 0
+        },
+        {
+          "label": "recent",
+          "span": 10000,
+          "ok": false,
+          "ms": 12,
+          "err": "{\"code\":-32602,\"message\":\"invalid params\",\"data\":\"Block range too large: maximum 1000 blocks without an access key. Try [0x4256b24, 0x4256f0c], or use an access"
+        },
+        {
+          "label": "jan2026",
+          "span": 1000,
+          "ok": true,
+          "ms": 71,
+          "logs": 0
+        },
+        {
+          "label": "jan2026",
+          "span": 10000,
+          "ok": false,
+          "ms": 14,
+          "err": "{\"code\":-32602,\"message\":\"invalid params\",\"data\":\"Block range too large: maximum 1000 blocks without an access key. Try [0x337f980, 0x337fd68], or use an access"
+        }
+      ],
+      "maxSpanRecent": 1000,
+      "maxSpanJan2026": 1000
+    },
+    "https://base.lava.build": {
+      "tests": [
+        {
+          "label": "recent",
+          "span": 1000,
+          "ok": false,
+          "ms": 44,
+          "err": "\"This endpoint has been discontinued.\""
+        },
+        {
+          "label": "jan2026",
+          "span": 1000,
+          "ok": false,
+          "ms": 47,
+          "err": "\"This endpoint has been discontinued.\""
+        }
+      ],
+      "maxSpanRecent": 0,
+      "maxSpanJan2026": 0
+    },
+    "https://rpc.ankr.com/base": {
+      "tests": [
+        {
+          "label": "recent",
+          "span": 1000,
+          "ok": false,
+          "ms": 33,
+          "err": "{\"code\":-32000,\"message\":\"Unauthorized: You must authenticate your request with an API key. Create an account on https://www.ankr.com/rpc/ and generate your per"
+        },
+        {
+          "label": "jan2026",
+          "span": 1000,
+          "ok": false,
+          "ms": 27,
+          "err": "{\"code\":-32000,\"message\":\"Unauthorized: You must authenticate your request with an API key. Create an account on https://www.ankr.com/rpc/ and generate your per"
+        }
+      ],
+      "maxSpanRecent": 0,
+      "maxSpanJan2026": 0
+    },
+    "https://base-rpc.publicnode.com": {
+      "tests": [
+        {
+          "label": "recent",
+          "span": 1000,
+          "ok": true,
+          "ms": 42,
+          "logs": 0
+        },
+        {
+          "label": "recent",
+          "span": 10000,
+          "ok": true,
+          "ms": 37,
+          "logs": 1
+        },
+        {
+          "label": "recent",
+          "span": 50000,
+          "ok": true,
+          "ms": 63,
+          "logs": 1
+        },
+        {
+          "label": "recent",
+          "span": 100000,
+          "ok": false,
+          "ms": 20,
+          "err": "{\"code\":-32701,\"message\":\"exceed maximum block range: 50000\"}"
+        },
+        {
+          "label": "jan2026",
+          "span": 1000,
+          "ok": false,
+          "ms": 23,
+          "err": "{\"code\":-32602,\"message\":\"Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode\"}"
+        }
+      ],
+      "maxSpanRecent": 50000,
+      "maxSpanJan2026": 0
+    },
+    "https://base.blockpi.network/v1/rpc/public": {
+      "tests": [
+        {
+          "label": "recent",
+          "span": 1000,
+          "ok": false,
+          "ms": 34,
+          "err": "{\"code\":100021,\"message\":\"Apikey not found\"}"
+        },
+        {
+          "label": "jan2026",
+          "span": 1000,
+          "ok": false,
+          "ms": 32,
+          "err": "{\"code\":100021,\"message\":\"Apikey not found\"}"
+        }
+      ],
+      "maxSpanRecent": 0,
+      "maxSpanJan2026": 0
+    }
+  },
+  "head": 69661124
+}

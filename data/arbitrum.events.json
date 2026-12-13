@@ -4,10 +4,10 @@
  "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
  "source": "etherscan-v2",
  "fromBlock": 416593974,
- "lastBlock": 532850767,
- "lastBlockTs": 1797135617,
+ "lastBlock": 533055021,
+ "lastBlockTs": 1797197970,
  "complete": false,
- "updatedAt": "2026-12-13T04:21:49.963Z",
+ "updatedAt": "2026-12-13T21:40:56.551Z",
  "events": [
   {
    "chain": "arbitrum",
@@ -24382,6 +24382,25 @@
     "imageUri": "https://apps.swiftbotlab.workers.dev/poidh/345/claim-desktop.png",
     "round": "0"
    }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "ClaimCreated",
+   "block": 533045955,
+   "logIndex": 2,
+   "tx": "0x8a5f87dcc891dea21d2ce78323b126e23b5a555c07ef36cb2312c9230375281b",
+   "ts": 1797194943,
+   "args": {
+    "id": "760",
+    "issuer": "0x1ad0616798839b9d691a7281ce912cd5c0212329",
+    "bountyId": "165",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "proofmart",
+    "description": "Open-sourced NFT marketplace for poidh.xyz\n\nSite https://proofmart.pages.dev/\nSource: https://github.com/hungraw/proofmart\nMarketplace contract: 0x982FdB7FF3D14a9196f1Db143AE505715E1F9C61 (same on all 3 chains, verified)\n\nFixed-price escrow with pull-based withdrawals and ERC-2981 royalties. \nImmutable contract (no admin, proxy, pause, or market fee possible), and a zero-backend single-file frontend. Every single action in the site can be done directly onchain.",
+    "createdAt": "1797194943",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmVRrBpYZ1mYhgNwbJ8yKUVF9n7X2bxyxtkHq7jxHERYMk",
+    "round": "0"
+   }
   }
  ],
  "legacyEvents": [
@@ -24867,18 +24886,18 @@
  "crossCheck": {
   "source": "rpc:arb1.arbitrum.io",
   "fromBlock": 416593974,
-  "toBlock": 532850767,
-  "primary": 1394,
-  "secondary": 1394,
+  "toBlock": 533055021,
+  "primary": 1395,
+  "secondary": 1395,
   "ok": true
  },
  "completeness": {
-  "atBlock": 532850767,
+  "atBlock": 533055021,
   "bountyCounter": 166,
   "bountyCreatedEvents": 166,
   "bountyIdsMissing": [],
-  "claimCounter": 760,
-  "claimCreatedEvents": 759,
+  "claimCounter": 761,
+  "claimCreatedEvents": 760,
   "claimIdsMissing": [],
   "ok": true
  }

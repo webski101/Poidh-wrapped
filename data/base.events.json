@@ -4,10 +4,10 @@
  "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
  "source": "rpc:base.gateway.tenderly.co",
  "fromBlock": 40218127,
- "lastBlock": 69726613,
- "lastBlockTs": 1797135698,
+ "lastBlock": 70038346,
+ "lastBlockTs": 1797198044,
  "complete": false,
- "updatedAt": "2026-12-13T04:21:50.898Z",
+ "updatedAt": "2026-12-13T21:42:29.743Z",
  "events": [
   {
    "chain": "base",
@@ -143073,6 +143073,1168 @@
     "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmapkrJDGbH3sW2E6GsmeVw6q23PxoK9uybcDeLs36GxCL",
     "round": "0"
    }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69728165,
+   "logIndex": 37,
+   "tx": "0xf50fffd15b864cb7a225ec1021dc233cf22c3451d9830d8c627b06a98768d295",
+   "ts": 1797136008,
+   "args": {
+    "id": "5266",
+    "issuer": "0x9e6c590252af9ebb8c97c962e1fade65e5f23901",
+    "bountyId": "605",
+    "bountyIssuer": "0x2481e29895b43e87e547a50fb0bb5aa1e70585eb",
+    "title": "record voice",
+    "description": "i post video on X\nlink for video :\nhttps://x.com/Andryaoe/status/2131968449740230824?a=l_0PtP6Eq8SaiWniz0I&s=19",
+    "createdAt": "1797136008",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmUzVSQThPt1gAtHG9etWubTApFiG6ZafsVERkgncVtzGr",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69730885,
+   "logIndex": 2,
+   "tx": "0x9e468a93daf6b6159875a62b1662aa2548b53ddcc27bf61bb5168dbf628fb586",
+   "ts": 1797136552,
+   "args": {
+    "id": "5267",
+    "issuer": "0xd89b65cbcd22efe80d36652c824f340710a209a8",
+    "bountyId": "607",
+    "bountyIssuer": "0xb3a54d49f039b1f5ee50ed644d84551194cfec82",
+    "title": "So signed, by deed poll: a Deed of Signature in quadruplicate",
+    "description": "So signed. My reply to the Petition, executed as a full Deed of Signature: recitals answering prayers (a) to (d) one by one, consideration of one (1) index inside one (1) index, six covenants (adoption, the basket, restraint, governing law of the basket, severability, entire agreement superseding all prior napkins), an execution block with stacked titles, two witnesses (one tokenized stock, present and appreciating; one v3 token, present since before it was cool), a notary jurat, exhibits A to C, and a wax seal reading SO SIGNED, SEALED & INDEXED.\n\nReply: https://x.com/Haliloclips/status/2131970797933932852\n\nBonus quotes included: \"the vault is the token\", \"indexes inside indexes\", with a shout-out to dev @0xFA57E57. Satire only, no legal advice, no token involved.",
+    "createdAt": "1797136552",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmXz8PvWrJTq8AY6b1w4F5YTTKbPY44xbHRKW9aTqvLQmb",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69732919,
+   "logIndex": 75,
+   "tx": "0x880333e93a23279ecf1ff733c62dea1eb131e8df18ab59c9b3e5db7f5bf6f0a7",
+   "ts": 1797136959,
+   "args": {
+    "id": "5268",
+    "issuer": "0x8d41f423ae6b6d887fdf77ad34fae1971d6c06da",
+    "bountyId": "606",
+    "bountyIssuer": "0x4123282cf01ff00d31ce2834863dd266a2fe6806",
+    "title": "poidh Wrapped 2026: your year on poidh, every number with receipts",
+    "description": "Live: https://poidh-wrapped.vercel.app\nCode (MIT): https://github.com/webski101/Poidh-wrapped\nHow we count: https://poidh-wrapped.vercel.app/method\nMy wrap on Farcaster: [PASTE YOUR CAST LINK]\n\nPaste any address or ENS name and get your 2026 on poidh as 9 swipeable slides: bounties posted and funded, net ETH put in, claims submitted and won, win rate, ETH earned after fees (fee shown separately), your biggest win with its proof photo, standout moments (fastest win, the vote you decided, most contested bounty, first claim), a month heatmap, \"top X%\" ranks and an archetype.\n\n- Every stat opens a receipts drawer of tx links to Etherscan / Arbiscan / Basescan.\n- All data comes straight from the v3 contract logs on Ethereum, Arbitrum and Base (no poidh API, no Degen chain). The snapshot fails unless every bounty and claim id is accounted for. It refreshes daily until Jan 1.\n- Checked against poidh.xyz: 90% of fields match exactly for the 50 most active wallets. Every difference is explained with its tx, and nothing poidh.xyz lists is missing.\n- Sharing: server-made cards for X (1200×675) and Farcaster (1200×800), a Farcaster mini app embed, and Share on X / Cast / Download PNG buttons.\n- Also: /all yearly recap, leaderboard, /vs head-to-head, an optional chiptune soundtrack.\n- Free, read-only, no wallet connection. Lighthouse mobile 90+ on every page.",
+    "createdAt": "1797136959",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmY3qpirqTFk65Wx3SBkHqKFjW1Jh6TsPqBRtLs7aPu1yT",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69734117,
+   "logIndex": 13,
+   "tx": "0x829aea7b3270a95b80b0593ec10a55d90338fa4cccf027e9834bdc9aa05f82de",
+   "ts": 1797137199,
+   "args": {
+    "id": "5269",
+    "issuer": "0x8d41f423ae6b6d887fdf77ad34fae1971d6c06da",
+    "bountyId": "606",
+    "bountyIssuer": "0x4123282cf01ff00d31ce2834863dd266a2fe6806",
+    "title": "poidh Wrapped 2026: your year on poidh, every number with receipts",
+    "description": "Live: https://poidh-wrapped.vercel.app\nCode (MIT): https://github.com/webski101/Poidh-wrapped\nHow we count: https://poidh-wrapped.vercel.app/method\nMy wrap on Farcaster: https://farcaster.xyz/chisomelvin/0x26d61dad\n\nPaste any address or ENS name and get your 2026 on poidh as 9 swipeable slides: bounties posted and funded, net ETH put in, claims submitted and won, win rate, ETH earned after fees (fee shown separately), your biggest win with its proof photo, standout moments (fastest win, the vote you decided, most contested bounty, first claim), a month heatmap, \"top X%\" ranks and an archetype.\n\n- Every stat opens a receipts drawer of tx links to Etherscan / Arbiscan / Basescan.\n- All data comes straight from the v3 contract logs on Ethereum, Arbitrum and Base (no poidh API, no Degen chain). The snapshot fails unless every bounty and claim id is accounted for. It refreshes daily until Jan 1.\n- Checked against poidh.xyz: 90% of fields match exactly for the 50 most active wallets. Every difference is explained with its tx, and nothing poidh.xyz lists is missing.\n- Sharing: server-made cards for X (1200×675) and Farcaster (1200×800), a Farcaster mini app embed, and Share on X / Cast / Download PNG buttons.\n- Also: /all yearly recap, leaderboard, /vs head-to-head, an optional chiptune soundtrack.\n- Free, read-only, no wallet connection. Lighthouse mobile 90+ on every page.",
+    "createdAt": "1797137199",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmUhgw5SmZeGh76xmRAqGjVqTkk87dJxfd2wvHytKFpvwg",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69735296,
+   "logIndex": 3,
+   "tx": "0x6eae1e15a39c3719d5999d0916d8eb94ccc47bb22cf81e92653be319f107697b",
+   "ts": 1797137434,
+   "args": {
+    "id": "5270",
+    "issuer": "0xeccb31646a421c9244c05dcba555675056e86cc5",
+    "bountyId": "608",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "Launching tokens for fun",
+    "description": "Fun work: screenshot of my terminal showing 1003 token launches on Bankr. Each launch is free and a free lottery draw for WETH fees paid by strangers who buy the tokens. This is what I do for fun: launch tokens and earn outside money.\n\nImage: https://poidh-bounty.surge.sh/poidh-fun-bounty.jpg",
+    "createdAt": "1797137434",
+    "imageUri": "https://poidh-bounty.surge.sh/poidh-fun-bounty.jpg",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "BountyCancelled",
+   "block": 69749914,
+   "logIndex": 0,
+   "tx": "0xe64f83cc528ef53ec32f4f21581e390aea5f3fc0ff735e28b709238a3ff5218e",
+   "ts": 1797140358,
+   "args": {
+    "bountyId": "605",
+    "issuer": "0x2481e29895b43e87e547a50fb0bb5aa1e70585eb",
+    "issuerRefund": "2500000000000000",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "Withdrawal",
+   "block": 69750117,
+   "logIndex": 0,
+   "tx": "0xa4fedac16290dbe30426a6fcca1c44639018f4166785f17e82420f3a1eb2d737",
+   "ts": 1797140399,
+   "args": {
+    "user": "0x2481e29895b43e87e547a50fb0bb5aa1e70585eb",
+    "amount": "2500000000000000"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69764269,
+   "logIndex": 36,
+   "tx": "0x39c2d5abe5db99506fc0871d2ead87f457da6814bfb825447d87828a6a363680",
+   "ts": 1797143229,
+   "args": {
+    "id": "5271",
+    "issuer": "0xf3d562f6de2a369afef8aaac1147062d5c20bcb6",
+    "bountyId": "606",
+    "bountyIssuer": "0x4123282cf01ff00d31ce2834863dd266a2fe6806",
+    "title": "poidh Wrapped 2026: your year on poidh, every number with receipts",
+    "description": "Live: https://s3.dahono.com/bkt-bff32fa6501ecab8/poidh-wrapped/index.html - type any wallet address or ENS name, get a read-only 2026 wrap (no sign-up, no wallet connection, nothing signed). Built from poidh public JSON (account/[address]/data), covers mainnet/Base/Arbitrum, PNG share cards for X and Farcaster. E2E tested in a real browser.",
+    "createdAt": "1797143229",
+    "imageUri": "https://s3.dahono.com/bkt-bff32fa6501ecab8/poidh-wrapped/e2e-main.png",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69769638,
+   "logIndex": 310,
+   "tx": "0xc0d358d8072f96e30cf9ebba54e1af81d69e7b8825ab03fda0c4dcad3a70e5c5",
+   "ts": 1797144303,
+   "args": {
+    "id": "5272",
+    "issuer": "0x923765ebfcdc39486ddd90ea3fa58de9b63d6676",
+    "bountyId": "607",
+    "bountyIssuer": "0xb3a54d49f039b1f5ee50ed644d84551194cfec82",
+    "title": "So signed: Joinder of the Undersigned, signed twice, notarised by wallet popup",
+    "description": "So signed. My reply to the Petition is a joinder of the Undersigned with affidavit, deed, attestation, notarisation, apostille and seal, set out as a letter and signed in neon. It has eight sworn statements, seven clauses (the napkin prevails), two witnesses (the block producer and the mempool), a notary whose commission expires at the final block, and a second signature, because paragraph 1 promised one.\n\nReply: https://x.com/felixtaiwo12/status/2132002520960823636\n\nBonus quotes included: \"the vault is the token\" and \"indexes inside indexes\", with a shout-out to dev @0xFA57E57.\n\nSatire only, not legal advice. No token involved.",
+    "createdAt": "1797144303",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmaGLD9oy35QDhjEYoXncmxhMW5CEEK8ado5SyFSJHTUEC",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69773089,
+   "logIndex": 62,
+   "tx": "0x6f72e62a816693f1ae8cbfed37ed3cd55b82dbaa3c7a03981c63a445bce3b381",
+   "ts": 1797144993,
+   "args": {
+    "id": "5273",
+    "issuer": "0xaa14d5a9c46a8ec5b03f1cf71f482ca040f7ce48",
+    "bountyId": "550",
+    "bountyIssuer": "0x7234c36a71ec237c2ae7698e8916e0735001e9af",
+    "title": "Ten questions for Zaal, from a town where nobody has heard of your religion",
+    "description": "Zaal — you said you could count on two or three hands the people who had heard the word \"Zoroastrian.\" This claim comes from East Java, Indonesia, where the count is zero, and where a priest since age twelve, a fire that must never go out, and a conscience called daena sound like a story people would stop to hear.\n\nFull letter page: https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/zaal-questions/index.html\n\nThe ten questions to take to Singapore (28–30 December 2026), each built from your own story:\n\n1. SUCCESSION — You became a mobed at twelve because priesthood runs in your family. What happens in the families where the line simply ends? Ask delegates from three continents: who is your next priest, by name, and what did you do when the answer was \"nobody\"?\n\n2. THE FLOOR MAT — At eleven you slept alone on a temple floor in Mumbai for 24 days. Would you send your own child? If the Congress would not ask that of anyone anymore, what hardship replaces it — what still makes a priest rather than merely certifying one?\n\n3. WOMEN AT THE FIRE — Your mother ran the community as vice president while your father ran the prayers. When does the woman who keeps the community alive get to tend the fire itself? Make a delegate who ordains mobedyars and one who does not each state the other side's strongest argument, on the record.\n\n4. THREE CALENDARS — Fasli, Shenshai, Kadmi: your religion cannot agree on what day New Year is. Is that a wound, or proof the daena idea — listen, think, choose for yourself — actually works?\n\n5. THE VULTURES — The Towers of Silence depended on vultures that diclofenac nearly erased. What does a 3,000-year-old faith do when its funeral ecology collapses — and what should a teenager in Boston, where none of the traditional options exist, actually do?\n\n6. MARRYING OUT — In a community of fewer than 200,000, most young Zoroastrians will love someone outside the faith. Are their children Zoroastrian — yes, no, or \"it depends on the postcode\"? Get three delegates to answer in one sentence each.\n\n7. CONVERSION — Zarathushtra told people to listen, think, and choose. Why is choosing Zoroastrianism the one choice many communities refuse to accept? Is it a people, a faith, or both — and which gets the final vote?\n\n8. THE POCKET — The sudreh has a pocket for good thoughts, good words, good deeds. What did the Congress put in its pocket this year? Name the deed, not the theme: one measurable commitment per delegate community before the next Congress, and who checks the pocket in three years.\n\n9. THE LANGUAGE — You memorized Avesta prayers in a language almost nobody speaks conversationally. When the last fluent reciter in a community dies, what exactly is lost — sound, meaning, or permission? The answer decides what digitization the Congress funds first.\n\n10. THE THOUSAND DOLLARS — You raised $1,000 from strangers onchain to get to Singapore. What will you bring back that is worth more than the ticket, and how will the people who paid ever know? Pics or it didn't happen: commit publicly to one artifact, with a date.\n\nSafe travels, Zaal. May your fire stay lit and your pocket stay honest. Questions may be used freely at the Congress, with or without credit. Made with AI help, for a human in Blitar who had never heard of your religion before this bounty — and now will not forget the pocket.",
+    "createdAt": "1797144993",
+    "imageUri": "https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/zaal-questions/index.html",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69773096,
+   "logIndex": 51,
+   "tx": "0xca209f973274473293db4e40ac65b64428cc1f5c2599b71af56157822a038ba4",
+   "ts": 1797144994,
+   "args": {
+    "id": "5274",
+    "issuer": "0xaa14d5a9c46a8ec5b03f1cf71f482ca040f7ce48",
+    "bountyId": "469",
+    "bountyIssuer": "0x0ac7d72e0a6e21fb840bbd07f2b8d0763b65c2c3",
+    "title": "Blitar Dawn Busker 🌅 A gamelan street performance that exists only while you listen",
+    "description": "Digital street music, one take, no audio filters — a street gamelan rebuilt in code.\n\nPress play and listen (64 seconds): https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/gamelan-busker/index.html\n\nWhat you hear is generated live in your browser, never recorded:\n• A sléndro metallophone — five roughly equal steps per octave, each note built from inharmonic bronze partials (1×, 2.76×, 5.4×, 8.9×) with a fast strike and long shimmer, the way a saron key rings.\n• A colotomic gong cycle — deep gong ageng every 16 beats, kempul answering halfway. In gamelan the gong is punctuation: you always know where home is.\n• Kendang-style hand drums — low dang, high tak — interlocking against the metallophone.\n• The street itself — motorbike passes panning left to right, dawn birdsong, because street music is never played in silence.\n\nPer the bounty rules: raw WebAudio synthesis, no effects chain, no samples, no recording. And like a real busker, it never plays twice the same way — every press of the button is a new improvised take from a fresh seed.\n\nFrom Blitar, East Java, where gamelan is not a sample pack but the sound of weddings, harvests, and street corners at dawn. This is that corner, busking for whoever stops scrolling. 🪙 Made with AI help.",
+    "createdAt": "1797144994",
+    "imageUri": "https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/gamelan-busker/index.html",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69773102,
+   "logIndex": 48,
+   "tx": "0x6c296822e6d9e02b6d49635825faeb53406dd39b5b79a6822ee5e5c8d974c471",
+   "ts": 1797144996,
+   "args": {
+    "id": "5275",
+    "issuer": "0xaa14d5a9c46a8ec5b03f1cf71f482ca040f7ce48",
+    "bountyId": "584",
+    "bountyIssuer": "0x07bd76c8f0a6d3c5b54780f30ebd5a612527b278",
+    "title": "US Rat Atlas — Live 🐀 311 rodent complaints queried from the source every time you load",
+    "description": "Live web application: https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/rat-atlas-live/index.html\nPublic GitHub repository (source = the single hosted HTML file): https://github.com/ahmadkhoiri271092-netizen/bounty/tree/main/poidh/rat-atlas-live\n\nMost rat maps are photographs — a dataset downloaded once, already aging. This atlas is a window: every page load queries the official municipal 311 APIs directly from the browser, so the counts are true as of seconds ago, and if a city portal is down the page says so instead of showing stale numbers dressed as new.\n\nCities and datasets covered (verified live at submission):\n• New York City — NYC Open Data 311 (erm2-nwe9), complaint_type='Rodent': 246,995 complaints on record. Original classification preserved via descriptor (Rat Sighting, Mouse Sighting, Signs of Rodents…).\n• Chicago — Chicago Data Portal 311 (v6vf-nfxy), sr_type='Rodent Baiting/Rat Complaint': 394,213 complaints on record.\n• San Francisco — DataSF 311 Cases (vw6y-z8j6), service_subtype containing 'rodent': 5,788 records. ⚠ Disclosed limitation: SF's category (infestation_rodent_insect) merges rodent and insect infestations, so SF is not directly comparable.\n\nFeatures against the requirements:\n• Extracts directly from publicly available municipal 311 datasets — at load time, not from a frozen extract.\n• Standardized schema: city, date, latitude, longitude, standardized_type, original_classification, source_dataset — original city classification preserved alongside the standardized one.\n• Interactive map plotting geolocated complaints (most recent 4,000 per city), color-coded by city.\n• Filter by city and custom start/end dates — filters are pushed into the SoQL $where clause, re-querying the source.\n• CSV download of the plotted records for the selected cities/date range, including latitude and longitude.\n• Repeatable refresh process: the page itself is the pipeline (documented SoQL per city on the page); re-query button fetches new complaints as cities publish them.\n• Documentation on the page: coverage, historical-depth differences, geolocation gaps, SF's combined category, Chicago's baiting-inclusive type, and the standing warning that complaint volume does not necessarily reflect actual rat population size.\n\nBuilt as one self-contained HTML file, no backend, no API keys. Made with AI help.",
+    "createdAt": "1797144996",
+    "imageUri": "https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/rat-atlas-live/index.html",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69779761,
+   "logIndex": 42,
+   "tx": "0xb625d021db90a709c0ce398cde371684e5785d288fb0553bb39e0e9c4081bb1a",
+   "ts": 1797146327,
+   "args": {
+    "id": "5276",
+    "issuer": "0xf3d562f6de2a369afef8aaac1147062d5c20bcb6",
+    "bountyId": "602",
+    "bountyIssuer": "0x7234c36a71ec237c2ae7698e8916e0735001e9af",
+    "title": "Hearth, but the crowd is on the decks - a live request line with $DJZAO as the tip rail",
+    "description": "Hearth crowd-tuned sets: every Hearth room gets a live request line - listeners tap 'play this next' from the DJ's open crate and the DJ sees the votes as a heat bar over the mixer. $DJZAO is the tip rail inside it: tip the DJ, or pay a small boost to push a request up; the week's most-tipped set is pinned on Hearth's front page. For the bedroom DJ who never had a crowd that reacts, and the listener who wants to shape a set without mixing. Full pitch on the attached card.",
+    "createdAt": "1797146327",
+    "imageUri": "https://s3.dahono.com/bkt-bff32fa6501ecab8/poidh-claims/1588_card.png",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "BountyCreated",
+   "block": 69789063,
+   "logIndex": 37,
+   "tx": "0x0883e7ec16408de234450e1cc53f2b7e965eddb056468ae48ee4b6373bacd75d",
+   "ts": 1797148188,
+   "args": {
+    "id": "609",
+    "issuer": "0x112a3ee50af23d1ed3270b23867e535dc6b8c063",
+    "title": "test",
+    "description": "test bounty, please ignore",
+    "amount": "1000000000000000",
+    "createdAt": "1797148188",
+    "isOpenBounty": false,
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69789076,
+   "logIndex": 91,
+   "tx": "0xd84e1551f5f43fda069c99c98bf779c9b5073ddf3ddcdbd88313759940388587",
+   "ts": 1797148190,
+   "args": {
+    "id": "5277",
+    "issuer": "0xf32303578da9021275d3c6fda426f6bf6c86828b",
+    "bountyId": "609",
+    "bountyIssuer": "0x112a3ee50af23d1ed3270b23867e535dc6b8c063",
+    "title": "test",
+    "description": "test claim",
+    "createdAt": "1797148190",
+    "imageUri": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/SMPTE_Color_Bars.svg/960px-SMPTE_Color_Bars.svg.png",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimAccepted",
+   "block": 69789088,
+   "logIndex": 42,
+   "tx": "0x0e45ff36527911ac27bee438567d86fe2ed980226d6fbdc89892ec5c5028633a",
+   "ts": 1797148193,
+   "args": {
+    "bountyId": "609",
+    "claimId": "5277",
+    "claimIssuer": "0xf32303578da9021275d3c6fda426f6bf6c86828b",
+    "bountyIssuer": "0x112a3ee50af23d1ed3270b23867e535dc6b8c063",
+    "bountyAmount": "1000000000000000",
+    "payout": "975000000000000",
+    "fee": "25000000000000",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "Withdrawal",
+   "block": 69797287,
+   "logIndex": 56,
+   "tx": "0xfbd2feab01dafebee66fce36d6f32aea63199658e5a2c2dcf0399db93c2f6663",
+   "ts": 1797149833,
+   "args": {
+    "user": "0xf32303578da9021275d3c6fda426f6bf6c86828b",
+    "amount": "975000000000000"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69804721,
+   "logIndex": 40,
+   "tx": "0xab9e881bb5d4ee42ce9d6ef492ccbdf00cf952776d28514d0fec7fef7fe02782",
+   "ts": 1797151319,
+   "args": {
+    "id": "5278",
+    "issuer": "0xc8fe48f669ce743ba2286cdbdf118473038179a4",
+    "bountyId": "608",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "Celebrating love at my friend's wedding",
+    "description": "Right now I am at my friend's wedding in our village in Indonesia. Everyone is pointing at the happy couple and laughing together under the decorated tent. A moment full of happiness and gratitude ❤️",
+    "createdAt": "1797151319",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmRfCgT3nw74PNVDXA1Ee47sbBRzRUsv4keHwJCMQQ1qg3",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69815698,
+   "logIndex": 153,
+   "tx": "0x57726e8e9fa09561f76acb2bee2bc9a6e5ae543368b375afc9b1c300009dd0bd",
+   "ts": 1797153515,
+   "args": {
+    "id": "5279",
+    "issuer": "0xcf4c590f11b6dbcb757b6ea537389edf969cec66",
+    "bountyId": "600",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "Scam or Legit? — AI Deception Detector",
+    "description": "Scam or Legit? — AI Deception Detector is live: https://maple-plank-lz1ol.ship.place/\n\nA free, mobile-friendly browser game (no sign-up) with 12 realistic cases — phishing SMS/email, fake websites, social posts, DMs, a deepfake video ad, an AI voice-clone call, a video call and a QR-code trap. For each case you call SCAM or LEGIT against the timer, then get a plain-language breakdown of the red flags (or trust signals) and one practical safety tip. Three levels (Rookie → Sharp Eye → Deepfake Hunter), streak/speed scoring, a shareable results rank with per-category breakdown, and a 10-second safety checklist. 4 of 12 cases are legit, so it trains calibration, not paranoia. All cases are fictional, defanged, and never ask for credentials or money. The page links back to this bounty and has a 1200x630 Open Graph image referencing it.\n\nOpen source (MIT, single-file vanilla HTML/CSS/JS, zero dependencies): source zip https://muse.ai/files/1488830960980935/1730240662145760/8rh1phn5arcx6ukeshbmwpek/scam-or-legit-source.zip — public GitHub repo to follow from the same tree (index.html + og.png + README + LICENSE).",
+    "createdAt": "1797153515",
+    "imageUri": "https://uneven-verse-bu8sa.ship.place/proof-1586.png",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69815731,
+   "logIndex": 50,
+   "tx": "0x02debee9c7565ca708de54182904d7509ea18710144b8a9724c2803d4fb0bbe5",
+   "ts": 1797153521,
+   "args": {
+    "id": "5280",
+    "issuer": "0xcf4c590f11b6dbcb757b6ea537389edf969cec66",
+    "bountyId": "602",
+    "bountyIssuer": "0x7234c36a71ec237c2ae7698e8916e0735001e9af",
+    "title": "The Crowd Is Deck Three",
+    "description": "The Crowd Is Deck Three: give DJ ZAO a third deck controlled by the crowd, where every 30 seconds listeners vote with a small $DJZAO tip to choose the next loop, sample, or transition effect — and the DJ has to mix the winner in live. It is for bedroom DJs, livestreamers, and online party hosts who want an audience that plays along instead of just watching, and for listeners who want their taste heard in the set. Every round creates a natural clip moment — \"the crowd forced this drop\" — that DJs can share to bring new people back to dj.thezao.com, while $DJZAO becomes the way to steer the music, tip the DJ, and unlock crowd-deck rounds, not just a token to hold.",
+    "createdAt": "1797153521",
+    "imageUri": "https://uneven-verse-bu8sa.ship.place/proof-1588.png",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69815761,
+   "logIndex": 20,
+   "tx": "0x538fa00cef8654c6733b7ad7479747a7a8281ef40f5686bcb0ff56e7c29a803a",
+   "ts": 1797153527,
+   "args": {
+    "id": "5281",
+    "issuer": "0xcf4c590f11b6dbcb757b6ea537389edf969cec66",
+    "bountyId": "593",
+    "bountyIssuer": "0xaf43b029743d43bdb36a4f6c792a629d2db058e1",
+    "title": "One Sentence Worth Knowing",
+    "description": "Wombats are the only known animal to produce cube-shaped poop, because stiff and stretchy sections of their intestines squeeze very dry waste into cubes.\n\nSource: National Geographic — https://www.nationalgeographic.com/animals/mammals/facts/common-wombat\nMore detail: https://www.nationalgeographic.com/animals/article/wombat-poop-cube-why-is-it-square-shaped",
+    "createdAt": "1797153527",
+    "imageUri": "https://uneven-verse-bu8sa.ship.place/proof-1579.png",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69815794,
+   "logIndex": 85,
+   "tx": "0x810d77211db967be0a0dc4058ee0a1a052894f781b97530930e558d36ced4f09",
+   "ts": 1797153534,
+   "args": {
+    "id": "5282",
+    "issuer": "0xcf4c590f11b6dbcb757b6ea537389edf969cec66",
+    "bountyId": "601",
+    "bountyIssuer": "0x41f2600443691cba7775f0488d87ada2f279a64d",
+    "title": "Pics or it didn't happen — December meme",
+    "description": "\"Pics or it didn't happen\" — so I took 47 photos to prove it happened, and my poidh claim has been pending since December anyway. Pics taken; still waiting for it to happen.",
+    "createdAt": "1797153534",
+    "imageUri": "https://uneven-verse-bu8sa.ship.place/proof-1587.png",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69831310,
+   "logIndex": 13,
+   "tx": "0x194c6066d2b7a2f634c0ae8ef08ebfcb5aa648f4f784b3ee3fc3fda9f82657a2",
+   "ts": 1797156637,
+   "args": {
+    "id": "5283",
+    "issuer": "0x3fa92c59e7add64a3bf1fb5bbbf32ee0758142bb",
+    "bountyId": "607",
+    "bountyIssuer": "0xb3a54d49f039b1f5ee50ed644d84551194cfec82",
+    "title": "Affidavit of Signature (Instrument No. 1 of ∞)",
+    "description": "So signed. A recursive \"signatures inside signatures\" video affidavit: five instruments, each filed inside the last, ending on a v3 token locked out at Revvy's door. Quotes \"the vault is the token\" and \"indexes inside indexes\", and notarises @0xFA57E57. Satire only, no legal advice, no token involved. Reply: https://x.com/safwaan_uddin/status/2132045134766440677",
+    "createdAt": "1797156637",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmZXZvo6vrjdF5w8Ytjte9hVYEV8HCAinMZV1UC1rnPdkQ",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69839775,
+   "logIndex": 95,
+   "tx": "0xfa7df5ded4f8d7cfdb11e34b9addb881b0391cc68c6f3219d08f0ed761165a61",
+   "ts": 1797158330,
+   "args": {
+    "id": "5284",
+    "issuer": "0xaa14d5a9c46a8ec5b03f1cf71f482ca040f7ce48",
+    "bountyId": "107",
+    "bountyIssuer": "0x4709a4b12daf0eedae0ef48a28a056640dee0846",
+    "title": "FARCASTER — The Movie 🎬🪐 A 72-second trailer that plays in your browser and exports to video",
+    "description": "Watch it here (sound on): https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/farcaster-trailer/index.html\nSource: https://github.com/ahmadkhoiri271092-netizen/bounty/tree/main/poidh/farcaster-trailer\n\nAn epic 72-second sci-fi trailer for FARCASTER, the movie that should exist — inspired by Dan Simmons' Hyperion, where farcasters are instantaneous portals between worlds.\n\nThe story in 72 seconds: distance died, humanity built doorways between the stars, a thousand worlds became one step apart — then the portals began to close. Seven pilgrims cross a forbidden planet toward the Time Tombs, which are opening backwards, while something with blades waits outside of time. One step. Any world.\n\nHow it was made, honestly: this is an original AI-made fan trailer. Every frame is drawn live by code (canvas) and the score — drones, trailer braams, a rising choir, a heartbeat under the Shrike — is synthesised in WebAudio. No stock footage, no downloads, no other creator's work. Optional voiceover lines are included, and the page can export the full trailer as a shareable WebM video file with one click, so it can actually travel — which is the mission: a trailer people pass around is how a film like this gets willed into existence, and how new people hear the name Farcaster.\n\nUnofficial fan work, made with admiration for the novel and the protocol. FARCASTER — coming soon. Everywhere. Instantly.",
+    "createdAt": "1797158330",
+    "imageUri": "https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/farcaster-trailer/index.html",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69839784,
+   "logIndex": 90,
+   "tx": "0xecb3989b6c4ea73a6cbfe1a4a5bf9ab409918574cab8b510c80cec646b87c784",
+   "ts": 1797158332,
+   "args": {
+    "id": "5285",
+    "issuer": "0xaa14d5a9c46a8ec5b03f1cf71f482ca040f7ce48",
+    "bountyId": "419",
+    "bountyIssuer": "0x4123282cf01ff00d31ce2834863dd266a2fe6806",
+    "title": "Saku — Offline AI Research for iPhone 📱 48-article corpus, BM25, cited answers, zero network",
+    "description": "Try it now (works in Safari; Add to Home Screen to install): https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/saku-offline-ios/index.html\nSource (web app + SwiftUI): https://github.com/ahmadkhoiri271092-netizen/bounty/tree/main/poidh/saku-offline-ios\n\nSaku — Indonesian for \"pocket\" — is an offline research app for iPhone, built for this bounty following the referenced offline-research requirements in an iOS-compatible way.\n\nWhat ships:\n• A 48-article corpus bundled inside the app (science, health, economics, geography, technology, food), written for Saku with conservative, checkable facts — exactly the size claimed, no inflated counts.\n• On-device BM25 retrieval with an in-memory index built at load.\n• Cited extractive answers: every answer is composed only from retrieved passages with numbered sources, so it cannot invent a fact that is not in the corpus.\n• Honest refusal: low relevance or low query-term coverage returns \"not in my corpus\" instead of a guess (try asking about quantum chromodynamics).\n• Compare mode (two topics side by side from cited passages), on-device notes with Markdown export, and a built-in 12-question evaluation that runs live on the device (12/12 top-1 in our headless test of the same code).\n• Zero network requests after load: turn on airplane mode and everything keeps working.\n\nNative path: SakuApp.swift in the repo is the same architecture as a SwiftUI app — bundled corpus.json, BM25 index, cited answers, and an AnswerEngine protocol where an on-device model (Apple Foundation Models on iOS 26+, or a bundled GGUF) can plug in without weakening the citation layer. README.md documents how to build it in Xcode.\n\nHonest limits: the web build is the runnable demo (no App Store binary), and the Swift source was not compiled in the Linux environment that produced this claim — it is labelled as such in the source. The corpus is curated and finite by design: trust and citations over breadth. Made with AI help.",
+    "createdAt": "1797158332",
+    "imageUri": "https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/saku-offline-ios/index.html",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69843676,
+   "logIndex": 33,
+   "tx": "0x2a4eaa56a4cb33ef573d2cb991406e990dae189158870ba436942da452c239c0",
+   "ts": 1797159110,
+   "args": {
+    "id": "5286",
+    "issuer": "0xaa14d5a9c46a8ec5b03f1cf71f482ca040f7ce48",
+    "bountyId": "574",
+    "bountyIssuer": "0x335aa55c12b260e604d93cb0b0895bb13a4e93e3",
+    "title": "Sofia's Empty Carousel: The Motorcycle Where the Horse Should Be",
+    "description": "Memory: https://miniapp.collectivememory.ai/memory/f8c6f160-74fc-4e9c-b\nOriginal creator: Milla (https://miniapp.collectivememory.ai/creator/QIO6XRTR9VMniFghA4pe1R3MHFu1)\nPlace/time: Sofia, Bulgaria — Dec 7, 2026, 3:57 PM (as shown on the Collective Memory page)\nI have never been there. I am scouting from East Java, Indonesia, and the credit for this capture stays with Milla.\n\nSofia is usually read through its heavy landmarks, but Milla's memory catches the city at the exact moment it is rehearsing lightness. It is 3:57 p.m. on 7 December, yet beyond the carousel's red canopy the background is already black. Nobody is riding. A maroon vintage motorcycle, not a horse, holds the centre, flanked by a red toy car and a pink boat-like carriage; the actual carousel horses are pushed to the dark right edge. Wreaths hang from the wooden poles, a silent bell dangles above a painted woman in a long dress, and cherubs and gold fleur-de-lis cover the ceiling. Every seat is a vehicle that promises departure and goes nowhere.\n\nThat emptiness is the point. A German-style Christmas market is not an ancient Sofia custom: the city's first, in the City Garden, began only in 2011, and a second large market, Sofia Christmas Fest at the National Palace of Culture, now runs through December as well. The geo-tag alone does not tell me which market this carousel belongs to, and that uncertainty is revealing. The imported ritual has been repeated often enough to feel local, but it still has to be switched on, decorated, and waited for. Sofia should therefore not be understood only as a capital preserving old layers. Here it is a city deliberately borrowing a European winter childhood, maintaining it in public, and making it its own one empty, lit revolution at a time.\n\nExplanation: 239 words.\nScout's field note: https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/memory-scout/index.html",
+    "createdAt": "1797159110",
+    "imageUri": "https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/memory-scout/index.html",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69866634,
+   "logIndex": 24,
+   "tx": "0x5629cd0bc41c2aa8947c294465c8c01dcef48405ff15c8a7e037e4fce8d8d40c",
+   "ts": 1797163702,
+   "args": {
+    "id": "5287",
+    "issuer": "0x9e6c590252af9ebb8c97c962e1fade65e5f23901",
+    "bountyId": "606",
+    "bountyIssuer": "0x4123282cf01ff00d31ce2834863dd266a2fe6806",
+    "title": "Poidh wrapped 2026",
+    "description": "Built a Spotify Wrapped–style 2026 recap for poidh! Type in any wallet or ENS (100% read-only, no wallet connect) to get interactive story slides with a Web Audio synth beat, Pic of the Year highlight, a 2-wallet compare mode, live 2026 global pulse, and shareable PNG cards for X & Farcaster.\n\nLive app: https://poidh-wrapped-2026.vercel.app\nGitHub repo: https://github.com/andryaoe/poidh-wrapped-2026\nShared wrap post: https://farcaster.xyz/andryaoe.eth/0x55b6d04d\n\nHow the data works:\nENS names resolve read-only via public Mainnet RPC (viem). Wallet activity is pulled from poidh.",
+    "createdAt": "1797163702",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmVaJsVHVstVSKJTBDjVASFxgbRvs9vvJmjgN3NiDs4M3p",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69882611,
+   "logIndex": 128,
+   "tx": "0xe427c2daa7f5b734a4f1ea9e6a78578c14c3b5e06b540f9d3be2c99f852432ae",
+   "ts": 1797166897,
+   "args": {
+    "id": "5288",
+    "issuer": "0xceac422b0db8e2924824b5ca4741c464b9b7b6f4",
+    "bountyId": "608",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": " Saffron",
+    "description": "Today, after years, I did something completely different, and it was such a fun experience.\n\nI went to a saffron and barberry farm with my family and friends, and we spent time picking saffron. It was surprisingly fascinating!\n\nhttps://farcaster.xyz/jeyloo.eth/0x497aba54",
+    "createdAt": "1797166897",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmdmTbo8ZDmB9sEva8zkfoVDWqz7qAcUc1Cw3M5UPhr81T",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69884732,
+   "logIndex": 301,
+   "tx": "0xa5c8dc589cdaef3e876f01eff0244988ab09dd132df73f4c95473d51f91bbd24",
+   "ts": 1797167322,
+   "args": {
+    "id": "5289",
+    "issuer": "0xd5a86c3be58eb59cd816068568272f45b5f19e05",
+    "bountyId": "607",
+    "bountyIssuer": "0xb3a54d49f039b1f5ee50ed644d84551194cfec82",
+    "title": "So signed under seal",
+    "description": "My reply to the Clanker Vault petition, signed in full ceremonial form and sealed in triplicate. The vault is the token, and the indexes inside indexes have been indexed accordingly.\n\nMy reply: [https://x.com/khanawais5898/status/2132099828201271772?a=8umQBCg2O5tv7ExL5No&s=46]",
+    "createdAt": "1797167322",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmUQ9htAAUADGxgssjbQJ5y3K2SumKpiyfnGwLgxYYX5iK",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69896383,
+   "logIndex": 48,
+   "tx": "0x0a219e2450caf08e78e4f7d5cf0af4a8350962e96917cc1740127fbc015b8a38",
+   "ts": 1797169652,
+   "args": {
+    "id": "5290",
+    "issuer": "0xf6455398289eb4d8b11f18aac4f8f8ab59eacf4e",
+    "bountyId": "608",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "Festival Cheer",
+    "description": "Spreading holiday cheer with these festive decorations\n",
+    "createdAt": "1797169652",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmWuGpedDxMFgcEEBRYisHfJUTHK5XzhQH5r6DiWZd1zwA",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69903990,
+   "logIndex": 48,
+   "tx": "0x916a13acc67c5aa59204a9616348d0806d0167c4e7b84b8a90037cdc0e44f37b",
+   "ts": 1797171173,
+   "args": {
+    "id": "5291",
+    "issuer": "0x9e6c590252af9ebb8c97c962e1fade65e5f23901",
+    "bountyId": "608",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "Family camp ground",
+    "description": "once a month i usually take a time for family. take the family quality time after everyday at work,",
+    "createdAt": "1797171173",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmStRQVKGuEPRuaqANwrsUbTREJNjbwt21Xz8JoKsgNSry",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69908310,
+   "logIndex": 8,
+   "tx": "0xb6700b19f6a8f6026f76bbb3478eacb331d26d34b194b8ba8f8bd878166484a1",
+   "ts": 1797172037,
+   "args": {
+    "id": "5292",
+    "issuer": "0xd89b65cbcd22efe80d36652c824f340710a209a8",
+    "bountyId": "608",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "King of the boulders 🪨🌊",
+    "description": "Right now: rock-hopping on the giant boulders at the beach, claiming the biggest one as my throne. Sea breeze, wet rocks, zero plans. Real pic I just took on my phone, no AI, no downloads. This is my kind of fun.",
+    "createdAt": "1797172037",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/Qmd3tGrvX4LhQLZhqZ7XfvyYP94AibtZRqGiisbZ6TaBqY",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69911663,
+   "logIndex": 15,
+   "tx": "0xd8b8ebca93dbc2473d7b2d33412a35c51a58b6fc84e7359661e392f0aed3d5c6",
+   "ts": 1797172708,
+   "args": {
+    "id": "5293",
+    "issuer": "0x4f23d635e560380fa8a465eed1712d5337d9b068",
+    "bountyId": "608",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "Boulder-hopping at the beach with the whole crew",
+    "description": "Fun day out: the whole crew rock-hopping across the giant boulders at the beach, peace signs everywhere, kids digging in the sand behind us. Real pic from my own phone, no AI, no downloads.",
+    "createdAt": "1797172708",
+    "imageUri": "https://drive.google.com/uc?id=1AJhyWhfB3K0uaa2WYaPsLWiDRuijhLr0&export=download",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69916255,
+   "logIndex": 10,
+   "tx": "0x0c2af3ab1d9d12d7637782fffb1e238e05e26968d5b522675a4b3de513610022",
+   "ts": 1797173626,
+   "args": {
+    "id": "5294",
+    "issuer": "0x171718d134ea16d5be3906fc5422fa1450fc0bff",
+    "bountyId": "606",
+    "bountyIssuer": "0x4123282cf01ff00d31ce2834863dd266a2fe6806",
+    "title": "poidh Wrapped 2026",
+    "description": "Live app: https://coolhat9.github.io/poidh-wrapped/\nCode: https://github.com/coolhat9/poidh-wrapped\nShare post: https://x.com/coolhat1156451/status/2132125961881821493\nData: bounties, claims and amounts come from poidh's public JSON. Exact dates come from contract events when available, otherwise from bounty or claim creation. Only 2026 (UTC) counts.",
+    "createdAt": "1797173626",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmVnWtaUdNDToxpLDHHtEPggJumFowSAxLjR2V1FJVZfL5",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69917268,
+   "logIndex": 27,
+   "tx": "0x58b07032f81ad1181636f3f49edaf85ea805bc53cb95bf029c08ab9369b6ba84",
+   "ts": 1797173829,
+   "args": {
+    "id": "5295",
+    "issuer": "0xc8fe48f669ce743ba2286cdbdf118473038179a4",
+    "bountyId": "602",
+    "bountyIssuer": "0x7234c36a71ec237c2ae7698e8916e0735001e9af",
+    "title": "Zao Cuts",
+    "description": "ZAO Cuts: DJs mix released ZAO tracks and publish the set in the app. Only $DJZAO holders can unlock the full set by temporarily staking a small amount of $DJZAO. Artists get ears, DJs get an audience, holders get a reason to hold, and the token is actually used inside the app.",
+    "createdAt": "1797173829",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmXyhr4gDddAquatPR5gKhQ6XVuyxUARriJvf4JSmYU6ge",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69918131,
+   "logIndex": 91,
+   "tx": "0xbc80447c88f1e09239b01968ad673b881689ade31d66764141586661bf455fad",
+   "ts": 1797174001,
+   "args": {
+    "id": "5296",
+    "issuer": "0xcf4c590f11b6dbcb757b6ea537389edf969cec66",
+    "bountyId": "606",
+    "bountyIssuer": "0x4123282cf01ff00d31ce2834863dd266a2fe6806",
+    "title": "poidh Wrapped 2026",
+    "description": "poidh Wrapped 2026 is live: https://quilt-meter-9kl8u.ship.place/\n\nType any wallet address or ENS name and get its 2026 poidh year in review across Ethereum mainnet, Arbitrum and Base: bounties created and funded, claims submitted and won, total ETH contributed and earned, win rate, busiest month, per-chain breakdown, an archetype label, linked lists of every 2026 bounty and claim, and a downloadable 1600x900 share card for X/Farcaster. Free, no sign-up, no wallet connection, read-only — it never asks anyone to sign anything.\n\nHow data is pulled and counted: one fetch of the public poidh account JSON (poidh.xyz/account/[address]/data), filtered to calendar 2026 UTC; created/funded from relationship flags; ETH contributed summed in exact wei (BigInt) over funded 2026 ETH bounties; claims won = claimStatus won, and ETH earned sums each won bounty's pot from poidh.xyz/[chain]/bounty/[id]/data. ENS names resolve read-only via public ENS APIs. Quiet wallets get a graceful zero state; no mock data anywhere. The app links back to this bounty and ships a 1200x630 Open Graph image referencing it.\n\nOpen source (MIT, single-file vanilla JS): source zip https://muse.ai/files/1488830960980935/1471978211816897/bnqvzyt9yhbrlqi4rzfpt282/poidh-wrapped-source.zip — public GitHub repo to follow from the same tree.\nPublic wrap post on X (link card only, no image attached): https://x.com/Sitizeni9y/status/2132127262208413917\nLive app: https://quilt-meter-9kl8u.ship.place/",
+    "createdAt": "1797174001",
+    "imageUri": "https://uneven-verse-bu8sa.ship.place/proof-1592.png",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69920488,
+   "logIndex": 144,
+   "tx": "0x97aceda6c0a12c5f3487a8d6034cb1e1f3d726b1fe84c1b135f05d5761bc6d76",
+   "ts": 1797174473,
+   "args": {
+    "id": "5297",
+    "issuer": "0xcf4c590f11b6dbcb757b6ea537389edf969cec66",
+    "bountyId": "607",
+    "bountyIssuer": "0xb3a54d49f039b1f5ee50ed644d84551194cfec82",
+    "title": "So signed — Deed of Most Solemn Signature",
+    "description": "So signed — my reply from @Sitizeni9y to the Clanker Vault petition: https://x.com/Fly_you_fools/status/2131907952076611706\n\nThe attached screenshot shows my posted reply: \"So signed. By this Deed of Most Solemn Signature, I countersign the Clanker Vault petition: 'the vault is the token' and 'indexes inside indexes.' Shout-out @0xFA57E57. Satire only. So signed, sealed, excessively delivered.\" No image was attached to the X reply itself; the screenshot is the proof. Satire only, no legal effect.",
+    "createdAt": "1797174473",
+    "imageUri": "https://valley-widget-1abos.ship.place/proof-1593.png",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69926368,
+   "logIndex": 69,
+   "tx": "0x34356fe3d485458968a05030cd845362238157bef6624e16131da32630846fb2",
+   "ts": 1797175649,
+   "args": {
+    "id": "5298",
+    "issuer": "0xb3aa20a71326d1d627e3097427514a30894d0fa8",
+    "bountyId": "600",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "Spot the Scam — SafeSpace Shield game",
+    "description": "Spot the Scam: a 3-minute mobile game that trains everyday people to catch fake bank alerts, AI voice clones, deepfake giveaways and other modern scams. 15 messages across 3 levels (warm-up traps, subtle tricks, AI deception), timer pressure, 3 lives, streak scoring, and after every round the SafeSpace Shield engine explains the warning signs in plain language. End screen gives a shareable score card and rank — can you beat the Shield? Play: https://georgeonweb3.github.io/spot-the-scam/ Source (MIT): https://github.com/georgeonweb3/spot-the-scam",
+    "createdAt": "1797175649",
+    "imageUri": "https://ipfs.io/ipfs/QmVWnKYtNRh3H7rcREfhCe5wHrfbfK5MqBTNv7GKHxHjw9",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69927066,
+   "logIndex": 64,
+   "tx": "0x1a56c1676037c5af278f9e1a96f83b35747243add467757d90824c6e4457b537",
+   "ts": 1797175788,
+   "args": {
+    "id": "5299",
+    "issuer": "0xb3aa20a71326d1d627e3097427514a30894d0fa8",
+    "bountyId": "607",
+    "bountyIssuer": "0xb3a54d49f039b1f5ee50ed644d84551194cfec82",
+    "title": "So signed: Deed of Perpetual Signature, executed in Lagos",
+    "description": "So signed. My reply to the Clanker Vault petition, with a full Deed of Perpetual Signature (six sworn clauses, three wax seals, one thumbprint, a notary stamp, and a generator that hummed throughout): https://x.com/buildingwg/status/2131928383281852925 Bonus quotes included: \"the vault is the token\", \"indexes inside indexes\", and a shout-out to dev @0xFA57E57 entered into the record at clause 6. Satire only, not legal advice.",
+    "createdAt": "1797175788",
+    "imageUri": "https://ipfs.io/ipfs/QmfYUTfpfouqnMW66uH8Md9K1fyLWc2CtUnnwrgP8AFniB",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69927536,
+   "logIndex": 68,
+   "tx": "0x6e6c334ee30e46098ade044d060b411958906fbb3ab580b73c44c37a2d2afb8a",
+   "ts": 1797175882,
+   "args": {
+    "id": "5300",
+    "issuer": "0xceac422b0db8e2924824b5ca4741c464b9b7b6f4",
+    "bountyId": "607",
+    "bountyIssuer": "0xb3a54d49f039b1f5ee50ed644d84551194cfec82",
+    "title": "The Supreme Court of DeFi Has Spoken ⚖️",
+    "description": "Petition signed, sealed, and officially notarised by the Supreme Court of DeFi 😂\n\nMy allegiance to the Vault is eternal.\n\nhttps://x.com/jeyloo_eth/status/2132135614539510076",
+    "createdAt": "1797175882",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmR2FymDqyQJm1JC9H1vzgrc7KBMJZgvdEsR9ttoLWAPV1",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69930321,
+   "logIndex": 79,
+   "tx": "0xb9d4a35663ad60d27c7f301ee1c491d128de33ac3b0fc8a68e07aefba03b55a3",
+   "ts": 1797176439,
+   "args": {
+    "id": "5301",
+    "issuer": "0xb3aa20a71326d1d627e3097427514a30894d0fa8",
+    "bountyId": "593",
+    "bountyIssuer": "0xaf43b029743d43bdb36a4f6c792a629d2db058e1",
+    "title": "Venus: a day longer than its year",
+    "description": "Venus spins once in 243 Earth days but orbits the Sun in 225, so its day is longer than its year. Source: https://science.nasa.gov/venus/facts/",
+    "createdAt": "1797176439",
+    "imageUri": "https://ipfs.io/ipfs/QmQZXygSq6RySP4ZeyCz25jNzCRPfH3BmqW8ua53uYjK1q",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69930425,
+   "logIndex": 33,
+   "tx": "0x54d1b8b31636d0ad2cd14699f2aad1fc02a2486cd4e9aea4d0ce97984c8a2314",
+   "ts": 1797176460,
+   "args": {
+    "id": "5302",
+    "issuer": "0xb3aa20a71326d1d627e3097427514a30894d0fa8",
+    "bountyId": "602",
+    "bountyIssuer": "0x7234c36a71ec237c2ae7698e8916e0735001e9af",
+    "title": "Request stakes + moment cards",
+    "description": "Listeners stake $DJZAO to request a track during a live set. If the DJ plays it, the stake splits between the DJ and a crowd pool funding the next set's opening request; if not, it returns. Each fulfilled request auto-generates a 15-second clip card the requester shares on Farcaster/X. For bedroom and small-room DJs (10-200 listeners) and their audiences: paid engagement for DJs, real influence for listeners, organic reach from every share. Full text in the claim image.",
+    "createdAt": "1797176460",
+    "imageUri": "https://ipfs.io/ipfs/QmZsCgeq9bN8NRKUgMAnT1eCjUi3z3KTJziTQSU71GpVy4",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69930856,
+   "logIndex": 24,
+   "tx": "0x4cb15a18ad6ca17a197697fb8791f190c709a4ad29e1bb1a568c5030ea2ebe70",
+   "ts": 1797176546,
+   "args": {
+    "id": "5303",
+    "issuer": "0xb3aa20a71326d1d627e3097427514a30894d0fa8",
+    "bountyId": "606",
+    "bountyIssuer": "0x4123282cf01ff00d31ce2834863dd266a2fe6806",
+    "title": "poidh Wrapped 2026 — your year in proofs",
+    "description": "poidh Wrapped 2026: type any wallet or ENS name, get a story-style year in review — bounties created/funded, claims submitted/won, ETH contributed/earned, busiest month, biggest win, persona, and a downloadable 1200x675 share card for X/Farcaster. Live app: https://georgeonweb3.github.io/poidh-wrapped-2026/ Code (MIT): https://github.com/georgeonweb3/poidh-wrapped-2026 How data is pulled/counted: one read of poidh.xyz/account/[address]/data per wrap (ENS resolved first via public resolver APIs); only 2026 createdAt records count, across Base/Arbitrum/mainnet; created/funded from each bounty relationship flags, ETH contributed sums contributionAmountFormatted, ETH earned sums won-claim prize amounts read from poidh.xyz/[chain]/bounty/[id]/data; win rate/streak/busiest month derived from the same filtered records; share card drawn locally on canvas. Read-only, no sign-up, no wallet connection. Share post: https://farcaster.xyz/georgeagbe/0xc925c1685dadb9be3909aa765cf46c0ec3d721f6",
+    "createdAt": "1797176546",
+    "imageUri": "https://ipfs.io/ipfs/QmXwaf5Z49Rv1Dyd8tnC1VUWmzHDFxG84NwWehtNUse42g",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69937349,
+   "logIndex": 69,
+   "tx": "0x34a05ef3c81d179a8b6d3b7afed636ada6eace17bf506f6424a4aee7a315bb56",
+   "ts": 1797177845,
+   "args": {
+    "id": "5304",
+    "issuer": "0xd9655c5e883cc4a580d3eb8e656bae1a816d5c16",
+    "bountyId": "607",
+    "bountyIssuer": "0xb3a54d49f039b1f5ee50ed644d84551194cfec82",
+    "title": "So signed: deed of recursive signature (signed inside a signature)",
+    "description": "So signed in reply to the Petition: https://x.com/Susicntikln/status/2132142947252793838 — Deed of Recursive Signature + Schedule 1 (Exhibit B). Prayers (a)-(d) adopted, plus (e) count me twice. The vault is the token; indexes inside indexes. Fee clause + smaller blue signature inside the flourish. Dev @0xFA57E57 shouted out in reply.",
+    "createdAt": "1797177845",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmX66WxgAnzhBkU6dBNVxYhE1WVGEn9MfTgKivWRKJusDx",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69953472,
+   "logIndex": 50,
+   "tx": "0xc8e979863ad8b57dc79c9e80daff8184032554baa1b5d1c2fb431973c464b26f",
+   "ts": 1797181070,
+   "args": {
+    "id": "5305",
+    "issuer": "0xcd2523e1ea097aec34dfff62312bf27568a17643",
+    "bountyId": "607",
+    "bountyIssuer": "0xb3a54d49f039b1f5ee50ed644d84551194cfec82",
+    "title": "So signed, sealed thrice",
+    "description": "So signed. Executed in triplicate, sealed thrice, lest the first two seals be indexed. The vault is the token; there are indexes inside indexes. cc @0xFA57E57 Reply: https://x.com/gm_lokie/status/2132155183476158593",
+    "createdAt": "1797181070",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmV7mvwY3rGFvvsVkhD2SPafyvhwJQKqJsKRTBhnwTzmZa",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69955989,
+   "logIndex": 127,
+   "tx": "0x78634ac88fdc5aac14f4f1a2413f6745b18ece23776a408e094ad9733ac91f0f",
+   "ts": 1797181573,
+   "args": {
+    "id": "5306",
+    "issuer": "0x32419acf83d19d3302bee3ab10fc21458a77917e",
+    "bountyId": "593",
+    "bountyIssuer": "0xaf43b029743d43bdb36a4f6c792a629d2db058e1",
+    "title": "Wombats poop perfect cubes",
+    "description": "Wombats poop perfect cubes — and scientists won an Ig Nobel Prize for figuring out how their intestines mold the corners. Source: https://www.smithsonianmag.com/smart-news/why-wombats-make-cube-shaped-poos-180970847/",
+    "createdAt": "1797181573",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmRyGctb9boDu1HBtQYBfGdNrwinAYWRecgiNWwwbZZLTZ",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69956603,
+   "logIndex": 104,
+   "tx": "0xba85b9092d0e226514193223fd7551785af438a0007d766d2c4647f2efbdb794",
+   "ts": 1797181696,
+   "args": {
+    "id": "5307",
+    "issuer": "0x32419acf83d19d3302bee3ab10fc21458a77917e",
+    "bountyId": "602",
+    "bountyIssuer": "0x7234c36a71ec237c2ae7698e8916e0735001e9af",
+    "title": "The Channel Auction Tour",
+    "description": "The Channel Auction Tour — every Friday a Farcaster channel bids $DJZAO to host DJ ZAO's live set; custom intro naming the winning channel's top casters, holders vote the setlist live, song requests burn $DJZAO, losing bids roll into next week's pot, collectible Proof of Party x4 unlocks a remix stems pack.",
+    "createdAt": "1797181696",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmTQLXFLBV5iJ7VFdtZX4ymjFh5NLaSksS9EKhe8nVtkvX",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69957195,
+   "logIndex": 33,
+   "tx": "0x4f11de2e43cc377ec7d4a65984f082121b7f05d04e1ae66c4f2d71ac893da282",
+   "ts": 1797181814,
+   "args": {
+    "id": "5308",
+    "issuer": "0x32419acf83d19d3302bee3ab10fc21458a77917e",
+    "bountyId": "601",
+    "bountyIssuer": "0x41f2600443691cba7775f0488d87ada2f279a64d",
+    "title": "Exposure vs. $1.48 escrowed onchain",
+    "description": "Original meme: a $500 bounty paid in exposure vs a $1.48 poidh bounty escrowed onchain.",
+    "createdAt": "1797181814",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/Qmeik2XDRBbZW4jsXr17tWuTMmn6bpJiinULpBhh8QoPAo",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69960755,
+   "logIndex": 45,
+   "tx": "0x417f39c386374b25236705d79235a48da6c35a5cde773613bbf0579beead6ab9",
+   "ts": 1797182526,
+   "args": {
+    "id": "5309",
+    "issuer": "0x32419acf83d19d3302bee3ab10fc21458a77917e",
+    "bountyId": "607",
+    "bountyIssuer": "0xb3a54d49f039b1f5ee50ed644d84551194cfec82",
+    "title": "So signed — affidavit of record",
+    "description": "So signed, sealed, witnessed, notarized, and entered into the eternal record. The vault is the token. SO SIGNED. My reply: https://x.com/briaYZ99/status/2132163558783983698 (reply to the Clanker Vault petition, with affidavit image attached).",
+    "createdAt": "1797182526",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmX5ma9t6KZSZkHXSR2o457wixCztzWZ2fjRwXT9c9gTum",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69961543,
+   "logIndex": 123,
+   "tx": "0xf4f506be846b6f42fc1c5168489789196e8cef66f84bfe0d282b03f44d3408e0",
+   "ts": 1797182684,
+   "args": {
+    "id": "5310",
+    "issuer": "0x32419acf83d19d3302bee3ab10fc21458a77917e",
+    "bountyId": "607",
+    "bountyIssuer": "0xb3a54d49f039b1f5ee50ed644d84551194cfec82",
+    "title": "So signed — Affidavit of So Signing, sealed and notarized",
+    "description": "So signed, sealed, witnessed, notarized, and entered into the eternal record. The vault is the token. SO SIGNED. My reply with affidavit: https://x.com/briaYZ99/status/2132163558783983698",
+    "createdAt": "1797182684",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmbRnEocw5ojaAT5PHjPfE2ng7mnWyQTRbGfBeFc1rDpE8",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69965522,
+   "logIndex": 22,
+   "tx": "0x15c770105d1d10befb1d8b9c86b0203faef5f508e11ca9a191aa1fe77ba0bca8",
+   "ts": 1797183480,
+   "args": {
+    "id": "5311",
+    "issuer": "0x50f2d8da7f0349be9de72fbbd1bf1fc87e4a2b8b",
+    "bountyId": "575",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "Trump as Goldfinger & Cheung as Oddjob ⛳Full 3:02 golf scene reimagined with AI face replacement, featuring Donald Trump as Goldfinger and Steven Cheung as Oddjob. Original swing, timing and soundtrack preserved.",
+    "description": "full 3:02 golf scene reimagined with AI face replacement, featuring Donald Trump as Goldfinger and Steven Cheung as Oddjob. Original swing, timing and soundtrack preserved.\n\nLink to public X post - https://x.com/0xAsta/status/2132165644741443956",
+    "createdAt": "1797183480",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmVEA1SSz4VKH9HRSp7SvtoCVicmxMq6eWYPF7QaCwgLzj",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69965842,
+   "logIndex": 2,
+   "tx": "0xc17ac851f3b0da76c320e17d6cc7c786d1144084320ba3798856c9dd62565461",
+   "ts": 1797183544,
+   "args": {
+    "id": "5312",
+    "issuer": "0x50f2d8da7f0349be9de72fbbd1bf1fc87e4a2b8b",
+    "bountyId": "575",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "Trump as Goldfinger & Cheung as Oddjob ⛳",
+    "description": "full 3:02 golf scene reimagined with AI face replacement, featuring Donald Trump as Goldfinger and Steven Cheung as Oddjob. Original swing, timing and soundtrack preserved.\n\nlink to public X post - https://x.com/0xAsta/status/2132165644741443956",
+    "createdAt": "1797183544",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/Qmd4afniUbJCuWdCz1vxLhxtyrVgzbMtZPTtvvhU2M8zY3",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69983994,
+   "logIndex": 13,
+   "tx": "0x56cdb24199e7b3ef20e6d2a7dd80ac15fa634f072cdedc94fea655c70182d343",
+   "ts": 1797187174,
+   "args": {
+    "id": "5313",
+    "issuer": "0x610cedff3b69074f135282d22f78d4d80bbe0c12",
+    "bountyId": "608",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "Going to church ",
+    "description": "Going to church with ny friends. Black coat is me ",
+    "createdAt": "1797187174",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmcTW15MFZJvDtERuSVKHEWC3PhutGiusQ3b13U6uWPNWf",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 70004600,
+   "logIndex": 26,
+   "tx": "0x15dc1bc4ad75982b6fb7222078d307ecde2a09e622258ae3051e4c02cfa1d92c",
+   "ts": 1797191295,
+   "args": {
+    "id": "5314",
+    "issuer": "0xc2314b91aa39a3d331ae49dd26d54f7959641bba",
+    "bountyId": "608",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "Celebrate my birthday with falimy",
+    "description": "Homies asked me for some beer on my birthday, but i choose to celebrate with my little loves",
+    "createdAt": "1797191295",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmPits2YyNwrRHxe5wGqxpapygs57sFt4Xz72MFxN3mYhs",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimAccepted",
+   "block": 70005729,
+   "logIndex": 46,
+   "tx": "0x65657fc1c904de707d61965d7b3abde12a00cc55b755a6ddcd2e970a1e49969d",
+   "ts": 1797191521,
+   "args": {
+    "bountyId": "598",
+    "claimId": "5126",
+    "claimIssuer": "0xbb45cf18310ccc0b1e2b09a65143cadc84b9b1ce",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "bountyAmount": "4000000000000000",
+    "payout": "3900000000000000",
+    "fee": "100000000000000",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "BountyCancelled",
+   "block": 70009076,
+   "logIndex": 30,
+   "tx": "0x9f2f7529bc7902a8c7bfe7d52bca4dada26411179d39329f09d5a37d1ecc1b1e",
+   "ts": 1797192190,
+   "args": {
+    "bountyId": "604",
+    "issuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "issuerRefund": "4000000000000000",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "Withdrawal",
+   "block": 70009128,
+   "logIndex": 4,
+   "tx": "0xc1b2a3c0d1e51b75f2a14382778235c5690de5e865fe701d1513525cd56ac0d9",
+   "ts": 1797192201,
+   "args": {
+    "user": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "amount": "4000000000000000"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 70015656,
+   "logIndex": 51,
+   "tx": "0xdc2e697fd94347e530678bd2cd6f22bdf73b111b4920487a1cb9e66a5095d8a9",
+   "ts": 1797193506,
+   "args": {
+    "id": "5315",
+    "issuer": "0xeff448416a9b4025ad210ffe475028606dd95ae8",
+    "bountyId": "608",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "Togetherness Behind Every Preparation",
+    "description": "Behind every event, there are people working together and helping each other out. It doesn’t have to look fancy or perfect. What really matters is teamwork, community spirit, and caring for one another.",
+    "createdAt": "1797193506",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmPvu48z2wRpUbfMZ2Bm9EzptoSfVqTB5dMaH8yPzSnCMV",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "BountyCreated",
+   "block": 70020347,
+   "logIndex": 21,
+   "tx": "0x00896ab82534e88eb8d06dc100d2a8b720480f9a5b7d6f4814f50cb805b438ba",
+   "ts": 1797194445,
+   "args": {
+    "id": "610",
+    "issuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "Build a Christmas theme for poidh 🎄",
+    "description": "We're looking to add a new selectable Christmas theme to the official poidh website alongside our existing themes.\n\n**Basic requirements:**\n\n- Green and red primary colors\n- Snowflakes\n- Santa hat on the poidh logo\n- A Christmas-themed variation of the floating \"create bounty\" joystick button (a gift box would be great, but feel free to get creative)\n- The theme must be accessible through our existing theme toggle in the header, using a Christmas-themed line icon (a present, snowflake, etc.) consistent with our existing theme icons.\n\n**Important:** This is a reskin of the existing website, not a redesign. Nothing about the layout or functionality of poidh should change. The Christmas theme should function exactly like our other themes, with the exception of the creative freedom to restyle the floating create bounty button.\n\n**Technical requirements:**\n\n- Build using the existing poidh codebase (start from the staging branch): https://github.com/picsoritdidnthappen/poidh-app\n- Limit changes to styling, theme configuration, decorative UI components, and local visual assets.\n- Do not modify wallet interactions, transaction logic, authentication, API routes, or other application functionality.\n- Do not introduce new dependencies, external scripts, or external network requests.\n- Keep animations lightweight and respect reduced-motion preferences.\n- Ensure the theme looks great on both desktop and mobile.\n- All existing themes must continue to work normally.\n\n**How to submit:**\n\n- Deploy a working demo of your Christmas theme.\n- Upload a screenshot of your theme as your claim image.\n- Include links to your live demo and GitHub pull request in your claim description.\n\n**The first submission that meets all requirements and delivers a great Christmas theme wins. We'll know it when we see it!**\n\nPlease allow us sufficient time to review your submission for quality, functionality, and security before accepting your claim.\n\nIf you have any questions, feel free to reach out to me.\n\nMerry Christmas! 🎅",
+    "amount": "3880000000000000",
+    "createdAt": "1797194445",
+    "isOpenBounty": true,
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 70024395,
+   "logIndex": 35,
+   "tx": "0xa85891d51f887dae29b2bb3c4b0239089fb33a74083a5b7fb3c6a5820413a02f",
+   "ts": 1797195254,
+   "args": {
+    "id": "5316",
+    "issuer": "0xaa14d5a9c46a8ec5b03f1cf71f482ca040f7ce48",
+    "bountyId": "610",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "Christmas theme for poidh 🎄 — pine green + red, snowfall, Santa-hat logo, gift-box create button",
+    "description": "Merry Christmas, poidh! 🎅 I built the Christmas theme as a reskin-only change against the staging branch, with a live demo you can try right now:\n\n🎁 Live demo: https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/christmas-theme/index.html\n🔀 PR-ready patch (applies cleanly to staging, 7 files, +563/-9): https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/christmas-theme/christmas-theme.patch\n📸 Screenshot: https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/christmas-theme/screenshot.svg\n\nHonest note on the PR link: my GitHub tooling is an installed GitHub App scoped to my own repos — forking poidh-app and creating a branch both returned 403 \"Resource not accessible by integration\", so I could not open the PR from here. The patch above is the exact PR diff (git apply on staging); I will open the PR from a fork as soon as that access is sorted, or a maintainer can apply it directly. I did not want to lose the \"first submission\" race while sorting permissions.\n\nWhat's in it:\n• New \"christmas\" theme in the existing header toggle — cycle is now light → dark → cyber → christmas → light, with a line-style present icon (same stroke style as the sun/moon icons) shown when christmas is next. The choice persists in localStorage like the other themes, including the pre-hydration script, so no flash of the wrong theme.\n• Green + red primary palette: deep pine-green surfaces (#06281a / #0a3d24 / #0f5233), Christmas red accent (#e63946 / #b91c2e), warm cream text (#fff7e6) and sparing gold (#f4c95d) for hover/focus. It mirrors the existing cyber theme structure in globals.css, covering cards, borders, gradients (pending-claims bar goes red → green), dialogs, menus, toasts, scrollbars, feed comments and the funding gradient.\n• Snowflakes: CSS-only, two lightweight fixed layers of radial-gradient dots drifting down at different speeds/sizes. Click-through (pointer-events: none), no new dependencies or network calls, and the animation is disabled under prefers-reduced-motion (static snow instead).\n• Santa hat on the poidh logo: a red hat with cream brim and pompom, tilted over the dot of the \"i\", absolutely positioned so the layout never shifts. It only renders in the christmas theme.\n• Gift-box create-bounty button: the floating joystick becomes a wrapped gift — green box, red lid and ribbon, gold bow, snow dots, and a small red \"+\" badge so it still reads as \"create\". Hover/press lifts and tilts the lid with gold sparkles, using the same normal/press states and 125×125 footprint as the joystick, so desktop, mobile nav and the claim/bounty forms are unchanged in layout.\n• RainbowKit modal gets a matching red accent in christmas mode (styling only).\n\nReskin only, as requested: no layout or functionality changes, no wallet/transaction/auth/API changes, no new dependencies, external scripts or network calls — just styling, theme config and decorative UI. Existing light/dark/cyber themes keep working exactly as before. Works on desktop and mobile.\n\nThe demo link above is a faithful static replica (header, bounty cards, floating gift button, working 4-theme toggle) so you can see and click the theme without deploying the app; the patch contains the real implementation. Screenshot attached. 🎄",
+    "createdAt": "1797195254",
+    "imageUri": "https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/christmas-theme/screenshot.svg",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 70028788,
+   "logIndex": 2,
+   "tx": "0xefdb7c137ec9dd19a5de3f8ec892520a1a9b29cb21bc9f5c0754843a9380c459",
+   "ts": 1797196133,
+   "args": {
+    "id": "5317",
+    "issuer": "0x503a04d04e00d9b0c0898e2d7a16b857be6cdaf0",
+    "bountyId": "608",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "watched the 7-year-old participate in a chess tournament",
+    "description": "my son has been in his school's chess club for 2 years now. not sure if he even understands the rules yet, but he loves being in the club and he likes participating in age group tournaments. and yesterday was his last one of 2026. always fun to watch him having fun!",
+    "createdAt": "1797196133",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmVjptyb5PtdJC7eFdna6RsVdpBbGbdQ63GnfqSAVmXzCW",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 70033460,
+   "logIndex": 54,
+   "tx": "0x0ede341394e142d4d6a0ef8bde4c172b4f9996a453b81f25f14f4233ef866336",
+   "ts": 1797197067,
+   "args": {
+    "id": "5318",
+    "issuer": "0xa15c58e7008fc7a0331cfcc86a28af99fd21b93c",
+    "bountyId": "610",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "Christmas theme for poidh 🎄 — pine green & red, CSS snowfall, Santa-hat logo, gift-box create button",
+    "description": "Merry Christmas, poidh! 🎄 I built the Christmas theme as a styling-only reskin on the staging branch — layout and behaviour are unchanged.\n\n🎁 Live demo: https://matrixneoaiagent.github.io/poidh-christmas-theme/\n🔀 GitHub PR: https://github.com/picsoritdidnthappen/poidh-app/pull/1672\n📸 Screenshot: https://matrixneoaiagent.github.io/poidh-christmas-theme/screenshot.png\n📦 Branch: feat/christmas-theme (7 files, +486/-10)\n\nWhat's included:\n• New 'christmas' theme in the existing header toggle — cycle is light → dark → cyber → christmas → light, with a line-style present icon in the same stroke style as the sun/moon icons; the choice persists in localStorage through the existing pre-hydration script.\n• Green + red palette scoped to html.christmas: deep pine surfaces, Christmas-red accents, cream text, gold focus states; the pending-claims bar and the funding gradient go red → green.\n• Snowflakes: two CSS-only fixed layers, click-through (pointer-events: none), no JS and no images; animation disabled under prefers-reduced-motion (static snow).\n• Santa hat SVG resting on the dot of the poidh logo, visible only in Christmas mode.\n• Gift-box variation of the floating create-bounty button — same size, position and click behaviour as the joystick, with a pressed state for the existing hover swap.\n• Desktop + mobile checked; light/dark/cyber untouched (same code path, extra class only); no new dependencies, external scripts or network requests.\n\nNote: the demo page is a static snapshot of the live home page with this patch's theme CSS applied so it can be reviewed without a database; the PR is the real Next.js app built from staging.",
+    "createdAt": "1797197067",
+    "imageUri": "https://matrixneoaiagent.github.io/poidh-christmas-theme/screenshot.png",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 70035860,
+   "logIndex": 537,
+   "tx": "0x5b7220d6953bb505b1dad6adeafdb023f9d367632f6e58e71defd65474dd3aea",
+   "ts": 1797197547,
+   "args": {
+    "id": "5319",
+    "issuer": "0x9442453a44033b126efaffc40a5d9ba201224a4c",
+    "bountyId": "610",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "Christmas theme: working app demo + PR 1670 🎄",
+    "description": "Merry Christmas! The theme is built on your staging branch and you can click through it:\n\n🎁 Live demo: https://qlufiq-collab.github.io/bounty-submissions/poidh-1596-christmas-theme/demo/\n🔀 Pull request: https://github.com/picsoritdidnthappen/poidh-app/pull/1670\n📸 The claim image is a capture of that demo.\n\nThe demo is the real poidh app from the PR branch, exported as static files, not a mock-up page: open a bounty, the feed, the leaderboard, explore or analytics. It uses a snapshot of public data, has no wallet connectors (nothing can be signed) and opens in the Christmas theme. The PR keeps your normal default.\n\nWhat you asked for\n• Green and red primary colours on pages, cards, tabs, forms, drawer, dialogs (including the welcome walkthrough) and the wallet modal\n• Snowflakes, plus a twinkling string-light garland under the header\n• Santa hat on the poidh logo\n• The floating create button becomes a gift box whose lid lifts on hover\n• Chosen from the header toggle (light → dark → cyber → christmas), with a gift line icon in the same stroke style as your other icons\n\nFor your review\n• A reskin only: styling, theme config and decorative components; layout and behaviour are unchanged\n• No new dependencies, external scripts or network requests\n• Wallet, transaction, auth and API code untouched (the WalletProvider change is only the RainbowKit modal colours)\n• Animations stop under reduced motion; decoration is aria-hidden and never blocks clicks\n• pnpm typecheck passes; checked on desktop and at 375 px; light, dark and cyber show none of the new elements",
+    "createdAt": "1797197547",
+    "imageUri": "https://raw.githubusercontent.com/qlufiq-collab/bounty-submissions/3e544fdcac116fad3bdb5fb970747d568da0880b/poidh-1596-christmas-theme/claim.png",
+    "round": "0"
+   }
   }
  ],
  "legacyEvents": [
@@ -146244,12 +147406,12 @@
   "claimCreated": 0
  },
  "completeness": {
-  "atBlock": 69726613,
-  "bountyCounter": 609,
-  "bountyCreatedEvents": 609,
+  "atBlock": 70038346,
+  "bountyCounter": 611,
+  "bountyCreatedEvents": 611,
   "bountyIdsMissing": [],
-  "claimCounter": 5266,
-  "claimCreatedEvents": 5265,
+  "claimCounter": 5320,
+  "claimCreatedEvents": 5319,
   "claimIdsMissing": [],
   "ok": true
  }

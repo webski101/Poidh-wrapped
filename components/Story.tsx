@@ -1,6 +1,69 @@
 'use client';
 
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import type { Sfx, WrapSound } from '@/lib/sound';
+
+const PREF = 'poidh-wrapped:sound';
+
+/** Optional soundtrack: off by default, remembered per browser, toggled with the button or the M key. */
+function useSound() {
+  const [on, setOn] = useState(false);
+  const onRef = useRef(false);
+  const engine = useRef<Promise<WrapSound> | null>(null);
+
+  // The engine (and its code) loads on first use only.
+  const getEngine = useCallback(() => (engine.current ??= import('@/lib/sound').then(({ WrapSound }) => new WrapSound())), []);
+  const start = useCallback(async () => {
+    const e = await getEngine();
+    if (onRef.current) await e.start();
+  }, [getEngine]);
+  const stop = useCallback(() => engine.current?.then((e) => e.stop()), []);
+
+  const toggle = useCallback(() => {
+    const next = !onRef.current;
+    onRef.current = next;
+    setOn(next);
+    try {
+      localStorage.setItem(PREF, next ? 'on' : 'off');
+    } catch {}
+    if (next) start();
+    else stop();
+  }, [start, stop]);
+
+  // Browsers only allow audio after a tap or key press, so a saved "on" starts with the first interaction.
+  useEffect(() => {
+    let saved = false;
+    try {
+      saved = localStorage.getItem(PREF) === 'on';
+    } catch {}
+    if (!saved) return;
+    onRef.current = true;
+    setOn(true);
+    const first = () => {
+      start();
+      window.removeEventListener('pointerdown', first);
+      window.removeEventListener('keydown', first);
+    };
+    window.addEventListener('pointerdown', first);
+    window.addEventListener('keydown', first);
+    return () => {
+      window.removeEventListener('pointerdown', first);
+      window.removeEventListener('keydown', first);
+    };
+  }, [start]);
+
+  useEffect(() => {
+    const onVis = () => engine.current?.then((e) => e.setHidden(document.hidden));
+    document.addEventListener('visibilitychange', onVis);
+    return () => {
+      document.removeEventListener('visibilitychange', onVis);
+      engine.current?.then((e) => e.stop());
+    };
+  }, []);
+
+  const sfx = useCallback((kind: Sfx) => engine.current?.then((e) => e.sfx(kind)), []);
+  return useMemo(() => ({ on, toggle, sfx }), [on, toggle, sfx]);
+}
 
 /** Instagram-style story: tap right/left (or swipe, or ←/→) to move between slides. */
 export function Story({ slides, labels }: { slides: React.ReactNode[]; labels: string[] }) {
@@ -8,6 +71,15 @@ export function Story({ slides, labels }: { slides: React.ReactNode[]; labels: s
   const touch = useRef<{ x: number; y: number } | null>(null);
   const n = slides.length;
   const go = useCallback((d: number) => setI((x) => Math.min(n - 1, Math.max(0, x + d))), [n]);
+  const sound = useSound();
+  const prev = useRef(0);
+
+  useEffect(() => {
+    if (i === prev.current) return;
+    const label = labels[i];
+    sound.sfx(label === 'archetype' && i > prev.current ? 'reveal' : label === 'share' ? 'share' : i > prev.current ? 'next' : 'back');
+    prev.current = i;
+  }, [i, labels, sound]);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -17,10 +89,11 @@ export function Story({ slides, labels }: { slides: React.ReactNode[]; labels: s
         go(1);
       }
       if (e.key === 'ArrowLeft') go(-1);
+      if (e.key === 'm' || e.key === 'M') sound.toggle();
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [go]);
+  }, [go, sound]);
 
   const isInteractive = (t: EventTarget | null) => t instanceof Element && !!t.closest('a,button,input,[data-no-advance]');
 
@@ -72,8 +145,19 @@ export function Story({ slides, labels }: { slides: React.ReactNode[]; labels: s
         <button type="button" onClick={() => go(-1)} disabled={i === 0} className="rounded-full px-3 py-2 disabled:opacity-30">
           ← back
         </button>
-        <span>
-          {i + 1} / {n}
+        <span className="flex items-center gap-2">
+          <span>
+            {i + 1} / {n}
+          </span>
+          <button
+            type="button"
+            onClick={sound.toggle}
+            aria-pressed={sound.on}
+            title="soundtrack on/off (m)"
+            className={`rounded-full border-2 border-white px-3 py-1.5 font-bold ${sound.on ? 'bg-white text-poidh-blue-deep' : 'bg-white/10'}`}
+          >
+            {sound.on ? '♪ sound on' : '♪ sound off'}
+          </button>
         </span>
         <button type="button" onClick={() => go(1)} disabled={i === n - 1} className="rounded-full px-3 py-2 disabled:opacity-30">
           next →

@@ -29,6 +29,8 @@ Share cards, made on the server with `next/og`:
   8. Archetype.
   9. Share.
 
+  A ♪ button in the slide footer (or the M key) turns on an optional soundtrack: an original chiptune loop with slide blips and a fanfare for the archetype reveal. It's synthesised live with the Web Audio API, so there are no audio files. It's off by default, and your choice is remembered.
+
   Every stat has a 🧾 receipts drawer listing its transactions on Etherscan, Arbiscan or Basescan, with links to the bounty on poidh.xyz.
 - **Sharing**:
   - `/api/og/[address]?format=x` gives a 1200×675 card; `?format=fc` gives 1200×800 (3:2). Add `&download=1` for a PNG download.

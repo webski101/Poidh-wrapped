@@ -2,6 +2,8 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { CHAIN_KEYS, CHAINS, type ChainKey } from '../../lib/chains';
 import { buildIndex, groupByActor, walletCore, type WalletCore } from '../../lib/stats';
+import { buildWrap, percentileTables, type Wrap } from '../../lib/wrap';
+import { loadMediaCache, resolveAll } from './media';
 import type { ChainEventsFile, LegacyEvent, PoidhEvent } from '../../lib/types';
 
 type ChainFile = ChainEventsFile & { legacyEvents: LegacyEvent[] };
@@ -55,13 +57,25 @@ export async function derive(dir: string) {
   const idx = buildIndex(events);
   const groups = groupByActor(events);
 
+  const cores: WalletCore[] = [];
+  for (const [address, evs] of groups) cores.push(walletCore(address, evs, idx));
+  const tables = percentileTables(cores);
+  const wraps: Wrap[] = cores.map((c) => buildWrap(c, groups.get(c.address)!, idx, tables, cores.length));
+
+  // Proof image for each wallet's biggest win (cached; network failures retried next run).
+  const mediaPath = `${dir}/media.json`;
+  const media = await resolveAll(
+    wraps.map((w) => w.standouts.biggestWin?.imageUri ?? '').filter(Boolean),
+    loadMediaCache(mediaPath),
+  );
+  writeFileSync(mediaPath, JSON.stringify(media, null, 1) + '\n');
+
   rmSync(`${dir}/wallets`, { recursive: true, force: true });
   mkdirSync(`${dir}/wallets`, { recursive: true });
-  const cores: WalletCore[] = [];
-  for (const [address, evs] of groups) {
-    const core = walletCore(address, evs, idx);
-    cores.push(core);
-    writeFileSync(`${dir}/wallets/${address}.json`, JSON.stringify(core) + '\n');
+  for (const w of wraps) {
+    const bw = w.standouts.biggestWin;
+    const out = bw ? { ...w, standouts: { ...w.standouts, biggestWin: { ...bw, media: media[bw.imageUri] ?? null } } } : w;
+    writeFileSync(`${dir}/wallets/${w.address}.json`, JSON.stringify(out) + '\n');
   }
 
   const months: Record<string, Record<string, number>> = {};
@@ -94,6 +108,9 @@ export async function derive(dir: string) {
     totals: chainTotals(events),
     byChain,
     months,
+    /** every wallet's value per metric, largest first: lets the app rank any wallet without loading all wallet files */
+    percentileTables: Object.fromEntries(Object.entries(tables).map(([m, xs]) => [m, xs.filter((x) => x > 0n).map(String)])),
+    archetypes: wraps.reduce<Record<string, number>>((m, w) => ((m[w.archetype.key] = (m[w.archetype.key] ?? 0) + 1), m), {}),
     leaderboard: {
       earners: leaderboard(cores, (w) => BigInt(w.earned.wei), (w) => w.claims.won),
       posters: leaderboard(cores, (w) => BigInt(w.posted.count), (w) => w.posted.count),

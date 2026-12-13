@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from 'next';
 import localFont from 'next/font/local';
+import { MiniAppReady } from '@/components/MiniApp';
 import { BOUNTY_URL } from '@/lib/chains';
+import { embedMeta } from '@/lib/farcaster';
 import { SITE_URL } from '@/lib/site';
 import './globals.css';
 
@@ -24,7 +26,9 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: { default: 'poidh wrapped 2026', template: '%s · poidh wrapped 2026' },
   description: 'your 2026 on poidh (pics or it didn’t happen): bounties, claims, wins and votes, every number from the chain with receipts.',
-  openGraph: { siteName: 'poidh wrapped 2026', type: 'website' },
+  openGraph: { siteName: 'poidh wrapped 2026', type: 'website', images: [{ url: '/api/og/all?format=x', width: 1200, height: 675 }] },
+  twitter: { card: 'summary_large_image', images: ['/api/og/all?format=x'] },
+  other: embedMeta(`${SITE_URL}/api/og/all?format=fc`),
 };
 
 export const viewport: Viewport = {
@@ -37,6 +41,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={`${geistMono.variable} ${pixeloid.variable}`}>
       <body className="min-h-dvh antialiased">
+        <MiniAppReady />
         {children}
         <footer className="mx-auto max-w-3xl px-5 pb-8 pt-4 text-center text-xs text-white/80">
           community-built for{' '}

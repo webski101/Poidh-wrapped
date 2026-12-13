@@ -6,6 +6,7 @@ import { Story } from '@/components/Story';
 import { getWrap, summarize } from '@/lib/data';
 import { resolveInput } from '@/lib/ens';
 import { shortAddr } from '@/lib/format';
+import { embedMeta } from '@/lib/farcaster';
 import { SITE_URL } from '@/lib/site';
 
 type Props = { params: Promise<{ id: string }> };
@@ -24,7 +25,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { r, name, wrap } = await load(id);
   const title = `${name}’s poidh wrapped 2026`;
   if (!r.address || !wrap) return { title, robots: { index: false } };
-  return { title, description: `${name}’s 2026 on poidh: bounties, claims, wins and eth, every number with an onchain receipt.` };
+  const slug = r.ensName ?? r.address;
+  const description = `${name}’s 2026 on poidh: bounties, claims, wins and eth, every number with an onchain receipt.`;
+  const x = `${SITE_URL}/api/og/${slug}?format=x`;
+  return {
+    title,
+    description,
+    alternates: { canonical: `/w/${slug}` },
+    openGraph: { title, description, url: `/w/${slug}`, images: [{ url: x, width: 1200, height: 675, alt: title }] },
+    twitter: { card: 'summary_large_image', title, description, images: [x] },
+    other: embedMeta(`${SITE_URL}/api/og/${slug}?format=fc`),
+  };
 }
 
 export default async function WrapPage({ params }: Props) {

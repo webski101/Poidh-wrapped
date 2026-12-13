@@ -47,6 +47,27 @@ if (KEY) {
       : { ok: true, logsIn2026: in2026.length, byTopic0: in2026.reduce((m, l) => ((m[l.topics[0].slice(0, 10)] = (m[l.topics[0].slice(0, 10)] || 0) + 1), m), {}), logs: in2026.map((l) => ({ at: iso(l.timeStamp), topic0: l.topics[0].slice(0, 10), tx: l.transactionHash })) };
   }
 }
+// Blockscout (free, keyless, Etherscan-compatible) for Base
+async function bsLogs(address, fromBlock, page) {
+  const u = new URL('https://base.blockscout.com/api');
+  Object.entries({ module: 'logs', action: 'getLogs', address, fromBlock, toBlock: 'latest', page, offset: 1000 }).forEach(([k, v]) => u.searchParams.set(k, String(v)));
+  const r = await fetch(u); const t = await r.text(); await sleep(300);
+  try { const j = JSON.parse(t); return { http: r.status, status: j.status, message: j.message, result: j.result }; } catch { return { http: r.status, result: t.slice(0, 200) }; }
+}
+out.blockscoutBase = {};
+for (const [label, addr] of [['v3', V3[8453]], ['v2 0xb502', PRE_V3['base v2 0xb502'][1]], ['interim 0xF387', PRE_V3['base interim 0xF387'][1]]]) {
+  const all = []; let err = null;
+  for (let page = 1; page <= 30; page++) {
+    const r = await bsLogs(addr, FIRST_2026[8453], page);
+    if (!Array.isArray(r.result)) { err = r; break; }
+    all.push(...r.result); if (r.result.length < 1000) break;
+  }
+  const in2026 = all.filter((l) => parseInt(l.timeStamp, 16) >= T2026);
+  out.blockscoutBase[label] = { logsFetched: all.length, logsIn2026: in2026.length, err: err && String(err.message || '') + ' ' + String(err.result).slice(0, 200),
+    first: in2026[0] && { at: iso(in2026[0].timeStamp), block: parseInt(in2026[0].blockNumber, 16) },
+    byTopic0: in2026.reduce((m, l) => ((m[l.topics[0].slice(0, 10)] = (m[l.topics[0].slice(0, 10)] || 0) + 1), m), {}),
+    sample: in2026.slice(0, 3).map((l) => ({ at: iso(l.timeStamp), tx: l.transactionHash })) };
+}
 mkdirSync('data/probe', { recursive: true });
 writeFileSync('data/probe/etherscan-probe.json', JSON.stringify(out, null, 2) + '\n');
 console.log(JSON.stringify(out, null, 2));

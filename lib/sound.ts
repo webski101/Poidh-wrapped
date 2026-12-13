@@ -8,13 +8,13 @@ const STEP = 60 / BPM / 4; // one 16th note, seconds
 const STEPS = 64; // 4 bars of 16ths
 const LOOKAHEAD = 0.12; // seconds of audio scheduled ahead
 const TICK_MS = 25;
-/** master level: background-music loudness (about -23 dBFS RMS, peaks well under clipping) */
-const MASTER = 0.7;
+/** master level: loud enough for phone speakers, the compressor keeps peaks under clipping */
+const MASTER = 1.0;
 
 const hz = (midi: number) => 440 * 2 ** ((midi - 69) / 12);
 
 // I–V–vi–IV in C: the roots, a bass figure, arpeggio chords and an original hook.
-const ROOTS = [36, 43, 45, 41]; // C2 G2 A2 F2
+const ROOTS = [48, 55, 57, 53]; // C3 G3 A3 F3: an octave up, so phone speakers still play the bass line
 const BASS_FIGURE = [0, 0, 12, 0, 0, 12, 0, 7]; // per 8th note, semitones above the bar's root
 const CHORDS = [
   [72, 76, 79, 84], // C
@@ -68,9 +68,10 @@ export class WrapSound {
     return this.timer !== null;
   }
 
-  async start() {
+  start() {
     if (this.timer) return;
-    await (this.ctx as AudioContext).resume();
+    // don't await: on some phones resume() never settles, and the scheduler copes with a paused clock
+    (this.ctx as AudioContext).resume?.().catch(() => {});
     const now = this.ctx.currentTime;
     this.master.gain.cancelScheduledValues(now);
     this.master.gain.setValueAtTime(this.master.gain.value, now);
@@ -117,14 +118,14 @@ export class WrapSound {
   }
 
   private playSfx(kind: Sfx, t: number) {
-    const blip = (notes: number[], gap: number, len: number, type: OscillatorType = 'square', vol = 0.16) =>
+    const blip = (notes: number[], gap: number, len: number, type: OscillatorType = 'square', vol = 0.24) =>
       notes.forEach((m, k) => this.tone(hz(m), t + k * gap, len, type, vol, this.master));
     if (kind === 'next') blip([88, 93], 0.05, 0.06);
     if (kind === 'back') blip([93, 86], 0.05, 0.06);
-    if (kind === 'share') blip([83, 88], 0.07, 0.25, 'triangle', 0.25);
+    if (kind === 'share') blip([83, 88], 0.07, 0.25, 'triangle', 0.35);
     if (kind === 'reveal') {
       blip([72, 76, 79, 84, 88], 0.06, 0.09);
-      this.tone(hz(91), t + 0.32, 0.6, 'triangle', 0.22, this.master);
+      this.tone(hz(91), t + 0.32, 0.6, 'triangle', 0.3, this.master);
     }
   }
 
@@ -143,10 +144,10 @@ export class WrapSound {
     if (KICKS.has(inBar)) this.kick(t);
     if (CLAPS.has(inBar)) this.clap(t);
     if (inBar % 4 === 2) this.hat(t, 0.05);
-    if (inBar % 2 === 0) this.tone(hz(ROOTS[bar] + BASS_FIGURE[inBar / 2]), t, STEP * 1.7, 'triangle', 0.32, this.music);
-    this.tone(hz(CHORDS[bar][ARP[inBar]]), t, STEP * 0.6, 'square', 0.035, this.music);
+    if (inBar % 2 === 0) this.tone(hz(ROOTS[bar] + BASS_FIGURE[inBar / 2]), t, STEP * 1.7, 'triangle', 0.3, this.music);
+    this.tone(hz(CHORDS[bar][ARP[inBar]]), t, STEP * 0.6, 'square', 0.055, this.music);
     // the hook joins on the second time round, so the loop builds
-    if (this.loop > 0) for (const [at, m, len] of HOOK) if (at === s) this.tone(hz(m), t, STEP * len * 0.9, 'square', 0.075, this.music, true);
+    if (this.loop > 0) for (const [at, m, len] of HOOK) if (at === s) this.tone(hz(m), t, STEP * len * 0.9, 'square', 0.12, this.music, true);
   }
 
   private tone(freq: number, t: number, len: number, type: OscillatorType, vol: number, out: AudioNode, vibrato = false) {
@@ -199,7 +200,7 @@ export class WrapSound {
   }
 
   private clap(t: number) {
-    this.noiseHit(t, 0.14, 0.32, 'bandpass', 1800);
+    this.noiseHit(t, 0.14, 0.4, 'bandpass', 1800);
   }
 
   private hat(t: number, vol: number) {

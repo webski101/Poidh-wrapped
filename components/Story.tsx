@@ -1,6 +1,7 @@
 'use client';
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { releaseAudio, unlockAudio } from '@/lib/audio-unlock';
 import type { Sfx, WrapSound } from '@/lib/sound';
 
 const PREF = 'poidh-wrapped:sound';
@@ -11,13 +12,18 @@ function useSound() {
   const onRef = useRef(false);
   const engine = useRef<Promise<WrapSound> | null>(null);
 
-  // The engine (and its code) loads on first use only.
-  const getEngine = useCallback(() => (engine.current ??= import('@/lib/sound').then(({ WrapSound }) => new WrapSound())), []);
-  const start = useCallback(async () => {
-    const e = await getEngine();
-    if (onRef.current) await e.start();
+  // The synth's code loads on first use only, but the AudioContext is created/resumed synchronously inside the tap
+  // (unlockAudio): phones refuse sound that starts after an await.
+  const getEngine = useCallback((ctx: AudioContext) => (engine.current ??= import('@/lib/sound').then(({ WrapSound }) => new WrapSound(ctx))), []);
+  const start = useCallback(() => {
+    const ctx = unlockAudio();
+    if (!ctx) return;
+    getEngine(ctx).then((e) => onRef.current && e.start());
   }, [getEngine]);
-  const stop = useCallback(() => engine.current?.then((e) => e.stop()), []);
+  const stop = useCallback(() => {
+    engine.current?.then((e) => e.stop());
+    releaseAudio();
+  }, []);
 
   const toggle = useCallback(() => {
     const next = !onRef.current;
@@ -38,18 +44,17 @@ function useSound() {
     } catch {}
     if (!saved) return;
     onRef.current = true;
+    // localStorage is only readable after hydration, so the saved preference has to be applied here
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setOn(true);
+    // touchend/click/keydown count as a user gesture on every browser (pointerdown does not on iOS)
+    const events = ['touchend', 'click', 'keydown'] as const;
     const first = () => {
-      start();
-      window.removeEventListener('pointerdown', first);
-      window.removeEventListener('keydown', first);
+      if (onRef.current) start();
+      events.forEach((ev) => window.removeEventListener(ev, first, true));
     };
-    window.addEventListener('pointerdown', first);
-    window.addEventListener('keydown', first);
-    return () => {
-      window.removeEventListener('pointerdown', first);
-      window.removeEventListener('keydown', first);
-    };
+    events.forEach((ev) => window.addEventListener(ev, first, true));
+    return () => events.forEach((ev) => window.removeEventListener(ev, first, true));
   }, [start]);
 
   useEffect(() => {
@@ -58,6 +63,7 @@ function useSound() {
     return () => {
       document.removeEventListener('visibilitychange', onVis);
       engine.current?.then((e) => e.stop());
+      releaseAudio();
     };
   }, []);
 

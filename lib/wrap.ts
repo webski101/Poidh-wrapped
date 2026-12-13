@@ -61,7 +61,7 @@ export interface Wrap extends WalletCore {
 }
 
 const big = (s: unknown) => BigInt((s as string) ?? '0');
-const titleOf = (idx: EventIndex, chain: ChainKey, bountyId: number | string) => String(idx.bountyCreated.get(`${chain}:${bountyId}`)?.args.title ?? `bounty #${bountyId}`);
+const titleOf = (idx: EventIndex, chain: ChainKey, bountyId: number | string) => String(idx.bountyCreated.get(`${chain}:${bountyId}`)?.args.title ?? `bounty #${bountyId}`).trim();
 
 export function standouts(core: WalletCore, myEvents: PoidhEvent[], idx: EventIndex): Standouts {
   const out: Standouts = {};
@@ -73,7 +73,7 @@ export function standouts(core: WalletCore, myEvents: PoidhEvent[], idx: EventIn
     const created = idx.claimCreated.get(`${e.chain}:${e.args.claimId}`);
     const bountyId = Number(e.args.bountyId);
     const claimId = Number(e.args.claimId);
-    const title = String(created?.args.title ?? titleOf(idx, e.chain, bountyId));
+    const title = String(created?.args.title ?? titleOf(idx, e.chain, bountyId)).trim();
     if (created) {
       const seconds = e.ts - created.ts;
       if (!out.fastestWin || seconds < out.fastestWin.seconds)
@@ -114,7 +114,7 @@ export function standouts(core: WalletCore, myEvents: PoidhEvent[], idx: EventIn
 
   // First claim of the year.
   const first = core.claims.submittedReceipts.reduce<(typeof core.claims.submittedReceipts)[number] | undefined>((a, r) => (!a || r.ts < a.ts ? r : a), undefined);
-  if (first) out.firstClaim = { chain: first.chain, bountyId: first.bountyId!, claimId: first.claimId, title: String(idx.claimCreated.get(`${first.chain}:${first.claimId}`)?.args.title ?? `claim #${first.claimId}`), ts: first.ts, tx: first.tx };
+  if (first) out.firstClaim = { chain: first.chain, bountyId: first.bountyId!, claimId: first.claimId, title: String(idx.claimCreated.get(`${first.chain}:${first.claimId}`)?.args.title ?? `claim #${first.claimId}`).trim(), ts: first.ts, tx: first.tx };
 
   return out;
 }

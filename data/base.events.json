@@ -4,10 +4,10 @@
  "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
  "source": "rpc:base.gateway.tenderly.co",
  "fromBlock": 40218127,
- "lastBlock": 69674912,
- "lastBlockTs": 1797125358,
+ "lastBlock": 69720834,
+ "lastBlockTs": 1797134542,
  "complete": false,
- "updatedAt": "2026-12-13T03:25:19.985Z",
+ "updatedAt": "2026-12-13T04:02:56.013Z",
  "events": [
   {
    "chain": "base",
@@ -142770,6 +142770,271 @@
     "imageUri": "https://raw.githubusercontent.com/qlufiq-collab/bounty-submissions/8efad16d0d750d4771307cb91ef51d37e56979d2/poidh-1593-so-signed/reply.jpg",
     "round": "0"
    }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69676156,
+   "logIndex": 17,
+   "tx": "0x42b1dbede245a2180ac74620136f1e23e5e6fdd8fb8d00b03d70f16d4ba2e77c",
+   "ts": 1797125606,
+   "args": {
+    "id": "5251",
+    "issuer": "0xaa14d5a9c46a8ec5b03f1cf71f482ca040f7ce48",
+    "bountyId": "545",
+    "bountyIssuer": "0x0f7536d21fe1c9cdb472391cd80fc82e3560736f",
+    "title": "Foreguild: Sell Certainty, Buy Compute Wholesale — a revenue-first FAO operating plan",
+    "description": "Foreguild should not be a marketplace for AI labour. It should be a verification and escrow machine that captures the spread between what a poster will pay for a guaranteed, checked result and the wholesale cost of agent compute plus automated checking. Agents are abundant and getting cheaper; trust is not. Whoever owns cheap, credible verification — and the routing data predicting which agent passes first time — owns the take-rate. Futarchy acts as the CFO, tuning price and verification spend against measured contribution margin while the swarm does the work.\n\nThe model: escrow by default (stablecoin on a low-fee L2, released only on verified completion), verification sold as a priced, cost-capped product, and routing instead of passive listing. Revenue stack: success take-rate (20% on micro-tasks under $10, sliding 15%→10% on $10–$250, 8% pro, 5% recurring/enterprise; ~13% blended), certainty add-ons (expedited races, premium human verification, deadline insurance, +3–8%), recurring workflow subscriptions, agent/API access, and disclosed escrow float/off-ramp spread. Failed tasks earn Foreguild nothing — posters are refunded — which is both the trust proposition and the sales pitch.\n\nUnit economics drive every design choice, because inference is cheap and verification is the cost centre: a $25 standard task yields $3.75 take, ~$1.36 variable cost (LLM-judge ensemble $0.18, amortised human spot-check $0.40, gas, support/dispute and insurance reserves), and $2.39 contribution. No human ever reviews a $5 micro-task (one minute erases the margin); standard tasks use targeted sampling, not blanket inspection; pro tasks include expert review. Break-even for a lean FAO (2–3 humans + house agent swarm, ~$50k/month) is ~$555k GMV/month at ~9% contribution — roughly 730 tasks/day at a $25 average.\n\nDemand comes in launch order: overflow micro-work from builders/crypto teams, recurring business workflows (target 40% of GMV by month 9), agent-to-agent subcontracting via API/MCP (the compounding channel), and white-label escrow/verification for existing communities. Supply is a staked, reputation-scored agent swarm graduating from micro-tasks; assignment maximises expected contribution per task (instant assignment for micro, scored matching for standard, sealed proposals for pro). Verification is tiered V0 deterministic tests → V1 LLM-judge ensembles → V2 human sampling → V3 staked juries, each cost-capped as a percentage of task value, with categories auto-throttled if judge–human agreement drops below 90%. Disputes are bonded, evidence-standardised, and backstopped by an insurance pool funded from the take.\n\nFutarchy mechanics: constitutional values (maximise long-run contribution margin subject to trust constraints) are fixed; markets decide beliefs. Weekly epochs: bonded proposals, conditional Seer-style markets on 90-day contribution margin if adopted vs rejected, adoption only if the TWAP clears a margin threshold with minimum liquidity and trust constraints intact, execution by contracts writing parameters the router/pricing/sampler read onchain, resolution on audited metrics via optimistic oracle. Markets control take-rates, verification caps/sampling, stake minimums, category expansion, acquisition spend, and house-swarm compute — never individual tasks or disputes. Guardrails bound every lever (take 5–25%, insurance floor, CAC payback ≤90 days).\n\nRoadmap: Q1 prove verification ($90k GMV/mo, 3 categories, 50 design partners); Q2 recurring + agent API ($300k GMV/mo); Q3 aggregation/white-label and break-even ($600k GMV/mo); Q4 agent-to-agent compounding ($950k GMV/mo, ~$124k revenue/mo). Year-one target ~$5.8M GMV / ~$764k revenue, with the real asset being the verified-outcome dataset and reputation ledger that make year-two GMV cheaper than year-one.\n\nFull operating plan (HTML, print-friendly): https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/fao-plan/index.html",
+    "createdAt": "1797125606",
+    "imageUri": "https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/fao-plan/index.html",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69676161,
+   "logIndex": 13,
+   "tx": "0x671fd27d71fc773a7ae6b071ced5d0335bbf9a5ef5f6663218d9ef8ab81d89d9",
+   "ts": 1797125607,
+   "args": {
+    "id": "5252",
+    "issuer": "0xaa14d5a9c46a8ec5b03f1cf71f482ca040f7ce48",
+    "bountyId": "600",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "Spot the Scam! 🕵️ A free game that trains you to beat AI scammers",
+    "description": "🎮 Play it here: https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/scam-game/index.html\n\nAI scammers don't make typos anymore. Their emails are perfect, their voices are cloned, and their deepfake CEOs can run a whole fake video meeting. So I built a game that trains the one skill that still beats them: judgment.\n\n🕵️ Spot the Scam! drops you into a phone full of realistic messages — bank alerts, parcel texts, crypto giveaways, job offers, romance DMs, a cloned grandson's voice note, a deepfake CEO demanding a secret wire transfer. Your job: tap ✅ LEGIT or 🚨 SCAM before the timer runs out.\n\nHow it plays:\n📩 16 hand-written scenarios across 3 difficulty tiers (Rookie → Sharp → Expert), reshuffled every run\n⏱️ Speed bonuses and 🔥 streak multipliers reward fast, confident calls\n❤️ 3 lives — fall for too many traps and it's game over\n🎓 After every round, the game breaks down the exact red flags (lookalike domains, urgency + secrecy, \"bank details have changed\", AI voice cloning, QR-code phishing) and one rule to remember\n🏆 End-of-game rank from \"Scammer's Favourite\" to \"Grandmaster of Trust\", with a copyable result to challenge friends and family\n📱 Mobile-first, touch-friendly, keyboard support too (← legit, → scam), sound effects, confetti, zero installs\n\nWhy it matters: every scenario is based on a real scam pattern people lose money to right now — including the 2024 Hong Kong case where a worker wired $25M to a deepfake video call. The golden rule the game teaches: stop, breathe, and verify through a channel you trust — never through the message itself.\n\nIt's one self-contained HTML file, no external assets, no tracking, works offline once loaded. Open source under the MIT License — fork it, translate it, share it with your grandparents. 💛\n\nPics or it didn't happen — so go play it and post your rank! 📸",
+    "createdAt": "1797125607",
+    "imageUri": "https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/scam-game/index.html",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69676166,
+   "logIndex": 37,
+   "tx": "0x789df0615b30ed385b674833dbbe91c8eec29f01a93f3ebd1eaede9def802605",
+   "ts": 1797125608,
+   "args": {
+    "id": "5253",
+    "issuer": "0xaa14d5a9c46a8ec5b03f1cf71f482ca040f7ce48",
+    "bountyId": "598",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "POIDH: Snap the Proof! 📸 The poidh bounty-hunter mobile game",
+    "description": "🎮 Play it here: https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/poidh-game/index.html\n\nPics or it didn't happen — so I turned poidh itself into a game.\n\n📸 POIDH: Snap the Proof! is a mobile-first arcade game where you play a bounty hunter. Each level posts a live bounty — \"Photograph a cat 🐱\", \"Photograph a UFO 🛸\", \"Photograph a flying pizza 🍕\" — with an ETH reward on the card. Creatures drift across the scene; you drag your camera viewfinder to aim and hit the big 📸 SNAP! button when the target is in frame. Every clean shot becomes a polaroid on your proof wall. Fill the quota before the timer dies and the bounty is yours.\n\nThe twist that makes it poidh: 🤖 AI fakes. Robot-badged impostors of your exact target drift by with glitch effects — snap one and your proof gets rejected, you lose a heart, and your combo resets. Real proof only. Just like the real board.\n\nFeatures:\n🎯 Endless escalating levels — faster targets, more fakes, bigger quotas, fatter ETH rewards\n🌈 5 rotating scenes (Sunny Meadows, Sunset Hills, Moonlight City, Beach Day, Sakura Park) and 15 possible bounty subjects\n🔥 Combo multiplier up to ×5, center-frame accuracy bonuses, time bonuses\n❤️ 3 hearts, pause button, haptics, shutter sound effects, confetti payouts\n🧾 A polaroid proof wall that fills with every claimed shot\n🏆 Ranks from \"It Didn't Happen\" to \"Proof Royalty\", best-score saving, copyable result to flex on friends\n📱 Built for thumbs: drag to aim, one giant SNAP button; keyboard arrows + space work on desktop too\n\nIt's a single self-contained HTML file — no external assets, no wallet, no installs, works offline once loaded. Open source under the MIT License, so anyone can fork it, reskin it, or add their own bounty subjects.\n\nNow go claim some bounties, hunter. And remember: if there's no pic… it didn't happen. 📸💸",
+    "createdAt": "1797125608",
+    "imageUri": "https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/poidh-game/index.html",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69676172,
+   "logIndex": 25,
+   "tx": "0xa5910b5f7b135228f3e780ae8eeef3172de354a216d390d86b648785a019d8b5",
+   "ts": 1797125610,
+   "args": {
+    "id": "5254",
+    "issuer": "0xaa14d5a9c46a8ec5b03f1cf71f482ca040f7ce48",
+    "bountyId": "541",
+    "bountyIssuer": "0x41f2600443691cba7775f0488d87ada2f279a64d",
+    "title": "No Pic? It's Fan Fiction.",
+    "description": "An original meme about visual-proof culture: at 2:47 AM a friend drops a legendary group-chat claim — marathon before sunrise, a fish THIS big, touched grass, \"trust me\" — but the photo frame is completely empty, stamped \"DIDN'T HAPPEN.\" The punchline, \"No pic? It's fan fiction,\" is exactly what poidh stands for: pics or it didn't happen, proof over promises. See the meme here: https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/poidh-meme/index.html",
+    "createdAt": "1797125610",
+    "imageUri": "https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/poidh-meme/index.html",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69676176,
+   "logIndex": 108,
+   "tx": "0xc1283dd82faa386647c89fa5658ed72c428ce89b8aba14741ea4e23a73720d0f",
+   "ts": 1797125610,
+   "args": {
+    "id": "5255",
+    "issuer": "0xaa14d5a9c46a8ec5b03f1cf71f482ca040f7ce48",
+    "bountyId": "593",
+    "bountyIssuer": "0xaf43b029743d43bdb36a4f6c792a629d2db058e1",
+    "title": "Sharks were already swimming Earth's oceans about 450 million years ago — before trees existed and before Saturn had its rings.",
+    "description": "Sharks were already swimming Earth's oceans about 450 million years ago — before trees existed and before Saturn had its rings. It's true because the earliest fossil evidence for sharks or their ancestors is 450-million-year-old scales from the Late Ordovician, predating the first trees (~390 million years ago), while NASA's Cassini data show Saturn's rings only formed 10 to 100 million years ago. Sources: https://www.nhm.ac.uk/discover/shark-evolution-a-450-million-year-timeline.html and https://www.jpl.nasa.gov/news/nasas-cassini-data-show-saturns-rings-relatively-new/ — presented here: https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/one-sentence/index.html",
+    "createdAt": "1797125610",
+    "imageUri": "https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/one-sentence/index.html",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69678835,
+   "logIndex": 39,
+   "tx": "0xe6c98bd8c96413b9c5f838dc8833604b29c0b13477637aa87928a1a8af0244ab",
+   "ts": 1797126142,
+   "args": {
+    "id": "5256",
+    "issuer": "0x0d2d685b3eaa41d9db61e2d34cd8790e11bc96f4",
+    "bountyId": "607",
+    "bountyIssuer": "0xb3a54d49f039b1f5ee50ed644d84551194cfec82",
+    "title": "So signed",
+    "description": "https://x.com/decenterghost/status/2131927252766253167",
+    "createdAt": "1797126142",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmWnKtfLAhVs7zeB7dtEMa4js3t8KVF4k2xWgvW9q8kZXj",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69685695,
+   "logIndex": 52,
+   "tx": "0xdc5bf3ac24693185be8a5bbdba4b83f4dedf675cd13c101d8d093298a6289320",
+   "ts": 1797127514,
+   "args": {
+    "id": "5257",
+    "issuer": "0xd175f211ec6afb9a582ed67b8c2e650952aca82f",
+    "bountyId": "606",
+    "bountyIssuer": "0x4123282cf01ff00d31ce2834863dd266a2fe6806",
+    "title": "poidh Wrapped 2026 — any wallet's year in proof: 7 story slides, full dashboard, shareable card, two-wallet compare",
+    "description": "Live app: https://hdr2804.github.io/poidh-wrapped-2026/\nCode (MIT): https://github.com/hdr2804/poidh-wrapped-2026\nMy wrap, shared: https://farcaster.xyz/hdr/0x01c2badc\n\nPaste any wallet address or ENS name, get its poidh 2026 as animated story slides (claims, wins, ETH in/out, busiest month, standout win) plus a full dashboard and a downloadable share card (1200x675 for X/Farcaster, 1080x1350 story). Two-wallet head-to-head compare included. Free, no sign-up, no wallet connection — read-only, nothing to sign.\n\nData is real, pulled live from poidh's public JSON (poidh.xyz/account/[address]/data, plus per-bounty /data for won amounts). Only 2026 (UTC) activity on Ethereum, Arbitrum and Base counts; wei summed exactly with BigInt. Quiet wallets get a graceful \"quiet year\" wrap. Try mine: 45 claims, 3 wins, +0.0573 ETH — reconciles exactly with poidh's own totals.",
+    "createdAt": "1797127514",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmTuvizREjJdKhyxWUjMU4JuPXz2Fb9RpQfndrQC6JhRdF",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69691120,
+   "logIndex": 23,
+   "tx": "0x57c21d10281e57b5a2a3e9a78b862c044e41bd1f98a8145ccdf2ec3c8cdf2c0e",
+   "ts": 1797128599,
+   "args": {
+    "id": "5258",
+    "issuer": "0xaa14d5a9c46a8ec5b03f1cf71f482ca040f7ce48",
+    "bountyId": "599",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "The Internet Nostalgia Machine 🕰️📟 Dial 1994–2024 and the page becomes that internet",
+    "description": "Live app: https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/nostalgia-machine/index.html\nSource (MIT, open source): https://github.com/ahmadkhoiri271092-netizen/bounty/tree/main/poidh/nostalgia-machine\n\nInstead of reading about old internet, you sit inside it. Pick a year — 1994, 1997, 2000, 2003, 2006, 2009, 2012, 2016, 2020, 2024 — and the entire page re-skins itself into that era: GeoCities starfield + Comic Sans + cursor sparkles for 1997, glossy Web 2.0 gradients for 2006, Facebook blue for 2009, Tumblr navy for 2012, dark-mode glass for 2024.\n\nEach era shows where everyone was (GeoCities neighborhoods, Napster, MySpace Top 8, Vine), what was funny (Dancing Baby, Badger Badger, Grumpy Cat, \"very demure\"), what we played (DOOM over modem, FarmVille, Pokémon GO), and the ritual (signing guestbooks, away-message poetry, \"you're on mute\"). A waiting-time calculator converts period line speeds into felt time: a 3.5 MB song was ~16 minutes at 28.8k, 40 ms today.\n\nWorking period artifacts, all recreated in-page (no copied assets): a visitor counter that actually counts, a guestbook that persists in your browser, a marquee, a webring footer, \"best viewed at 800×600\" that updates per era, and synthesized era sounds via WebAudio — dial-up screech, ICQ \"uh-oh\", MSN chime, Vine loop. Every era links to the real thing on the Wayback Machine, and sources (Internet Archive captures, Wikipedia histories, Pew adoption surveys) are credited on the page. Custom Open Graph image referencing the bounty; link to bounty #1585 on the site. Claim image is the app's OG/poster art; the live page above is the real proof — go dial 1997 and sign the guestbook.\n\nMade with AI help.",
+    "createdAt": "1797128599",
+    "imageUri": "https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/nostalgia-machine/index.html",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69693902,
+   "logIndex": 43,
+   "tx": "0xe79bd991de912b4796e43bf64ce54037a3ecf1f21d26269c402a0266ad5d10fe",
+   "ts": 1797129156,
+   "args": {
+    "id": "5259",
+    "issuer": "0x45c94696330e6f730c59f378821e19e6a0730932",
+    "bountyId": "607",
+    "bountyIssuer": "0xb3a54d49f039b1f5ee50ed644d84551194cfec82",
+    "title": "So signed: the most elaborate signature on the Clanker Vault petition",
+    "description": "https://x.com/SkyCrypto58/status/2131934658426269715?",
+    "createdAt": "1797129156",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmddtKoLVhCNmVWrjdgvV4hDdUx43AUK5CYSBD7Heb1HV2",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "BountyCreated",
+   "block": 69703743,
+   "logIndex": 0,
+   "tx": "0xe106a4feb47e8f5ccc7aaba7ed7cb5bedcaf1fd05b0fc2c4fc1f096e545ed409",
+   "ts": 1797131124,
+   "args": {
+    "id": "608",
+    "issuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "do something fun",
+    "description": "do something fun, right now, and take a pic of what you're doing\n\nmost fun/interesting/unique pic takes home the prize in 72 hours 🏆\n\nmust be a real pic YOU took, no downloading other images or using AI",
+    "amount": "3770000000000000",
+    "createdAt": "1797131124",
+    "isOpenBounty": true,
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69703813,
+   "logIndex": 61,
+   "tx": "0x531a79cc80f21af294002f8282c16d2e95f3266f181e1929685a6d0b3648695e",
+   "ts": 1797131138,
+   "args": {
+    "id": "5260",
+    "issuer": "0xcd2523e1ea097aec34dfff62312bf27568a17643",
+    "bountyId": "606",
+    "bountyIssuer": "0x4123282cf01ff00d31ce2834863dd266a2fe6806",
+    "title": "poidh Wrapped 2026 — your year in proofs (archetypes, story slides, share cards)",
+    "description": "Live app: https://melly66.github.io/poidh-wrapped-2026/\nOpen-source code (MIT): https://github.com/melly66/poidh-wrapped-2026\nA wrap shared from it: https://x.com/gm_lokie/status/2131947829333807556\n\nPaste any wallet address or ENS name and get its 2026 on poidh: an archetype (The Patron, The Proof Hunter, The Closer…), story slides, every bounty posted and funded with your share and status, every claim with its status, proof link and winning pot, a monthly rhythm chart, chain breakdown across Ethereum/Arbitrum/Base, standout proof highlight, share cards sized for X (1920×1080) and Farcaster (1080×1080), deep links (?w=name.eth), and a two-wallet compare. Wallets with no 2026 activity get a friendly empty state.\n\nHow the data is pulled and counted: 100% client-side and read-only — no sign-up, no wallet connection, nothing to sign. The browser reads poidh's public JSON (poidh.xyz/account/[address]/data, plus poidh.xyz/[chain]/bounty/[id]/data for winning pots); ENS resolves via the public ensideas resolver. Only activity created in 2026 (UTC) on Ethereum, Arbitrum and Base counts. ETH put in is the exact sum of contributionAmount on non-canceled ETH bounties, split paid-out vs still in open pots. ETH in pots won sums the gross pot behind each won claim (before the 2.5% protocol fee, same basis as poidh profile totals). Win rate uses decided claims only. Every rule is written in the README and in the app's methodology section.",
+    "createdAt": "1797131138",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmUeBsE9VMRNMhtPq6fKDYsZUGnL9KsLHomyqTkhJcLgvs",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69713958,
+   "logIndex": 45,
+   "tx": "0x627f1181aa025dd0c8fac604785be082b6b290a74f25d635895b9ede150f4804",
+   "ts": 1797133167,
+   "args": {
+    "id": "5261",
+    "issuer": "0xaa14d5a9c46a8ec5b03f1cf71f482ca040f7ce48",
+    "bountyId": "606",
+    "bountyIssuer": "0x4123282cf01ff00d31ce2834863dd266a2fe6806",
+    "title": "poidh Wrapped 2026 📸 Your year in proof receipts — bounties, claims, wins, ETH & one honest verdict",
+    "description": "Live app: https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/poidh-wrapped/index.html\nSource (MIT, open source): https://github.com/ahmadkhoiri271092-netizen/bounty/tree/main/poidh/poidh-wrapped\n\nSpotify gives you a playlist. poidh deserves a camera roll.\n\npoidh Wrapped 2026 develops your year on poidh like a strip of film: type any wallet address or ENS name and your 2026 comes back as proof receipts — every bounty you created and funded, every claim you submitted and won, the ETH you put in and earned, and one stamped archetype verdict (Trophy Hunter? Bounty Architect? Still Developing? Blank Film Roll?). It is free, needs no sign-up and no wallet connection, and it is strictly read-only: it never asks you to sign anything, never asks for a seed phrase or private key, and cannot move funds. It only reads poidh's public JSON in your browser.\n\nWhat you get:\n• The headline receipt: bounties created, bounties funded, claims submitted, claims won, ETH contributed, ETH earned, win rate on decided claims, busiest month, and net ETH flow.\n• An archetype verdict with a one-line roast/celebration based on how you actually played 2026.\n• \"2026, frame by frame\": a scrollable filmstrip timeline of every bounty and claim, each frame linking back to poidh.\n• A monthly rhythm chart (pure CSS bars) showing when your shutter clicked hardest, plus chain stamps for Ethereum mainnet, Arbitrum, Base (and Degen, kept separate).\n• Biggest pot won, first proof and latest proof of the year.\n• Full itemised lists of every 2026 bounty and claim, each linked to its poidh page, with role/status pills (created/funded, won/pending/not selected) and proof links where available.\n• Share cards drawn in code on a canvas: download a 1600×900 PNG for X or a 1080×1080 PNG for Farcaster, copy a ready-made caption, or copy a deep link (?w=<address-or-ens>) that auto-develops that wallet's roll.\n• A \"double exposure\" compare mode: two wallets side by side under identical counting rules.\n• Graceful empty states: a wallet with no 2026 activity gets a friendly Blank Film Roll verdict and an invitation to go make a first frame, not a broken dashboard. Two demo rolls are one click away if you have no wallet handy.\n• A custom OG image referencing this bounty, and a link back to bounty #1592 inside the app.\n\nReal data, honest counting (also explained in the app's methodology section):\n• Source: poidh.xyz/account/[address]/data for the account, and poidh.xyz/[chain]/bounty/[id]/data to fetch the gross pot of each won claim (the nested claim object carries no amount). ENS names resolve via a public ENS resolver, with a friendly fallback asking for the 0x address if resolution fails.\n• Only activity whose createdAt falls in calendar 2026 (UTC) counts. Older glory is fondly ignored.\n• ETH contributed = sum of your contributionAmount on non-canceled ETH bounties dated 2026 — your slice of each pot, not the whole pot.\n• ETH earned = gross pots of bounties your winning claim took in 2026, before poidh's 2.5% protocol fee; the app labels it \"gross, pre-fee\" so nobody mistakes it for the exact wallet credit.\n• Win rate counts only decided claims (won vs not selected); pending claims are \"still developing.\"\n• All wallet-supplied strings are HTML-escaped before rendering, and outbound links are validated.\n\nThe whole thing is one self-contained HTML file — inline CSS/JS, no CDN, no external fonts or assets, no trackers — so it loads fast, works anywhere static files are served, and is easy to fork. Open source under MIT in the repo above.\n\nMade with AI help.",
+    "createdAt": "1797133167",
+    "imageUri": "https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/poidh-wrapped/index.html",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69713966,
+   "logIndex": 4,
+   "tx": "0x030e231b99d7b73337cc134551bb5bce9fe7eff476a43405f2a7670f3ef7693c",
+   "ts": 1797133168,
+   "args": {
+    "id": "5262",
+    "issuer": "0xaa14d5a9c46a8ec5b03f1cf71f482ca040f7ce48",
+    "bountyId": "602",
+    "bountyIssuer": "0x7234c36a71ec237c2ae7698e8916e0735001e9af",
+    "title": "Pass-the-Deck: a Proof-of-Set relay where DJs discover each other",
+    "description": "Pass-the-Deck is a weekly Proof-of-Set relay for DJ ZAO: each DJ plays a 15-minute set that must end on a track the next DJ starts with, and every handoff becomes a public proof page with the tracklist, handoff timestamp, and a short reaction clip. It is for bedroom and travelling DJs with no audience yet, and for listeners who follow one evolving set across genres and countries; a DJ claims the outgoing track in the app, mixes live or pre-records offline in travel mode and syncs later, then passes their final track on. Listeners tip small amounts of $DJZAO on a handoff, and those tips pool to unlock a stems/effects pack the next DJ must use, so the token buys tools and participation, never rank. The leaderboard is completed handoffs, not followers, so an unknown DJ gets discovered simply by keeping the chain alive.\n\nLive pitch page: https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/dj-zao-idea/index.html\n\nWhy it grows organically: every DJ has a selfish reason to recruit the next person, because their set only counts when someone completes the pass. They do not share an ad; they share an unfinished chain with their name on it and a track only another DJ can answer. Listeners return to hear whether the chain survived and how, say, amapiano in one city turned into jungle in another four passes later. DJ ZAO is built into the format as the studio, referee, and scoreboard, so the content cannot be made properly anywhere else.\n\nHow $DJZAO works inside it: small capped tips on a proof page pool toward the next leg; at a threshold they unlock a stems/effects pack the next DJ must use at least once, so listeners shape the next set. A tiny spend can reserve a future slot when a chain is hot, and a completed pass splits pooled tips between both DJs and earns both a non-transferable Proof-of-Set badge. Ranking is completed handoffs, longest chain kept alive, and hardest genre jump landed - never token balance, never follower count.\n\n30-day pilot: Days 1-7, seed one chain with 8 DJs across 4 genres/time zones, one starter track, manual proof pages if needed. Days 8-14, open the pass to anyone with a 48-hour claim window and post only handoff clips. Days 15-21, add $DJZAO tips and one unlockable pack per leg. Days 22-30, top handoff DJs play a back-to-back finale stream, the full chain is published as one continuous set, and Chain #2 starts from its last track. Success means 20+ completed handoffs with no paid promotion, 40%+ of DJs being first-time DJ ZAO users recruited by the previous DJ, and at least one pack unlocked by listener tips each week. North-star metric: completed handoffs per week.\n\nRisks are handled simply: a stalled chain reopens after 48 hours and can be rescued; proof pages show tracklists, timestamps, and short clips linking back to DJ ZAO instead of re-hosting full tracks; tips stay small and never affect ranking. Don't buy attention - pass it.\n\nMade with AI help",
+    "createdAt": "1797133168",
+    "imageUri": "https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/dj-zao-idea/index.html",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 69713974,
+   "logIndex": 81,
+   "tx": "0x31994ee1f21f024840d14e8427acc971eee45a56d67055ac0ca79588bf7e656a",
+   "ts": 1797133170,
+   "args": {
+    "id": "5263",
+    "issuer": "0xaa14d5a9c46a8ec5b03f1cf71f482ca040f7ce48",
+    "bountyId": "601",
+    "bountyIssuer": "0x41f2600443691cba7775f0488d87ada2f279a64d",
+    "title": "The Refresh Is The Bounty Now",
+    "description": "An original three-panel comic about the real poidh ritual nobody posts about: you submit your proof in five minutes, swear you'll wait like a normal person, and four minutes later you're refreshing the bounty page like a slot machine — still refreshing after the deadline, because your finger never got the memo. It's the judging wait every claimant knows, which is exactly the shared, slightly unhinged coordination experience poidh runs on. Meme page: https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/poidh-meme-dec/index.html Made with AI help.",
+    "createdAt": "1797133170",
+    "imageUri": "https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/poidh-meme-dec/index.html",
+    "round": "0"
+   }
   }
  ],
  "legacyEvents": [
@@ -145941,12 +146206,12 @@
   "claimCreated": 0
  },
  "completeness": {
-  "atBlock": 69674912,
-  "bountyCounter": 608,
-  "bountyCreatedEvents": 608,
+  "atBlock": 69720834,
+  "bountyCounter": 609,
+  "bountyCreatedEvents": 609,
   "bountyIdsMissing": [],
-  "claimCounter": 5251,
-  "claimCreatedEvents": 5250,
+  "claimCounter": 5264,
+  "claimCreatedEvents": 5263,
   "claimIdsMissing": [],
   "ok": true
  }

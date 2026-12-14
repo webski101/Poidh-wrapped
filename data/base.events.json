@@ -4,10 +4,10 @@
  "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
  "source": "rpc:base.gateway.tenderly.co",
  "fromBlock": 40218127,
- "lastBlock": 70385251,
- "lastBlockTs": 1797267425,
+ "lastBlock": 70393947,
+ "lastBlockTs": 1797269165,
  "complete": false,
- "updatedAt": "2026-12-14T16:58:40.008Z",
+ "updatedAt": "2026-12-14T17:26:20.099Z",
  "events": [
   {
    "chain": "base",
@@ -144930,6 +144930,24 @@
     "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmUXDwwaVrD5ttCnGxs9k4usCXh7pKrkCgogkQhEsL7dL4",
     "round": "0"
    }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimAccepted",
+   "block": 70387315,
+   "logIndex": 110,
+   "tx": "0x08952ded66f7a6810abd8b36681d403a2b89694da4859ed5beabf6e10ebd68fc",
+   "ts": 1797267838,
+   "args": {
+    "bountyId": "600",
+    "claimId": "5244",
+    "claimIssuer": "0x1ad0616798839b9d691a7281ce912cd5c0212329",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "bountyAmount": "4000000000000000",
+    "payout": "3900000000000000",
+    "fee": "100000000000000",
+    "round": "0"
+   }
   }
  ],
  "legacyEvents": [
@@ -148101,7 +148119,7 @@
   "claimCreated": 0
  },
  "completeness": {
-  "atBlock": 70385251,
+  "atBlock": 70393947,
   "bountyCounter": 614,
   "bountyCreatedEvents": 614,
   "bountyIdsMissing": [],

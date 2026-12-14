@@ -21,7 +21,7 @@ This app is for [poidh bounty #1592](https://poidh.xyz/base/bounty/1592). It is 
    - `data/wallets/{address}.json`: precomputed wrap stats plus every receipt
    - `data/global.json`: totals, leaderboard, percentile tables, and a month heatmap for `/all`
 6. **Proof images.** Each won claim's `imageUri` is resolved at snapshot time: `ipfs://` goes to the gateway, and JSON metadata is replaced by its `.image`. The result is cached in `data/media.json`, so the app and OG images never block on IPFS.
-7. **GitHub Action.** `.github/workflows/snapshot.yml` runs daily at 06:17 UTC and can also be started manually. It runs the snapshot with the `ETHERSCAN_API_KEY` secret and commits `data/`, which makes Vercel redeploy. It runs one final time after 2027-01-01 00:00 UTC and then becomes a no-op.
+7. **GitHub Action.** `.github/workflows/snapshot.yml` runs every 6 hours (at :17 past 00, 06, 12 and 18 UTC) and can also be started manually. It runs the snapshot with the `ETHERSCAN_API_KEY` secret and commits `data/`, which makes Vercel redeploy. It runs one final time after 2027-01-01 00:00 UTC and then becomes a no-op.
 
 ### `scripts/reconcile.ts`
 

@@ -192,7 +192,7 @@ export default function Method() {
       <Sec>
         <H2 id="sources">data & completeness</H2>
         <p>
-          a snapshot script fetches the logs, checks them and commits them to the repo daily (github actions, free tier) until january 1. last snapshot: <b>{dateTime(Date.parse(g.generatedAt) / 1000)}</b>.
+          a snapshot script fetches the logs, checks them and commits them to the repo every 6 hours (github actions, free for public repos) until january 1. last snapshot: <b>{dateTime(Date.parse(g.generatedAt) / 1000)}</b>.
         </p>
         <div className="overflow-x-auto">
           <table className="w-full text-left">

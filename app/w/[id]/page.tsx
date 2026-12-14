@@ -77,7 +77,7 @@ function Empty({ input, error, address, name }: { input: string; error?: string;
             <a className="underline" href="https://poidh.xyz" target="_blank" rel="noreferrer">
               post a bounty or snap a claim on poidh
             </a>{' '}
-            and you’ll show up after the next daily snapshot.
+            and you’ll show up after the next snapshot (every 6 hours).
           </p>
         </>
       ) : (

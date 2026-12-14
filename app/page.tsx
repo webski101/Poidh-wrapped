@@ -58,7 +58,7 @@ export default function Home() {
           bounty #1592 ↗
         </a>
       </nav>
-      <p className="text-xs text-white/80">data through {new Date(g.generatedAt).toUTCString().toLowerCase()}. refreshed daily until jan 1.</p>
+      <p className="text-xs text-white/80">data through {new Date(g.generatedAt).toUTCString().toLowerCase()}. refreshed every 6 hours until jan 1.</p>
     </main>
   );
 }

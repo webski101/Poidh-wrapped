@@ -154,7 +154,7 @@ npm test                             # vitest: every counting rule, archetypes, 
   - `data/legacy.json`: older contracts.
   - `data/names.json`: ENS.
   - `data/media.json`: resolved proof images.
-- `.github/workflows/snapshot.yml` runs every day at 06:17 UTC until every chain is indexed past 2026-12-31, then stops. It commits `data/`, and each commit redeploys the site.
+- `.github/workflows/snapshot.yml` runs every 6 hours (00:17, 06:17, 12:17 and 18:17 UTC) until every chain is indexed past 2026-12-31, then stops. Free: the repo is public, and a run takes about 5 minutes. It commits `data/`, and each commit redeploys the site.
 
 ## Developing
 

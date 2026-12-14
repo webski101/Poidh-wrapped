@@ -1,5 +1,5 @@
 {
- "note": "Pre-v3 poidh contracts. Their 2026 activity is listed on /method for transparency and is NOT counted in any stat.",
+ "note": "Pre-v3 poidh contracts (v2 and interim). Their 2026 activity is counted in every stat with the same rules as v3 (see lib/legacy.ts for how ids and v2 fields are mapped).",
  "contracts": [
   {
    "chain": "arbitrum",

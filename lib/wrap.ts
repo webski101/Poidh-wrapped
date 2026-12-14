@@ -2,9 +2,10 @@
  * Everything on a wrap beyond the core counts: standout moments, the month heatmap, percentiles and the archetype.
  * Pure functions; the thresholds here are quoted on /method.
  */
-import type { ChainKey } from './chains';
+import { bountyLabel, type ChainKey } from './chains';
 import { buildIndex, walletCore, type EventIndex, type WalletCore } from './stats';
 import type { PoidhEvent } from './types';
+import { contractIdOf } from './legacy';
 
 export interface Moment {
   chain: ChainKey;
@@ -61,7 +62,7 @@ export interface Wrap extends WalletCore {
 }
 
 const big = (s: unknown) => BigInt((s as string) ?? '0');
-const titleOf = (idx: EventIndex, chain: ChainKey, bountyId: number | string) => String(idx.bountyCreated.get(`${chain}:${bountyId}`)?.args.title ?? `bounty #${bountyId}`).trim();
+const titleOf = (idx: EventIndex, chain: ChainKey, bountyId: number | string) => String(idx.bountyCreated.get(`${chain}:${bountyId}`)?.args.title ?? bountyLabel(chain, bountyId)).trim();
 
 export function standouts(core: WalletCore, myEvents: PoidhEvent[], idx: EventIndex): Standouts {
   const out: Standouts = {};
@@ -114,7 +115,7 @@ export function standouts(core: WalletCore, myEvents: PoidhEvent[], idx: EventIn
 
   // First claim of the year.
   const first = core.claims.submittedReceipts.reduce<(typeof core.claims.submittedReceipts)[number] | undefined>((a, r) => (!a || r.ts < a.ts ? r : a), undefined);
-  if (first) out.firstClaim = { chain: first.chain, bountyId: first.bountyId!, claimId: first.claimId, title: String(idx.claimCreated.get(`${first.chain}:${first.claimId}`)?.args.title ?? `claim #${first.claimId}`).trim(), ts: first.ts, tx: first.tx };
+  if (first) out.firstClaim = { chain: first.chain, bountyId: first.bountyId!, claimId: first.claimId, title: String(idx.claimCreated.get(`${first.chain}:${first.claimId}`)?.args.title ?? `claim #${contractIdOf(first.claimId ?? 0)}`).trim(), ts: first.ts, tx: first.tx };
 
   return out;
 }

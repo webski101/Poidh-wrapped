@@ -1,21 +1,24 @@
 {
- "generatedAt": "2026-12-13T04:13:41.150Z",
+ "generatedAt": "2026-12-14T16:55:49.433Z",
  "source": "https://poidh.xyz/account/{address}/data",
- "scope": "v3 contracts on Ethereum, Arbitrum and Base; items created 2026-01-01..2026-12-31 UTC and no later than each chain's snapshot block",
+ "scope": "v3, v2 and interim contracts on Ethereum, Arbitrum and Base; items created 2026-01-01..2026-12-31 UTC and no later than each chain's snapshot block",
  "snapshotCutoff": {
-  "mainnet": "2026-12-13T03:59:35.000Z",
-  "arbitrum": "2026-12-13T04:00:55.000Z",
-  "base": "2026-12-13T04:02:22.000Z"
+  "mainnet": "2026-12-13T21:38:23.000Z",
+  "arbitrum": "2026-12-13T21:39:30.000Z",
+  "base": "2026-12-13T21:40:44.000Z"
  },
  "wallets": 5,
  "walletsFetched": 5,
  "walletsFullyMatched": 2,
  "fieldsCompared": 25,
- "fieldsMatched": 20,
- "matchRate": 0.8,
+ "fieldsMatched": 19,
+ "matchRate": 0.76,
+ "fieldsMatchedExcludingInterim": 19,
+ "matchRateExcludingInterim": 0.76,
+ "walletsFullyMatchedExcludingInterim": 2,
  "perField": {
   "posted": {
-   "matched": 5,
+   "matched": 4,
    "compared": 5
   },
   "funded": {
@@ -27,24 +30,26 @@
    "compared": 5
   },
   "claimsWon": {
-   "matched": 4,
+   "matched": 5,
    "compared": 5
   },
   "fundedEthWei": {
-   "matched": 5,
+   "matched": 4,
    "compared": 5
   }
  },
- "differences": 19,
+ "differences": 25,
  "differenceReasons": {
+  "interim_contract_not_on_poidh_xyz": 8,
+  "not_listed_on_poidh_xyz": 5,
   "joined_then_withdrew": 11,
-  "on_bounty_page_missing_from_account_data": 5,
-  "not_listed_on_poidh_xyz": 3
+  "on_bounty_page_missing_from_account_data": 1
  },
  "reasonGlossary": {
   "joined_then_withdrew": "The wallet joined an open bounty and later withdrew. poidh.xyz stops listing it as funded; our rule counts the BountyJoined event (and nets the ETH out).",
   "on_bounty_page_missing_from_account_data": "poidh.xyz shows the item on its bounty page, but the account /data endpoint leaves it out.",
   "not_listed_on_poidh_xyz": "The event is onchain (see tx) but poidh.xyz does not list it, e.g. a hidden/moderated claim or an indexer gap.",
+  "interim_contract_not_on_poidh_xyz": "Activity on the short-lived interim contract (Jan 14-21, 2026). It is onchain and we count it, but poidh.xyz has no pages or account data for that contract.",
   "not_found_onchain": "poidh.xyz lists it but our snapshot has no matching onchain event. This would be a bug on our side."
  },
  "chainsCovered": [
@@ -55,18 +60,26 @@
  "results": [
   {
    "address": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
-   "eventCount": 585,
+   "eventCount": 599,
    "allMatch": false,
    "fields": {
     "posted": {
-     "ours": 204,
-     "theirs": 204,
-     "match": true,
-     "onlyOurs": [],
+     "ours": 212,
+     "theirs": 205,
+     "match": false,
+     "onlyOurs": [
+      "arbitrum:100000",
+      "arbitrum:100001",
+      "base:100002",
+      "base:100004",
+      "base:100006",
+      "base:200987",
+      "base:200988"
+     ],
      "onlyTheirs": []
     },
     "funded": {
-     "ours": 142,
+     "ours": 143,
      "theirs": 137,
      "match": false,
      "onlyOurs": [
@@ -74,39 +87,99 @@
       "base:34",
       "base:110",
       "base:386",
-      "base:541"
+      "base:541",
+      "base:100001"
      ],
      "onlyTheirs": []
     },
     "claimsSubmitted": {
-     "ours": 53,
-     "theirs": 49,
+     "ours": 54,
+     "theirs": 51,
      "match": false,
      "onlyOurs": [
-      "arbitrum:1",
       "arbitrum:500",
-      "base:1",
-      "base:2126"
+      "base:2126",
+      "base:100001"
      ],
      "onlyTheirs": []
     },
     "claimsWon": {
      "ours": 3,
-     "theirs": 1,
-     "match": false,
-     "onlyOurs": [
-      "arbitrum:1",
-      "base:1"
-     ],
+     "theirs": 3,
+     "match": true,
+     "onlyOurs": [],
      "onlyTheirs": []
     },
     "fundedEthWei": {
-     "ours": "335050000000000000",
+     "ours": "335150000000000000",
      "theirs": "335050000000000000",
-     "match": true
+     "match": false
     }
    },
    "differences": [
+    {
+     "field": "posted",
+     "item": "arbitrum:100000",
+     "side": "onchain_only",
+     "reason": "interim_contract_not_on_poidh_xyz",
+     "tx": "0x520bc9d2d9d4eab4aa0b8215eb622ea0f48718ceee4d3ba44adb948ad13e98c7",
+     "txUrl": "https://arbiscan.io/tx/0x520bc9d2d9d4eab4aa0b8215eb622ea0f48718ceee4d3ba44adb948ad13e98c7",
+     "poidhUrl": "https://arbiscan.io/address/0xF3872201171A0fF0a6e789627583E8036C41Baec"
+    },
+    {
+     "field": "posted",
+     "item": "arbitrum:100001",
+     "side": "onchain_only",
+     "reason": "interim_contract_not_on_poidh_xyz",
+     "tx": "0x012299bf5bcd0d9056e474ffe29791eb41e050473892287039c06db6ad25bb33",
+     "txUrl": "https://arbiscan.io/tx/0x012299bf5bcd0d9056e474ffe29791eb41e050473892287039c06db6ad25bb33",
+     "poidhUrl": "https://arbiscan.io/address/0xF3872201171A0fF0a6e789627583E8036C41Baec"
+    },
+    {
+     "field": "posted",
+     "item": "base:100002",
+     "side": "onchain_only",
+     "reason": "interim_contract_not_on_poidh_xyz",
+     "tx": "0xd00fb06b0dc75a7efb7d2bc83a9a32150ae6bc31fb0ee648a56fd64623ab1c0b",
+     "txUrl": "https://basescan.org/tx/0xd00fb06b0dc75a7efb7d2bc83a9a32150ae6bc31fb0ee648a56fd64623ab1c0b",
+     "poidhUrl": "https://basescan.org/address/0xF3872201171A0fF0a6e789627583E8036C41Baec"
+    },
+    {
+     "field": "posted",
+     "item": "base:100004",
+     "side": "onchain_only",
+     "reason": "interim_contract_not_on_poidh_xyz",
+     "tx": "0xacaaecff465121d7c3178434e5499e8644060efe81e0cba1711e9e04426b67c9",
+     "txUrl": "https://basescan.org/tx/0xacaaecff465121d7c3178434e5499e8644060efe81e0cba1711e9e04426b67c9",
+     "poidhUrl": "https://basescan.org/address/0xF3872201171A0fF0a6e789627583E8036C41Baec"
+    },
+    {
+     "field": "posted",
+     "item": "base:100006",
+     "side": "onchain_only",
+     "reason": "interim_contract_not_on_poidh_xyz",
+     "tx": "0x131f59382f291cb2aa0939031c481d141b221db4c06a21065bf0498969539257",
+     "txUrl": "https://basescan.org/tx/0x131f59382f291cb2aa0939031c481d141b221db4c06a21065bf0498969539257",
+     "poidhUrl": "https://basescan.org/address/0xF3872201171A0fF0a6e789627583E8036C41Baec"
+    },
+    {
+     "field": "posted",
+     "item": "base:200987",
+     "side": "onchain_only",
+     "reason": "not_listed_on_poidh_xyz",
+     "tx": "0x26dff0cb74146e464a91342aa809bb444ae3e7d77ea9dddc4688af0a72177b2e",
+     "txUrl": "https://basescan.org/tx/0x26dff0cb74146e464a91342aa809bb444ae3e7d77ea9dddc4688af0a72177b2e",
+     "poidhUrl": "https://basescan.org/address/0xb502c5856F7244DccDd0264A541Cc25675353D39"
+    },
+    {
+     "field": "posted",
+     "item": "base:200988",
+     "side": "onchain_only",
+     "reason": "not_listed_on_poidh_xyz",
+     "tx": "0xdeed8cd1832eba577276d84b15397954807ff8da4fd32fc1a8cbcaa5fb373888",
+     "txUrl": "https://basescan.org/tx/0xdeed8cd1832eba577276d84b15397954807ff8da4fd32fc1a8cbcaa5fb373888",
+     "poidhUrl": "https://basescan.org/address/0xb502c5856F7244DccDd0264A541Cc25675353D39"
+    },
     {
      "field": "funded",
      "item": "arbitrum:144",
@@ -153,13 +226,13 @@
      "poidhUrl": "https://poidh.xyz/base/bounty/1527"
     },
     {
-     "field": "claimsSubmitted",
-     "item": "arbitrum:1",
+     "field": "funded",
+     "item": "base:100001",
      "side": "onchain_only",
-     "reason": "on_bounty_page_missing_from_account_data",
-     "tx": "0x0277297358aa1d15e8bf1aec736103dcfaf02da3368d43289cf5ab55abce8c69",
-     "txUrl": "https://arbiscan.io/tx/0x0277297358aa1d15e8bf1aec736103dcfaf02da3368d43289cf5ab55abce8c69",
-     "poidhUrl": "https://poidh.xyz/arbitrum/bounty/180"
+     "reason": "interim_contract_not_on_poidh_xyz",
+     "tx": "0xf05e3ad7122f919489b693dd7d3101fb8b982409231f31f7a88104df91e97fdb",
+     "txUrl": "https://basescan.org/tx/0xf05e3ad7122f919489b693dd7d3101fb8b982409231f31f7a88104df91e97fdb",
+     "poidhUrl": "https://basescan.org/address/0xF3872201171A0fF0a6e789627583E8036C41Baec"
     },
     {
      "field": "claimsSubmitted",
@@ -172,15 +245,6 @@
     },
     {
      "field": "claimsSubmitted",
-     "item": "base:1",
-     "side": "onchain_only",
-     "reason": "on_bounty_page_missing_from_account_data",
-     "tx": "0x53fc521f696ec5c3e077c2f3afbe2b139fbe36cc70201f4dc80fda54545e55ea",
-     "txUrl": "https://basescan.org/tx/0x53fc521f696ec5c3e077c2f3afbe2b139fbe36cc70201f4dc80fda54545e55ea",
-     "poidhUrl": "https://poidh.xyz/base/bounty/986"
-    },
-    {
-     "field": "claimsSubmitted",
      "item": "base:2126",
      "side": "onchain_only",
      "reason": "not_listed_on_poidh_xyz",
@@ -189,22 +253,13 @@
      "poidhUrl": "https://poidh.xyz/base/bounty/1201"
     },
     {
-     "field": "claimsWon",
-     "item": "arbitrum:1",
+     "field": "claimsSubmitted",
+     "item": "base:100001",
      "side": "onchain_only",
-     "reason": "on_bounty_page_missing_from_account_data",
-     "tx": "0x0277297358aa1d15e8bf1aec736103dcfaf02da3368d43289cf5ab55abce8c69",
-     "txUrl": "https://arbiscan.io/tx/0x0277297358aa1d15e8bf1aec736103dcfaf02da3368d43289cf5ab55abce8c69",
-     "poidhUrl": "https://poidh.xyz/arbitrum/bounty/180"
-    },
-    {
-     "field": "claimsWon",
-     "item": "base:1",
-     "side": "onchain_only",
-     "reason": "on_bounty_page_missing_from_account_data",
-     "tx": "0x53fc521f696ec5c3e077c2f3afbe2b139fbe36cc70201f4dc80fda54545e55ea",
-     "txUrl": "https://basescan.org/tx/0x53fc521f696ec5c3e077c2f3afbe2b139fbe36cc70201f4dc80fda54545e55ea",
-     "poidhUrl": "https://poidh.xyz/base/bounty/986"
+     "reason": "interim_contract_not_on_poidh_xyz",
+     "tx": "0xf8ecb90b2b4f67c47dc11a4e78a6d05ec29ac7abc03f3568df8526bd8fc9b851",
+     "txUrl": "https://basescan.org/tx/0xf8ecb90b2b4f67c47dc11a4e78a6d05ec29ac7abc03f3568df8526bd8fc9b851",
+     "poidhUrl": "https://basescan.org/address/0xF3872201171A0fF0a6e789627583E8036C41Baec"
     }
    ]
   },
@@ -313,7 +368,7 @@
   },
   {
    "address": "0x171718d134ea16d5be3906fc5422fa1450fc0bff",
-   "eventCount": 139,
+   "eventCount": 141,
    "allMatch": false,
    "fields": {
     "posted": {
@@ -331,12 +386,13 @@
      "onlyTheirs": []
     },
     "claimsSubmitted": {
-     "ours": 120,
-     "theirs": 118,
+     "ours": 122,
+     "theirs": 119,
      "match": false,
      "onlyOurs": [
       "base:2189",
-      "base:2299"
+      "base:2299",
+      "base:100086"
      ],
      "onlyTheirs": []
     },
@@ -371,6 +427,15 @@
      "tx": "0x47a1a4c446a2dea45fc5b047db4841bede1076525834990aa3ba4d256543c838",
      "txUrl": "https://basescan.org/tx/0x47a1a4c446a2dea45fc5b047db4841bede1076525834990aa3ba4d256543c838",
      "poidhUrl": "https://poidh.xyz/base/bounty/1328"
+    },
+    {
+     "field": "claimsSubmitted",
+     "item": "base:100086",
+     "side": "onchain_only",
+     "reason": "interim_contract_not_on_poidh_xyz",
+     "tx": "0xf3e180e8437fbc59a71ce6e8db28be6c15001c65bd426d0da761b74444d567a5",
+     "txUrl": "https://basescan.org/tx/0xf3e180e8437fbc59a71ce6e8db28be6c15001c65bd426d0da761b74444d567a5",
+     "poidhUrl": "https://basescan.org/address/0xF3872201171A0fF0a6e789627583E8036C41Baec"
     }
    ]
   },

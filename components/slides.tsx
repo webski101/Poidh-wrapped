@@ -1,5 +1,5 @@
 /* The nine wrap slides. Server components; only the receipts drawers and share buttons are client islands. */
-import { bountyUrl, CHAINS, txUrl, type ChainKey } from '@/lib/chains';
+import { bountyUrl, CHAINS, isOnPoidh, txUrl, type ChainKey } from '@/lib/chains';
 import type { WrapSummary } from '@/lib/data';
 import { date, duration, eth, MONTHS, pct } from '@/lib/format';
 import { ARCHETYPES } from '@/lib/wrap';
@@ -124,7 +124,7 @@ export function EarnedSlide({ w }: P) {
           <div className="text-base">“{b.title}”</div>
           <div className="flex flex-wrap gap-3 text-xs">
             <a className="underline" href={bountyUrl(b.chain, b.bountyId)} target="_blank" rel="noreferrer">
-              see the bounty on poidh ↗
+              {isOnPoidh(b.chain, b.bountyId) ? 'see the bounty on poidh ↗' : 'see the bounty contract ↗'}
             </a>
             <a className="underline" href={txUrl(b.chain, b.tx)} target="_blank" rel="noreferrer">
               {CHAINS[b.chain].explorerName.toLowerCase()} tx ↗

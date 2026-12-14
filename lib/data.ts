@@ -96,6 +96,7 @@ export interface ReconcileDiff { field: string; item: string; side: 'poidh_only'
 export interface Reconcile {
   generatedAt: string; source: string; scope: string; snapshotCutoff: Record<string, string>;
   wallets: number; walletsFetched: number; walletsFullyMatched: number; fieldsCompared: number; fieldsMatched: number; matchRate: number | null;
+  fieldsMatchedExcludingInterim?: number; matchRateExcludingInterim?: number | null; walletsFullyMatchedExcludingInterim?: number;
   perField: Record<string, { matched: number; compared: number }>; differences: number; differenceReasons: Record<string, number>; reasonGlossary: Record<string, string>;
   results: { address: string; allMatch?: boolean; differences?: (ReconcileDiff & { address?: string })[]; error?: string }[];
 }

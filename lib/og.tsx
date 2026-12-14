@@ -15,6 +15,7 @@ export const parseFormat = (s: string | null): Format => (s === 'fc' ? 'fc' : 'x
 const BLUE = '#2a81d5';
 const SKY = '#70aae2';
 const RED = '#f15e5f';
+const BLUE_DEEP = '#1d69b5';
 const HOST = SITE_URL.replace(/^https?:\/\//, '');
 
 let fonts: Promise<{ name: string; data: Buffer; weight: 400 | 700; style: 'normal' }[]> | null = null;
@@ -65,9 +66,15 @@ export function Frame({ children, format }: { children: React.ReactNode; format:
         fontFamily: 'Geist Mono',
       }}
     >
-      <div style={{ display: 'flex', alignItems: 'baseline', gap: 14, fontFamily: 'Pixeloid', fontSize: 40 }}>
-        <span>poidh wrapped</span>
-        <span style={{ color: RED, textShadow: '3px 3px 0 white' }}>2026</span>
+      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+        <div style={{ display: 'flex', alignItems: 'baseline', gap: 14, fontFamily: 'Pixeloid', fontSize: 40 }}>
+          <span>poidh wrapped</span>
+          <span style={{ color: RED, textShadow: '3px 3px 0 white' }}>2026</span>
+        </div>
+        {/* which bounty this was built for, on every card */}
+        <span style={{ display: 'flex', whiteSpace: 'nowrap', fontSize: 22, fontWeight: 700, padding: '6px 16px', borderRadius: 999, background: 'white', color: BLUE_DEEP }}>
+          poidh bounty #1592
+        </span>
       </div>
       {children}
       <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 24, opacity: 0.95, marginTop: 'auto' }}>

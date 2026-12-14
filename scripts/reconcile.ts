@@ -7,9 +7,10 @@
  * ignore anything poidh.xyz shows that happened after our snapshot's last block on that chain.
  */
 import { writeFileSync } from 'node:fs';
-import { CHAINS, YEAR_END, YEAR_START, bountyUrl, txUrl, type ChainKey } from '../lib/chains';
+import { CHAINS, YEAR_END, YEAR_START, bountyUrl, isOnPoidh, txUrl, type ChainKey } from '../lib/chains';
 import { buildIndex, groupByActor, walletCore } from '../lib/stats';
 import { loadChainFiles } from './lib/derive';
+import { contractIdOf, ERA_ID_BASE, eraOf, legacyToEvents } from '../lib/legacy';
 import { fetchJson, sleep, withRetry } from './lib/net';
 
 const DATA = 'data';
@@ -19,10 +20,10 @@ const PICK = (process.env.RECONCILE_ADDRESSES ?? '').toLowerCase().split(',').fi
 const CHAIN_BY_NAME: Record<string, ChainKey> = { mainnet: 'mainnet', ethereum: 'mainnet', arbitrum: 'arbitrum', base: 'base' };
 
 interface PoidhBounty {
-  onChainId: number; chain: string; protocolVersion: string; createdAt: string | number; title: string;
+  onChainId: number; bountyId?: number; chain: string; protocolVersion: string; createdAt: string | number; title: string;
   relationship?: { createdByProfile: boolean; fundedByProfile: boolean; contributionAmount?: string };
 }
-interface PoidhClaim { onChainId: number; chain: string; createdAt: string | number; claimStatus: string; bounty: { protocolVersion: string; onChainId: number } }
+interface PoidhClaim { onChainId: number; chain: string; createdAt: string | number; claimStatus: string; bounty: { protocolVersion: string; onChainId: number; bountyId?: number } }
 interface PoidhAccount { bounties: PoidhBounty[]; claims: PoidhClaim[] }
 
 interface PoidhBountyPage { onChainId?: number; issuer?: string; claims?: { issuerAddress?: string; title?: string }[] }
@@ -32,6 +33,7 @@ type Reason =
   | 'joined_then_withdrew'
   | 'on_bounty_page_missing_from_account_data'
   | 'not_listed_on_poidh_xyz'
+  | 'interim_contract_not_on_poidh_xyz'
   | 'not_found_onchain';
 
 interface Difference { field: string; item: string; side: 'onchain_only' | 'poidh_only'; reason: Reason; tx?: string; txUrl?: string; poidhUrl?: string }
@@ -43,7 +45,7 @@ async function bountyPage(chain: ChainKey, contractId: number): Promise<PoidhBou
   let page: PoidhBountyPage | null = null;
   try {
     page = (await withRetry(`poidh.xyz bounty ${key}`, () => fetchJson(`${bountyUrl(chain, contractId)}/data`, undefined, 60_000), 3)) as PoidhBountyPage;
-    if (page?.onChainId === undefined || Number(page.onChainId) !== contractId) page = null;
+    if (page?.onChainId === undefined || Number(page.onChainId) !== contractIdOf(contractId)) page = null;
   } catch {
     page = null;
   }
@@ -63,7 +65,7 @@ function compareSets(ours: Set<string>, theirs: Set<string>): FieldResult {
 async function main() {
   const files = loadChainFiles(DATA);
   const cutoff = Object.fromEntries(files.map((f) => [f.chain, f.lastBlockTs])) as Record<ChainKey, number>;
-  const events = files.flatMap((f) => f.events);
+  const events = files.flatMap((f) => [...f.events, ...legacyToEvents(f.legacyEvents ?? [])]);
   const idx = buildIndex(events);
   const all = [...groupByActor(events)];
   const groups = PICK.length ? all.filter(([a]) => PICK.includes(a)) : all.sort((a, b) => b[1].length - a[1].length).slice(0, TOP);
@@ -71,8 +73,17 @@ async function main() {
   const inScope = (chain: string | undefined, createdAt: string | number, version: string) => {
     const c = chain ? CHAIN_BY_NAME[chain] : undefined;
     const ts = Number(createdAt);
-    return c && version === 'v3' && ts >= YEAR_START && ts <= YEAR_END && ts <= (cutoff[c] ?? 0) ? c : null;
+    return c && (version === 'v3' || version === 'v2') && ts >= YEAR_START && ts <= YEAR_END && ts <= (cutoff[c] ?? 0) ? c : null;
   };
+  // poidh.xyz labels the first v3 bounty on Arbitrum and Base (contract id 0, pages 180 / 986) "v2", so the era is
+  // read from the page number instead: v3 pages are contract id + offset, v2 pages are the v2 contract id.
+  const versionOf = (chain: string | undefined, label: string, page: number | undefined, onChainBountyId: number) => {
+    const c = chain ? CHAIN_BY_NAME[chain] : undefined;
+    if (c && page !== undefined && CHAINS[c].offset > 0 && Number(page) === Number(onChainBountyId) + CHAINS[c].offset) return 'v3';
+    return label;
+  };
+  // poidh.xyz numbers v2 items with their own contract ids; ours live in the v2 id range (lib/legacy.ts)
+  const idFor = (version: string, onChainId: number | string) => (version === 'v2' ? ERA_ID_BASE.v2 : 0) + Number(onChainId);
 
   const results = [];
   for (const [address, evs] of groups) {
@@ -104,19 +115,23 @@ async function main() {
     const tPosted = new Set<string>(), tFunded = new Set<string>(), tClaims = new Set<string>(), tWon = new Set<string>();
     let tContrib = 0n;
     for (const b of acct.bounties ?? []) {
-      const c = inScope(b.chain, b.createdAt, b.protocolVersion);
+      const version = versionOf(b.chain, b.protocolVersion, b.bountyId, b.onChainId);
+      const c = inScope(b.chain, b.createdAt, version);
       if (!c) continue;
-      if (b.relationship?.createdByProfile) tPosted.add(k(c, b.onChainId));
+      const id = idFor(version, b.onChainId);
+      if (b.relationship?.createdByProfile) tPosted.add(k(c, id));
       else if (b.relationship?.fundedByProfile) {
-        tFunded.add(k(c, b.onChainId));
+        tFunded.add(k(c, id));
         tContrib += BigInt(b.relationship.contributionAmount ?? '0');
       }
     }
     for (const cl of acct.claims ?? []) {
-      const c = inScope(cl.chain, cl.createdAt, cl.bounty?.protocolVersion);
+      const version = versionOf(cl.chain, cl.bounty?.protocolVersion, cl.bounty?.bountyId, cl.bounty?.onChainId);
+      const c = inScope(cl.chain, cl.createdAt, version);
       if (!c) continue;
-      tClaims.add(k(c, cl.onChainId));
-      if (cl.claimStatus === 'won') tWon.add(k(c, cl.onChainId));
+      const id = idFor(version, cl.onChainId);
+      tClaims.add(k(c, id));
+      if (cl.claimStatus === 'won') tWon.add(k(c, id));
     }
     const fields: Record<string, FieldResult> = {
       posted: compareSets(oPosted, tPosted),
@@ -142,8 +157,9 @@ async function main() {
         const d: Difference = { field, item, side: 'onchain_only', reason: 'not_listed_on_poidh_xyz', tx: rec?.tx, txUrl: rec ? txUrl(chain, rec.tx) : undefined };
         const contractBounty = isClaim ? rec?.bountyId : Number(id);
         if (contractBounty !== undefined) d.poidhUrl = bountyUrl(chain, contractBounty);
-        if (field === 'funded' && withdrew.has(item)) d.reason = 'joined_then_withdrew';
-        else if (contractBounty !== undefined) {
+        if (contractBounty !== undefined && eraOf(contractBounty) === 'interim') d.reason = 'interim_contract_not_on_poidh_xyz';
+        else if (field === 'funded' && withdrew.has(item)) d.reason = 'joined_then_withdrew';
+        else if (contractBounty !== undefined && isOnPoidh(chain, contractBounty)) {
           const page = await bountyPage(chain, contractBounty);
           const listed = isClaim
             ? page?.claims?.some((c) => c.issuerAddress?.toLowerCase() === address && c.title?.trim() === rec?.title?.trim())
@@ -165,10 +181,16 @@ async function main() {
   const perField = Object.fromEntries(fieldNames.map((f) => [f, { matched: ok.filter((r) => r.fields[f].match).length, compared: ok.length }]));
   const compared = ok.length * fieldNames.length;
   const matched = ok.reduce((s, r) => s + Object.values(r.fields).filter((f) => f.match).length, 0);
+  // The same comparison, leaving out items poidh.xyz cannot show (the interim contract): a field counts as matched
+  // when every difference in it is an interim item.
+  const coveredOk = (r: (typeof ok)[number], f: string) =>
+    r.fields[f].match ||
+    (f !== 'fundedEthWei' && r.differences.filter((d) => d.field === f).every((d) => d.reason === 'interim_contract_not_on_poidh_xyz'));
+  const matchedCovered = ok.reduce((s, r) => s + fieldNames.filter((f) => coveredOk(r, f)).length, 0);
   const out = {
     generatedAt: new Date().toISOString(),
     source: 'https://poidh.xyz/account/{address}/data',
-    scope: 'v3 contracts on Ethereum, Arbitrum and Base; items created 2026-01-01..2026-12-31 UTC and no later than each chain\'s snapshot block',
+    scope: 'v3, v2 and interim contracts on Ethereum, Arbitrum and Base; items created 2026-01-01..2026-12-31 UTC and no later than each chain\'s snapshot block',
     snapshotCutoff: Object.fromEntries(Object.entries(cutoff).map(([c, ts]) => [c, new Date(ts * 1000).toISOString()])),
     wallets: results.length,
     walletsFetched: ok.length,
@@ -176,6 +198,10 @@ async function main() {
     fieldsCompared: compared,
     fieldsMatched: matched,
     matchRate: compared ? matched / compared : null,
+    /** match rate on what poidh.xyz can show, i.e. ignoring interim-contract items */
+    fieldsMatchedExcludingInterim: matchedCovered,
+    matchRateExcludingInterim: compared ? matchedCovered / compared : null,
+    walletsFullyMatchedExcludingInterim: ok.filter((r) => fieldNames.every((f) => coveredOk(r, f))).length,
     perField,
     differences: allDiffs.length,
     differenceReasons: reasons,
@@ -183,6 +209,7 @@ async function main() {
       joined_then_withdrew: 'The wallet joined an open bounty and later withdrew. poidh.xyz stops listing it as funded; our rule counts the BountyJoined event (and nets the ETH out).',
       on_bounty_page_missing_from_account_data: 'poidh.xyz shows the item on its bounty page, but the account /data endpoint leaves it out.',
       not_listed_on_poidh_xyz: 'The event is onchain (see tx) but poidh.xyz does not list it, e.g. a hidden/moderated claim or an indexer gap.',
+      interim_contract_not_on_poidh_xyz: 'Activity on the short-lived interim contract (Jan 14-21, 2026). It is onchain and we count it, but poidh.xyz has no pages or account data for that contract.',
       not_found_onchain: 'poidh.xyz lists it but our snapshot has no matching onchain event. This would be a bug on our side.',
     },
     chainsCovered: Object.keys(CHAINS).filter((c) => c in cutoff),
@@ -190,6 +217,7 @@ async function main() {
   };
   writeFileSync(`${DATA}/${PICK.length ? 'spotcheck' : 'reconcile'}.json`, JSON.stringify(out, null, 1) + '\n');
   console.log(`\nmatch rate ${(100 * (out.matchRate ?? 0)).toFixed(1)}% (${matched}/${compared} fields), ${out.walletsFullyMatched}/${ok.length} wallets fully matched`);
+  console.log(`excluding interim items: ${(100 * (out.matchRateExcludingInterim ?? 0)).toFixed(1)}% (${matchedCovered}/${compared}), ${out.walletsFullyMatchedExcludingInterim}/${ok.length} wallets`);
   console.log(JSON.stringify(perField));
   console.log('differences by reason', JSON.stringify(reasons));
 }

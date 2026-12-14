@@ -1,3 +1,4 @@
+import { contractIdOf, eraOf } from './legacy';
 export type ChainKey = 'mainnet' | 'arbitrum' | 'base';
 
 export interface ChainConfig {
@@ -92,7 +93,30 @@ export const BOUNTY_URL = 'https://poidh.xyz/base/bounty/1592';
 
 export const txUrl = (chain: ChainKey, tx: string) => `${CHAINS[chain].explorer}/tx/${tx}`;
 export const addressUrl = (chain: ChainKey, a: string) => `${CHAINS[chain].explorer}/address/${a}`;
-export const frontendBountyId = (chain: ChainKey, contractId: number | string) => Number(contractId) + CHAINS[chain].offset;
-export const bountyUrl = (chain: ChainKey, contractId: number | string) =>
-  `https://poidh.xyz/${CHAINS[chain].slug}/bounty/${frontendBountyId(chain, contractId)}`;
+/**
+ * poidh.xyz bounty number for an id as stored in our data (see lib/legacy.ts for the v2/interim id ranges).
+ * v3: contract id + offset. v2: its own id, except the last few Base v2 ids that collide with the v3 offset.
+ * Interim-contract bounties have no poidh.xyz page: undefined.
+ */
+export const frontendBountyId = (chain: ChainKey, id: number | string): number | undefined => {
+  const era = eraOf(id);
+  const cid = contractIdOf(id);
+  if (era === 'v3') return cid + CHAINS[chain].offset;
+  if (era === 'v2' && cid < CHAINS[chain].offset) return cid;
+  return undefined;
+};
+/** poidh.xyz page for the bounty, or the old contract on the explorer when poidh.xyz has no page for it */
+export const bountyUrl = (chain: ChainKey, id: number | string) => {
+  const f = frontendBountyId(chain, id);
+  if (f !== undefined) return `https://poidh.xyz/${CHAINS[chain].slug}/bounty/${f}`;
+  const legacy = CHAINS[chain].legacy.find((l) => l.label === eraOf(id));
+  return addressUrl(chain, legacy?.address ?? CHAINS[chain].core);
+};
+export const isOnPoidh = (chain: ChainKey, id: number | string) => frontendBountyId(chain, id) !== undefined;
+/** short human label: "poidh bounty #1234", or "v2 bounty #988" / "interim bounty #3" for older contracts */
+export const bountyLabel = (chain: ChainKey, id: number | string) => {
+  const era = eraOf(id);
+  const f = frontendBountyId(chain, id);
+  return era === 'v3' ? `poidh bounty #${f}` : `${era} bounty #${contractIdOf(id)}`;
+};
 export const profileUrl = (a: string) => `https://poidh.xyz/account/${a.toLowerCase()}`;

@@ -4,7 +4,7 @@ import { useEffect, useState } from 'react';
 
 type R = {
   chain: string; chainName: string; explorer: string; tx: string; txUrl: string; ts: number; label: string;
-  amount?: string; bountyUrl?: string; frontendBountyId?: number; claimId?: number;
+  amount?: string; bountyUrl?: string; bountyLabel?: string; claimId?: number;
   support?: boolean; weight?: string; outcome?: string; decisive?: boolean;
 };
 
@@ -81,7 +81,7 @@ export function Receipts({ address, stat, title, count }: { address: string; sta
                     </a>
                     {r.bountyUrl && (
                       <a className="underline" href={r.bountyUrl} target="_blank" rel="noreferrer">
-                        poidh bounty #{r.frontendBountyId}
+                        {r.bountyLabel}
                       </a>
                     )}
                   </div>

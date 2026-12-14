@@ -2,6 +2,7 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { ruleChecks } from '../../lib/checks';
 import { highlights } from '../../lib/highlights';
+import { isFilledIn, legacyToEvents } from '../../lib/legacy';
 import { CHAIN_KEYS, CHAINS, type ChainKey } from '../../lib/chains';
 import { buildIndex, groupByActor, walletCore, type WalletCore } from '../../lib/stats';
 import { buildWrap, percentileTables, type Wrap } from '../../lib/wrap';
@@ -56,7 +57,9 @@ function leaderboard(wallets: WalletCore[], value: (w: WalletCore) => bigint, co
 
 export async function derive(dir: string) {
   const files = loadChainFiles(dir);
-  const events = files.flatMap((f) => f.events).sort((a, b) => a.ts - b.ts || a.chain.localeCompare(b.chain) || a.block - b.block || a.logIndex - b.logIndex);
+  // v3 plus the 2026 activity on the older poidh contracts (v2, interim), all counted by the same rules
+  const chainEvents = (f: ChainFile) => [...f.events, ...legacyToEvents(f.legacyEvents ?? [])];
+  const events = files.flatMap(chainEvents).sort((a, b) => a.ts - b.ts || a.chain.localeCompare(b.chain) || a.block - b.block || a.logIndex - b.logIndex);
   const idx = buildIndex(events);
   const groups = groupByActor(events);
 
@@ -88,7 +91,7 @@ export async function derive(dir: string) {
     m[e.name] = (m[e.name] ?? 0) + 1;
   }
 
-  const byChain = Object.fromEntries(files.map((f) => [f.chain, chainTotals(f.events)])) as Record<ChainKey, ReturnType<typeof chainTotals>>;
+  const byChain = Object.fromEntries(files.map((f) => [f.chain, chainTotals(chainEvents(f))])) as Record<ChainKey, ReturnType<typeof chainTotals>>;
   const global = {
     generatedAt: new Date().toISOString(),
     window: { from: '2026-01-01T00:00:00Z', to: '2026-12-31T23:59:59Z' },
@@ -104,6 +107,7 @@ export async function derive(dir: string) {
           complete: f.complete,
           firstEvent: f.events[0] ? { ts: f.events[0].ts, time: new Date(f.events[0].ts * 1000).toISOString(), tx: f.events[0].tx, name: f.events[0].name } : null,
           events: f.events.length,
+          legacyEvents: (f.legacyEvents ?? []).length,
           completeness: f.completeness,
           crossCheck: f.crossCheck,
         },
@@ -115,7 +119,7 @@ export async function derive(dir: string) {
     /** every wallet's value per metric, largest first: lets the app rank any wallet without loading all wallet files */
     percentileTables: Object.fromEntries(Object.entries(tables).map(([m, xs]) => [m, xs.filter((x) => x > 0n).map(String)])),
     archetypes: wraps.reduce<Record<string, number>>((m, w) => ((m[w.archetype.key] = (m[w.archetype.key] ?? 0) + 1), m), {}),
-    ruleChecks: Object.fromEntries(files.map((f) => [f.chain, ruleChecks(f.events)])),
+    ruleChecks: Object.fromEntries(files.map((f) => [f.chain, ruleChecks(chainEvents(f).filter((e) => !isFilledIn(e)))])),
     highlights: hl.biggestPayout ? { ...hl, biggestPayout: { ...hl.biggestPayout, media: media[hl.biggestPayout.imageUri] ?? null } } : hl,
     leaderboard: {
       earners: leaderboard(cores, (w) => BigInt(w.earned.wei), (w) => w.claims.won),
@@ -136,7 +140,7 @@ export async function derive(dir: string) {
     `${dir}/legacy.json`,
     JSON.stringify(
       {
-        note: 'Pre-v3 poidh contracts. Their 2026 activity is listed on /method for transparency and is NOT counted in any stat.',
+        note: 'Pre-v3 poidh contracts (v2 and interim). Their 2026 activity is counted in every stat with the same rules as v3 (see lib/legacy.ts for how ids and v2 fields are mapped).',
         contracts: CHAIN_KEYS.flatMap((c) => CHAINS[c].legacy.map((l) => ({ chain: c, label: l.label, address: l.address.toLowerCase(), events2026: legacy.filter((e) => e.chain === c && e.contract === l.address.toLowerCase()).length }))),
         events: legacy,
       },

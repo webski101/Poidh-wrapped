@@ -1,5 +1,5 @@
 /** Year-wide standout moments for /all. Pure; every highlight carries its tx receipt. */
-import type { ChainKey } from './chains';
+import { bountyLabel, type ChainKey } from './chains';
 import type { EventIndex } from './stats';
 import type { PoidhEvent } from './types';
 
@@ -33,7 +33,7 @@ const B = (s: unknown) => BigInt((s as string) ?? '0');
 
 export function highlights(events: PoidhEvent[], idx: EventIndex): Highlights {
   const h: Highlights = {};
-  const title = (chain: ChainKey, id: unknown) => String(idx.bountyCreated.get(`${chain}:${id}`)?.args.title ?? `bounty #${id}`).trim();
+  const title = (chain: ChainKey, id: unknown) => String(idx.bountyCreated.get(`${chain}:${id}`)?.args.title ?? bountyLabel(chain, id as string)).trim();
   const contributors = new Map<string, Set<string>>();
   const days = new Map<string, number>();
 

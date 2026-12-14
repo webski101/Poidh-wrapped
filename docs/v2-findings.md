@@ -62,4 +62,4 @@ So poidh.xyz numbering covers v2 and v3 only. Interim-contract bounties have **n
 
 ### Decision
 
-Only v3 counts (see /method). The v2 and interim 2026 activity above is listed on /method with tx links but is not in any wrap or total. `data/legacy.json` is regenerated on every snapshot.
+**Update (2026-12-14):** the v2 and interim 2026 activity above is now **counted** in every wrap, total and leaderboard, with the same rules as v3 (first version: v3 only). `lib/legacy.ts` maps the events onto the v3 shape: ids move to their own ranges (interim + 100000, v2 + 200000), v2's payout is 39 × fee and its cancel refund is the bounty amount, and interim votes take the round from the latest VotingStarted. `data/legacy.json` is regenerated on every snapshot.

@@ -55,7 +55,7 @@ export default function Method() {
           ['ranks', 'ranks & archetypes'],
           ['sources', 'data & completeness'],
           ['reconcile', 'vs poidh.xyz'],
-          ['legacy', 'older contracts'],
+          ['legacy', 'older contracts (v2, interim)'],
         ].map(([id, l]) => (
           <a key={id} href={`#${id}`} className="underline">
             {l}
@@ -66,8 +66,8 @@ export default function Method() {
       <Sec>
         <H2 id="scope">what’s in</H2>
         <p>
-          every event emitted in 2026 (block time from <b>2026-01-01 00:00:00</b> to <b>2026-12-31 23:59:59 utc</b>) by the poidh <b>v3</b> contracts on ethereum, arbitrum and base. degen chain is not
-          included. nothing comes from poidh’s api or a third-party indexer: we read the contract logs directly and decode them with poidh’s published abi.
+          every event emitted in 2026 (block time from <b>2026-01-01 00:00:00</b> to <b>2026-12-31 23:59:59 utc</b>) by the poidh contracts on ethereum, arbitrum and base: <b>v3</b>, plus the older <b>v2</b> and{' '}
+          <b>interim</b> contracts that were still used in 2026 (see <a className="underline" href="#legacy">older contracts</a>). degen chain is not included. nothing comes from poidh’s api or a third-party indexer: we read the contract logs directly and decode them with poidh’s published abi.
         </p>
         <ul className="flex flex-col gap-1">
           {CHAIN_KEYS.map((c) => (
@@ -255,13 +255,19 @@ export default function Method() {
         {rec ? (
           <>
             <p>
-              for the {rec.walletsFetched} most active wallets we compared our numbers with <code className="keep-case">{rec.source}</code> (v3, 2026, same block cutoff): posted, funded, claims submitted,
+              for the {rec.walletsFetched} most active wallets we compared our numbers with <code className="keep-case">{rec.source}</code> (v3 and v2, 2026, same block cutoff; poidh.xyz has no data for the interim contract): posted, funded, claims submitted,
               claims won and eth contributed.
             </p>
             <p className="pixel text-3xl">{pctStr(rec.matchRate)} match</p>
             <p>
               {rec.fieldsMatched} / {rec.fieldsCompared} fields identical · {rec.walletsFullyMatched} / {rec.walletsFetched} wallets match on every field · checked {dateTime(Date.parse(rec.generatedAt) / 1000)}
             </p>
+            {rec.matchRateExcludingInterim != null && (
+              <p>
+                leaving out interim-contract items, which we count but poidh.xyz cannot show: <b>{pctStr(rec.matchRateExcludingInterim)}</b> ({rec.fieldsMatchedExcludingInterim} / {rec.fieldsCompared}{' '}
+                fields, {rec.walletsFullyMatchedExcludingInterim} / {rec.walletsFetched} wallets).
+              </p>
+            )}
             <ul className="list-disc pl-5">
               {Object.entries(rec.perField).map(([f, v]) => (
                 <li key={f}>
@@ -308,11 +314,22 @@ export default function Method() {
       </Sec>
 
       <Sec>
-        <H2 id="legacy">older contracts (listed, not counted)</H2>
+        <H2 id="legacy">older contracts (counted)</H2>
         <p>
-          before v3, the poidh frontend used a v2 contract and, from january 14 to 20 2026, an interim contract. their 2026 activity is listed here for transparency but is <b>not</b> counted in any
-          wrap.
+          before v3, the poidh frontend used a v2 contract and, from january 14 to 20 2026, an interim contract. their 2026 activity <b>is counted</b> in every wrap, total and leaderboard, with the same
+          rules as v3. three details:
         </p>
+        <ul className="flex list-disc flex-col gap-1 pl-5">
+          <li>
+            each contract numbers its own bounties and claims, so their ids are kept apart from v3 ids. v2 bounties link to their poidh.xyz page; interim bounties have no poidh.xyz page, so they link to
+            the contract on the explorer.
+          </li>
+          <li>
+            v2’s ClaimAccepted logs the fee but not the payout. v2 takes 2.5%, so payout = 39 × fee (checked onchain for the one 2026 v2 win: pot 0.001 Ξ, fee 0.000025 Ξ). v2’s BountyCancelled has
+            no refund field: a v2 bounty has one funder, so the refund is the bounty amount. because these v2 values are filled in, the behaviour checks above run on v3 and interim events only.
+          </li>
+          <li>the interim contract’s VoteCast and VotingResolved don’t log the round; it is taken from the bounty’s latest VotingStarted.</li>
+        </ul>
         {legacy ? (
           <>
             <ul className="flex flex-col gap-1">

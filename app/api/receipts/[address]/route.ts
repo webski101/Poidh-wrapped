@@ -1,5 +1,5 @@
 import { NextResponse, type NextRequest } from 'next/server';
-import { bountyUrl, CHAINS, frontendBountyId, txUrl } from '@/lib/chains';
+import { bountyLabel, bountyUrl, CHAINS, txUrl } from '@/lib/chains';
 import { getWrap, RECEIPT_KEYS, receiptsFor, type ReceiptKey } from '@/lib/data';
 
 /** Receipts for one stat of one wallet, with explorer + poidh.xyz links (frontend bounty ids). */
@@ -15,7 +15,7 @@ export async function GET(req: NextRequest, ctx: { params: Promise<{ address: st
     explorer: CHAINS[r.chain].explorerName,
     txUrl: txUrl(r.chain, r.tx),
     bountyUrl: r.bountyId !== undefined ? bountyUrl(r.chain, r.bountyId) : undefined,
-    frontendBountyId: r.bountyId !== undefined ? frontendBountyId(r.chain, r.bountyId) : undefined,
+    bountyLabel: r.bountyId !== undefined ? bountyLabel(r.chain, r.bountyId) : undefined,
   }));
   return NextResponse.json({ receipts }, { headers: { 'cache-control': 'public, max-age=300, s-maxage=3600' } });
 }

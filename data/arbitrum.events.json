@@ -4,10 +4,10 @@
  "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
  "source": "etherscan-v2",
  "fromBlock": 416593974,
- "lastBlock": 533055021,
- "lastBlockTs": 1797197970,
+ "lastBlock": 533290363,
+ "lastBlockTs": 1797267370,
  "complete": false,
- "updatedAt": "2026-12-13T21:40:56.551Z",
+ "updatedAt": "2026-12-14T16:57:17.691Z",
  "events": [
   {
    "chain": "arbitrum",
@@ -24401,6 +24401,202 @@
     "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmVRrBpYZ1mYhgNwbJ8yKUVF9n7X2bxyxtkHq7jxHERYMk",
     "round": "0"
    }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "ClaimAccepted",
+   "block": 533055732,
+   "logIndex": 0,
+   "tx": "0xefa3e637d9619707a03d321764ee07d403f32519076ad2905a6d368dc02257cb",
+   "ts": 1797198214,
+   "args": {
+    "bountyId": "165",
+    "claimId": "760",
+    "claimIssuer": "0x1ad0616798839b9d691a7281ce912cd5c0212329",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "bountyAmount": "11110000000000000",
+    "payout": "10832250000000000",
+    "fee": "277750000000000",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "BountyCancelled",
+   "block": 533058407,
+   "logIndex": 0,
+   "tx": "0xdea75785941d02aff0971b4c4463c415a86f558d7d38add881eaff74d2acd445",
+   "ts": 1797199129,
+   "args": {
+    "bountyId": "139",
+    "issuer": "0x4200ac338555e25b20c8fe82ac02a5c8d4e5a5b4",
+    "issuerRefund": "33300000000000000",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "Withdrawal",
+   "block": 533058460,
+   "logIndex": 0,
+   "tx": "0x80080b5dc544954fbfd1d0726cc0dfa951280dcd10bb4b0a26e977e5536bc54e",
+   "ts": 1797199149,
+   "args": {
+    "user": "0x4200ac338555e25b20c8fe82ac02a5c8d4e5a5b4",
+    "amount": "33300000000000000"
+   }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "BountyCreated",
+   "block": 533058684,
+   "logIndex": 14,
+   "tx": "0xbeb75a206c58154d5b661ab36bf9d05985d1243a94895127fe92d17305bde574",
+   "ts": 1797199226,
+   "args": {
+    "id": "166",
+    "issuer": "0x4200ac338555e25b20c8fe82ac02a5c8d4e5a5b4",
+    "title": "poidh v2 nft redeployment",
+    "description": "reward for which.wei, tysm for the quick help!\n\nalso we love https://proofmart.pages.dev/",
+    "amount": "27000000000000000",
+    "createdAt": "1797199226",
+    "isOpenBounty": false,
+    "round": "0"
+   }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "BountyCreated",
+   "block": 533078174,
+   "logIndex": 12,
+   "tx": "0x451f706abcea67e72fe849c5e0c0701e658eb4ff8d83b910464a5ff04ccbfc75",
+   "ts": 1797205435,
+   "args": {
+    "id": "167",
+    "issuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "put a Santa hat on your pet 🎅",
+    "description": "Let's see your furry friends getting into the Christmas spirit!\n\nTake a pic of your pet wearing a Santa hat. Make sure to include a handwritten sign that says \"poidh\" somewhere in the photo.\n\nPlease only participate if your pet is comfortable wearing the hat!\n\nNo AI-generated images, old pics, or pics downloaded from elsewhere on the internet. We want a pic you took specifically for this bounty.\n\n**Deadline: December 25th @ 11:59pm PST.**\n\nI'll choose my favorite pic after submissions close and consult with any bounty contributors for their opinions before making my final decision.",
+    "amount": "1500000000000000",
+    "createdAt": "1797205435",
+    "isOpenBounty": true,
+    "round": "0"
+   }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "BountyCreated",
+   "block": 533078486,
+   "logIndex": 5,
+   "tx": "0x57d7b9a605dd8445df35d881594c2bfa2535701b198fa45fe7477860ab810b8e",
+   "ts": 1797205526,
+   "args": {
+    "id": "168",
+    "issuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "show us Christmas in your city 🎄",
+    "description": "What does Christmas look like where you live?\n\nTake a pic that captures the Christmas spirit in your city. It could be a Christmas market, festive storefront, neighborhood light display, public Christmas tree, or anything else that makes this time of year special where you live.\n\nInclude the name of your city in your claim description!\n\nNo AI-generated images, old pics, or pics downloaded from elsewhere on the internet. We want a pic you took specifically for this bounty.\n\n**Deadline: December 25th @ 11:59pm PST.**\n\nI'll choose my favorite pic after submissions close and consult with any bounty contributors for their opinions before making my final decision.",
+    "amount": "1500000000000000",
+    "createdAt": "1797205526",
+    "isOpenBounty": true,
+    "round": "0"
+   }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "BountyCreated",
+   "block": 533078737,
+   "logIndex": 1,
+   "tx": "0xa9a9f5e755e69949632b35ec20221d8b0a8e378688ffeff9325435042ccfad2b",
+   "ts": 1797205608,
+   "args": {
+    "id": "169",
+    "issuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "find the ugliest Christmas decoration 🎁",
+    "description": "Some Christmas decorations are so ugly they're actually kind of adorable.\n\nFind a quirky, outdated, ridiculous, or wonderfully tacky Christmas decoration and take a pic of it.\n\nThink awkward vintage Santas, questionable inflatable snowmen, or decorations that have been proudly making an appearance every December since 1985.\n\nThis is all in good fun — we're celebrating the charm of these decorations, not making fun of the people who put them up!\n\nNo AI-generated images, old pics, or pics downloaded from elsewhere on the internet. We want a pic you took specifically for this bounty.\n\n**Deadline: December 25th @ 11:59pm PST.**\n\nI'll choose my favorite pic after submissions close and consult with any bounty contributors for their opinions before making my final decision.",
+    "amount": "1500000000000000",
+    "createdAt": "1797205608",
+    "isOpenBounty": true,
+    "round": "0"
+   }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "ClaimCreated",
+   "block": 533094018,
+   "logIndex": 2,
+   "tx": "0xabb3792067fa47ed6ddc597cafb7e043afa23bade4b82b6dabc22227f7a60e7d",
+   "ts": 1797210367,
+   "args": {
+    "id": "761",
+    "issuer": "0xcd2523e1ea097aec34dfff62312bf27568a17643",
+    "bountyId": "168",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "Christmas in Jakarta",
+    "description": "Christmas in Jakarta, Indonesia. Real photo, taken by me.",
+    "createdAt": "1797210367",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/Qmd1w363d91Bqn5seT51Yy3RRqchpkZEs39fC6fC8SvGWt",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "Withdrawal",
+   "block": 533103758,
+   "logIndex": 0,
+   "tx": "0xc6e4ca99d1fe409c92909cdbaf8818b6b8f0659171d4fa49244842071baabab4",
+   "ts": 1797213282,
+   "args": {
+    "user": "0x1ad0616798839b9d691a7281ce912cd5c0212329",
+    "amount": "10832250000000000"
+   }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "ClaimCreated",
+   "block": 533105214,
+   "logIndex": 41,
+   "tx": "0x9a49ad4475dca21e0bb1ed5923a4432bb52e9820ca9d83e140dd26578c21e5ec",
+   "ts": 1797213682,
+   "args": {
+    "id": "762",
+    "issuer": "0x1ad0616798839b9d691a7281ce912cd5c0212329",
+    "bountyId": "166",
+    "bountyIssuer": "0x4200ac338555e25b20c8fe82ac02a5c8d4e5a5b4",
+    "title": "which.wei claim",
+    "description": "Thanks team! decentralized coordination ftw.",
+    "createdAt": "1797213682",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmUzLfoNotdcZQDaLwBrg2jPFgTcWz3UEXNxe8JQwoKsJV",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "ClaimAccepted",
+   "block": 533105819,
+   "logIndex": 14,
+   "tx": "0xa3401db4dab4282223cc5ae8f88423c02134e39a23b0d1b4d572eeed038a7ee8",
+   "ts": 1797213850,
+   "args": {
+    "bountyId": "166",
+    "claimId": "762",
+    "claimIssuer": "0x1ad0616798839b9d691a7281ce912cd5c0212329",
+    "bountyIssuer": "0x4200ac338555e25b20c8fe82ac02a5c8d4e5a5b4",
+    "bountyAmount": "27000000000000000",
+    "payout": "26325000000000000",
+    "fee": "675000000000000",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "Withdrawal",
+   "block": 533106087,
+   "logIndex": 0,
+   "tx": "0x856b2ec7b72fc282dcddcfb3ded11ef5810f6d9076186aa618dec18fca564da9",
+   "ts": 1797213923,
+   "args": {
+    "user": "0x1ad0616798839b9d691a7281ce912cd5c0212329",
+    "amount": "26325000000000000"
+   }
   }
  ],
  "legacyEvents": [
@@ -24886,18 +25082,18 @@
  "crossCheck": {
   "source": "rpc:arb1.arbitrum.io",
   "fromBlock": 416593974,
-  "toBlock": 533055021,
-  "primary": 1395,
-  "secondary": 1395,
+  "toBlock": 533290363,
+  "primary": 1407,
+  "secondary": 1407,
   "ok": true
  },
  "completeness": {
-  "atBlock": 533055021,
-  "bountyCounter": 166,
-  "bountyCreatedEvents": 166,
+  "atBlock": 533290363,
+  "bountyCounter": 170,
+  "bountyCreatedEvents": 170,
   "bountyIdsMissing": [],
-  "claimCounter": 761,
-  "claimCreatedEvents": 760,
+  "claimCounter": 763,
+  "claimCreatedEvents": 762,
   "claimIdsMissing": [],
   "ok": true
  }

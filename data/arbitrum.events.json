@@ -4,10 +4,10 @@
  "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
  "source": "etherscan-v2",
  "fromBlock": 416593974,
- "lastBlock": 533296671,
- "lastBlockTs": 1797269107,
+ "lastBlock": 533556159,
+ "lastBlockTs": 1797342959,
  "complete": false,
- "updatedAt": "2026-12-14T17:26:16.898Z",
+ "updatedAt": "2026-12-15T13:57:05.262Z",
  "events": [
   {
    "chain": "arbitrum",
@@ -24597,6 +24597,21 @@
     "user": "0x1ad0616798839b9d691a7281ce912cd5c0212329",
     "amount": "26325000000000000"
    }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "VotingStarted",
+   "block": 533361099,
+   "logIndex": 56,
+   "tx": "0xc9ef0771ae324b9a1167b1f59c88efae1e0fb07562222d020b069865ba3a52c1",
+   "ts": 1797288152,
+   "args": {
+    "bountyId": "155",
+    "claimId": "755",
+    "deadline": "1797460952",
+    "issuerYesWeight": "2600000000000000",
+    "round": "1"
+   }
   }
  ],
  "legacyEvents": [
@@ -25082,13 +25097,13 @@
  "crossCheck": {
   "source": "rpc:arb1.arbitrum.io",
   "fromBlock": 416593974,
-  "toBlock": 533296671,
-  "primary": 1407,
-  "secondary": 1407,
+  "toBlock": 533556159,
+  "primary": 1408,
+  "secondary": 1408,
   "ok": true
  },
  "completeness": {
-  "atBlock": 533296671,
+  "atBlock": 533556159,
   "bountyCounter": 170,
   "bountyCreatedEvents": 170,
   "bountyIdsMissing": [],

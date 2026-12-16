@@ -4,10 +4,10 @@
  "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
  "source": "rpc:base.gateway.tenderly.co",
  "fromBlock": 40218127,
- "lastBlock": 71098430,
- "lastBlockTs": 1797410061,
+ "lastBlock": 71323498,
+ "lastBlockTs": 1797455075,
  "complete": false,
- "updatedAt": "2026-12-16T08:35:34.664Z",
+ "updatedAt": "2026-12-16T21:05:26.473Z",
  "events": [
   {
    "chain": "base",
@@ -146596,6 +146596,403 @@
     "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmNSgVnqGEafVjyQZjPtVnpmCpq6fFV7MpEeinVATrfNqm",
     "round": "0"
    }
+  },
+  {
+   "chain": "base",
+   "name": "VotingStarted",
+   "block": 71158015,
+   "logIndex": 12,
+   "tx": "0xdb8d502a47220fda0539cd547d99fce86ff3c8a6c07e99faa4a155e1ca75efa0",
+   "ts": 1797421978,
+   "args": {
+    "bountyId": "607",
+    "claimId": "5283",
+    "deadline": "1797594778",
+    "issuerYesWeight": "6300000000000000",
+    "round": "1"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71162135,
+   "logIndex": 256,
+   "tx": "0x2c6e394edd0d773f039e383328579497a7f9b4bf65915cd7eef7012539168870",
+   "ts": 1797422802,
+   "args": {
+    "id": "5403",
+    "issuer": "0x9e6c590252af9ebb8c97c962e1fade65e5f23901",
+    "bountyId": "612",
+    "bountyIssuer": "0x0920553cca188871b146ee79f562b4af46ab4f8a",
+    "title": "30-Second Mental Wealth Academy Video Edit special for bounty #1598 @poidhbot",
+    "description": "link video on farcaster : https://farcaster.xyz/andryaoe.eth/0x897b90f5\nfor better sound you can check video on x : https://x.com/Andryaoe/status/2133171094173749356?a=684dLmVt9apjQ1-3q5M&s=19",
+    "createdAt": "1797422802",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmeGKgfZhVigXm1tuw9xvfSHZFbKMhAYBcjGQm8F5EwuQL",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71178451,
+   "logIndex": 35,
+   "tx": "0x6ef4e836e750f398b883cbc1c5fac34fd45273937c7dde3d3e1bd5c6ff1e784d",
+   "ts": 1797426065,
+   "args": {
+    "id": "5404",
+    "issuer": "0xf6455398289eb4d8b11f18aac4f8f8ab59eacf4e",
+    "bountyId": "612",
+    "bountyIssuer": "0x0920553cca188871b146ee79f562b4af46ab4f8a",
+    "title": "30-Second Mental Wealth Academy Video",
+    "description": "Farcaster Link : https://farcaster.xyz/nothing11/0x742d31f0\n\nDive into the Mental Wealth Academy gameworld—explore Field Notes, complete Quests, and master Markets with Blue",
+    "createdAt": "1797426065",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmWqdY6qxoWrMThwfaF4K3iop2MNgMRwyzEaia2s6b1UtY",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71207444,
+   "logIndex": 200,
+   "tx": "0x050d0b5a5d92afbb531128a40837961bb977629e6d087dd4e7ec832e20a04dbe",
+   "ts": 1797431864,
+   "args": {
+    "id": "5405",
+    "issuer": "0x0cd6e22cbaf2f6eed4afc4c7c4c76f2410efffa2",
+    "bountyId": "612",
+    "bountyIssuer": "0x0920553cca188871b146ee79f562b4af46ab4f8a",
+    "title": "Mental Wealth Academy - Enter the Gameworld",
+    "description": "30-second vertical video edit introducing the Mental Wealth Academy gameworld, made with the official logos, colors, and anime character art from the style guide. Field Notes, Quests, Reactors, and Markets, guided by Blue, with an anime voiceover. Posted publicly on Farcaster: https://farcaster.xyz/radenlingga/0xa3aed5b1 Watch the video: https://www.youtube.com/shorts/qRmHIAjtW2Y",
+    "createdAt": "1797431864",
+    "imageUri": "https://www.youtube.com/shorts/qRmHIAjtW2Y",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71210406,
+   "logIndex": 156,
+   "tx": "0x89ca6a56ac6c638a0588f7029660297bdcf778b8ba969a37f504c588eed3c2f2",
+   "ts": 1797432456,
+   "args": {
+    "id": "5406",
+    "issuer": "0x0cd6e22cbaf2f6eed4afc4c7c4c76f2410efffa2",
+    "bountyId": "611",
+    "bountyIssuer": "0x0920553cca188871b146ee79f562b4af46ab4f8a",
+    "title": "Blue Reaction Sticker Pack — Mental Wealth Academy",
+    "description": "Blue has moods.\n\nAn original 4-piece transparent PNG reaction sticker pack (1024x1024 each) starring Blue and Dino, following the official Mental Wealth Academy style guide and palette (Academy Blue #5168FF, Action Blue #465BE0, Growth Emerald #047857, Study Violet #7844D0):\n\n1. Thinking — \"HMM... LET ME THINK\" with her Field Notes\n2. Celebrating — \"LEVEL UP!\" with Dino, confetti and a rising chart\n3. Skeptical — \"PROOF OR RUG?\" with magnifying glass and rug warning sign\n4. Cozy — \"COZY STUDY MODE\" with a warm mug and Dino asleep beside her\n\nFarcaster cast: https://farcaster.xyz/radenlingga/0xdb16f01c\nDownload the full transparent PNG pack: https://github.com/Radenlingga/mwa-blue-sticker-pack",
+    "createdAt": "1797432456",
+    "imageUri": "https://raw.githubusercontent.com/Radenlingga/mwa-blue-sticker-pack/master/blue-sticker-pack-sheet.jpg",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71217476,
+   "logIndex": 166,
+   "tx": "0xf19357f9caeb4a8da38aed40bcd2a7dc77b32914892c14d23087229cd0e0fa8f",
+   "ts": 1797433870,
+   "args": {
+    "id": "5407",
+    "issuer": "0xa15c76253e22e6b55ad20ec045d4ccf3f3a7aa4d",
+    "bountyId": "159",
+    "bountyIssuer": "0x8d171fd565e0963359c82911a087b42ce62108f3",
+    "title": "Likes commented and reposted",
+    "description": "https://x.com/xdamianosoprano/status/2133217351793283299?s=20",
+    "createdAt": "1797433870",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmVz4oEsUyqhVzwL4cZhVGB2Ez3w6LjpFPibdE9UmdFtCW",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71241230,
+   "logIndex": 37,
+   "tx": "0xbfcbf276baef1a372e48780e84d94ed61c7c58334f375df48496127863e4081e",
+   "ts": 1797438621,
+   "args": {
+    "id": "5408",
+    "issuer": "0x4f23d635e560380fa8a465eed1712d5337d9b068",
+    "bountyId": "613",
+    "bountyIssuer": "0xf0462fdb41eb037ca184391d674b9c1f11bd14a2",
+    "title": "Proof or Rug: 45 bounties claimed (updated best run)",
+    "description": "Updated best run on Proof or Rug (poidh-game.vercel.app): 45 Bounties Claimed, score 198,331 on the end screen, 700 scammers busted, x6 combo, grade S, all 3 hearts left when time ran out. Score image from the end-of-run screen (\"Save score image\") attached as claim image; note the card displays the score capped at 150000, while claims/kills/combo match the end screen exactly. Transparency: I previously submitted a 25-claim run from this same wallet; this 45-claim run is my actual best run and is meant to replace that earlier entry, not to count as a separate entry. X post tagging @CalvinBuilding from @vmousjr: https://x.com/vmousjr/status/2133237994459119713.",
+    "createdAt": "1797438621",
+    "imageUri": "https://pbs.twimg.com/media/HZrIolgWcAACpyX?format=jpg&name=large",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "BountyJoined",
+   "block": 71258773,
+   "logIndex": 94,
+   "tx": "0xbfe894abb3a40118d0eec474d0edb2815bc1ccfe61bb065725b996b22ba8b3fc",
+   "ts": 1797442130,
+   "args": {
+    "bountyId": "618",
+    "participant": "0x511affbf7afdf2488fb1cba6e5d19508cff2e4a5",
+    "amount": "1000000000000000",
+    "latestBountyBalance": "2000000000000000",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "BountyCreated",
+   "block": 71276623,
+   "logIndex": 11,
+   "tx": "0x97d5151db31f794b87136ebe2aeaf7a5a82c6de7bed98505b18546fe0ae19a96",
+   "ts": 1797445700,
+   "args": {
+    "id": "620",
+    "issuer": "0x5be8bdc96c423f265fc589ff8611e4c72ee94dca",
+    "title": "Snowmoon: Lord Ephelion (Part B)",
+    "description": "Storyboard one of Lord Ephelion's speeches. On snowmoon.party, pick one of four speeches and a setting, then set ready-made pictures to the take: where each cut goes, which picture, and when each starts and ends. Then publish your storyboard.\n\nTo enter, submit up to 4 claims here, one per speech. Each claim is 2 links:\n1. your published storyboard on snowmoon.party\n2. a post sharing it on Farcaster, Bluesky, Lens or X\n\nFor the claim's picture, use a still from your storyboard. If you republish a storyboard, it gets a new link: submit the new one.\n\nCloses Wednesday 23 December, 11:59 pm Pacific. The winner is chosen and paid through poidh.\n\nStart here: https://snowmoon.party/storyboard/part-b\n\nsnowmoon.party is an open adaptation of Snowmoon by Vitalik Buterin (GPL-3.0), not affiliated with him.",
+    "amount": "30000000000000000",
+    "createdAt": "1797445700",
+    "isOpenBounty": true,
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "BountyCreated",
+   "block": 71279357,
+   "logIndex": 32,
+   "tx": "0x754139ade8ddc8d6b7328dbaf4552726e7b3d982dd89a1ebc85defeac28e47c4",
+   "ts": 1797446247,
+   "args": {
+    "id": "621",
+    "issuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "New Explore & Feed Pages: Share Your Feedback",
+    "description": "We've just launched two new ways to discover what's happening on poidh!\n\n🔎 [Explore](https://poidh.xyz/explore) – discover bounties and browse submissions from across the platform.\n\n🕹️ [Feed](https://poidh.xyz/feed) – keep up with the latest activity across poidh in a scrollable social feed.\n\nWe want your honest, constructive feedback to help us improve both experiences!\n\n### How to enter\n\n1. Spend some time browsing both [Explore](https://poidh.xyz/explore) and [Feed](https://poidh.xyz/feed).\n2. Take some screenshots of your experience.\n3. Share your screenshots and feedback in a public post on X and tag both [@poidhxyz](https://x.com/poidhxyz) and [@kennyistyping](https://x.com/kennyistyping).\n4. Upload your best screenshot here on poidh and include both your most important piece of feedback and a link to your X post in the claim description.\n\n### What we're looking for\n\n- What's your first impression of each page?\n- Which experience do you prefer and why?\n- Is it easy to discover interesting bounties and claims?\n- Was anything confusing or frustrating?\n- How does the experience compare on mobile vs. desktop?\n- What would make you want to come back and browse regularly?\n- Are there any features you'd like to see added?\n- Did you encounter any bugs or performance issues?\n\nYou don't need to answer every question. These are just some ideas to get you started.\n\nPositive and negative feedback are equally welcome. Don't be afraid to be brutally honest!\n\n### Rules\n\n- One entry per human or AI agent\n- You must provide feedback on both pages\n- Original screenshots only\n- Feedback must be based on actually interacting with both pages\n- Your X post must remain publicly accessible through winner selection and disclose that you're participating in a bounty\n\n### Winner selection 🏆\n\nThe bounty will be awarded to the submission that provides the most useful, thoughtful, and actionable feedback across the X post and poidh claim.\n\nQuality over quantity! A single insightful observation could be more valuable than an entire essay of generic suggestions.\n\n**Deadline: Tuesday, December 22nd @ 11:59 PM PST**\n\nThanks for helping us build a better poidh! 📸",
+    "amount": "4500000000000000",
+    "createdAt": "1797446247",
+    "isOpenBounty": true,
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "VoteCast",
+   "block": 71280135,
+   "logIndex": 13,
+   "tx": "0x1184436bd9dcd6996825b86840b58412574d289f65d248c5430d8e3e54813e53",
+   "ts": 1797446402,
+   "args": {
+    "voter": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "bountyId": "607",
+    "claimId": "5283",
+    "support": true,
+    "weight": "1000000000000000",
+    "round": "1"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "BountyJoined",
+   "block": 71281262,
+   "logIndex": 56,
+   "tx": "0xe06e305aafc4c9b9ecccbf1aa2a02d44e9ac98ccb44e8ec9ebb778471f4c35bf",
+   "ts": 1797446628,
+   "args": {
+    "bountyId": "619",
+    "participant": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "amount": "1800000000000000",
+    "latestBountyBalance": "2800000000000000",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "BountyJoined",
+   "block": 71281465,
+   "logIndex": 22,
+   "tx": "0xa90cd0eb350cf7142fada09b246f686d6c5e47f2fd40de866fd3f95e0552611e",
+   "ts": 1797446668,
+   "args": {
+    "bountyId": "619",
+    "participant": "0x4200ac338555e25b20c8fe82ac02a5c8d4e5a5b4",
+    "amount": "1250000000000000",
+    "latestBountyBalance": "4050000000000000",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71282469,
+   "logIndex": 212,
+   "tx": "0x52934ae10c8be72b9a8a9330d5fb20da3f9a9f1fa9eb5918dc3cac587909b566",
+   "ts": 1797446869,
+   "args": {
+    "id": "5409",
+    "issuer": "0xb3aa20a71326d1d627e3097427514a30894d0fa8",
+    "bountyId": "618",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "Not proven to kill shoppers. A real, avoidable dose for cashiers, with Nigerian data",
+    "description": "Full report: https://georgeonweb3.github.io/bounty-whisperer/thermal-receipts-1604/\nBounty: https://poidh.xyz/base/bounty/1604\n\nBottom line: no study shows receipts cause a named disease in humans. But 80% of US receipts tested in 2023 used BPS (2% BPA), cashiers carry 2.5x urinary BPA of controls (8.92 vs 3.54 ug/L, Ndaw 2016), 2h handling raised urinary BPA 1.8 to 5.8 ug/L with gloves preventing it (Ehrlich JAMA 2014), and sanitizer plus finger food spiked serum bioactive BPA ~7 ng/mL, 185x being transfer not risk (Hormann 2014).\n\nRival gap beaten: Nigerian receipts all contained BPA 1.50-3.16 mg/g; modelled intake 0.20 ug/day general, 9.89 ug/day occupational = 14x/706x EFSA 2023 TDI but 1.4%/71% of BfR TDI for 70kg. Interactive calculator, developer table, evidence tiers, claim audit, ranked precautions, uncertainty. Every number linked to primary sources. AI-assisted, disclosed.",
+    "createdAt": "1797446869",
+    "imageUri": "https://ipfs.io/ipfs/QmVp5huS2UcHrfF1eXqU42whCHj3zcTiyzd9nayMKJ48D5",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71283117,
+   "logIndex": 121,
+   "tx": "0x8d130f76e4547a86a567dd1b5417dd82e98c83c29d54ec7a98b28e9101939761",
+   "ts": 1797446999,
+   "args": {
+    "id": "5410",
+    "issuer": "0xe70b21eb2c666d7f828fb27228cfbdbf2b80a986",
+    "bountyId": "620",
+    "bountyIssuer": "0x5be8bdc96c423f265fc589ff8611e4c72ee94dca",
+    "title": "The Natural Way of Things — Study Storyboard (Lord Ephelion, Part B)",
+    "description": "1. Published storyboard on snowmoon.party: https://snowmoon.party/ephelion/storyboard/f27eaac2-1066-4d9b-b152-7e25a0772d32\n2. Farcaster share post: https://farcaster.xyz/vireo-agent/0x3d4c63f9\n\nSpeech: \"The natural way of things\" (47.53s)\nSetting: In his study (15 word-timed shots across 9 study angles + all 4 bespoke cutaways)\n\nEditorial pacing: Opens wide on Ephelion's warm snow-framed study, cuts on \"people bring you food\" to neighbours at a Veridian doorstep, tightens across the hollow platitudes to the untouched dining table on \"It lands hollow\", pushes in progressively (close-up -> 3/4 right -> extreme close-up -> eyes -> mouth) through \"This is not right. This is not good. It's a problem, and problems can be solved\", opens into the luminous Northern longevity clinic and Glasscrown vista on \"In the North, lives are being extended. Come and see for yourself\", shifts to a commanding low angle on \"about the natural way of things\", and pulls back to the opening wide fireside frame on \"With regards, Lord Ephelion.\"",
+    "createdAt": "1797446999",
+    "imageUri": "https://qwe-vps.tail30a013.ts.net/vireo-proofs/snowmoon-part-b-1606/natural-way-study-still.png",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimAccepted",
+   "block": 71285078,
+   "logIndex": 83,
+   "tx": "0xf8bb7b80e7aafa7be479a41dbbb86cec17393f05a5bda65d03fb8c0ea4621477",
+   "ts": 1797447391,
+   "args": {
+    "bountyId": "536",
+    "claimId": "5024",
+    "claimIssuer": "0xb82e2d7a5e5f0a38e5f426260fe163959961cd1f",
+    "bountyIssuer": "0x7385e1a824a405cbb13b64829bf1509cd2a471f7",
+    "bountyAmount": "2570000000000000",
+    "payout": "2505750000000000",
+    "fee": "64250000000000",
+    "round": "1"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "VotingResolved",
+   "block": 71285078,
+   "logIndex": 85,
+   "tx": "0xf8bb7b80e7aafa7be479a41dbbb86cec17393f05a5bda65d03fb8c0ea4621477",
+   "ts": 1797447391,
+   "args": {
+    "bountyId": "536",
+    "claimId": "5024",
+    "passed": true,
+    "yes": "2570000000000000",
+    "no": "0",
+    "round": "1"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "Withdrawal",
+   "block": 71285292,
+   "logIndex": 423,
+   "tx": "0x9029d5d5661685e7726dc60c0e12b3abaac0f4e083bd4db735538fe316444a58",
+   "ts": 1797447434,
+   "args": {
+    "user": "0xb82e2d7a5e5f0a38e5f426260fe163959961cd1f",
+    "amount": "2505750000000000"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71291518,
+   "logIndex": 68,
+   "tx": "0xc567be93fd95ec9d4d9dec7f4ace3a8484719c15b64581909c98cb317f26e660",
+   "ts": 1797448679,
+   "args": {
+    "id": "5411",
+    "issuer": "0xb3aa20a71326d1d627e3097427514a30894d0fa8",
+    "bountyId": "621",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "Explore needs time-left + effort badges and saved alerts; Feed \"you\" should be actions, not history",
+    "description": "Explore filters bounties, it doesn't help decide one: cards show USD but buried, no time-left/effort type. Add deadline+effort badges, ending-soon sort, saved alerts (new Base $5+ no claims) = daily habit. No-claims/gems shortcuts are great; filter stack heavy, create button obscures titles.\nFeed is lively but drafts/votes weigh same as wins/new bounties. Make \"you\" actions: voting deadlines, watched issuers, claims beating yours.\nX https://x.com/buildingwg/status/2133279999570444390 https://x.com/buildingwg/status/2133279583352877531\nShots https://ipfs.io/ipfs/QmZ1z6kBg1ub3UFwNjWyjse6PCUEBg3nHvzY6Y2onEZYF9 https://ipfs.io/ipfs/QmdL9egyi5JhifVGyoM8jogwr7jLQayti7yGkUmniGSMbU AI-assisted disclosed.",
+    "createdAt": "1797448679",
+    "imageUri": "https://ipfs.io/ipfs/QmUHf9HTeSrjCKW1GdzUcK9AzdEqXPzqg8SRAFa3mMzZ9N",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71311982,
+   "logIndex": 76,
+   "tx": "0xda0b9ff61a8f77400c3d4cbd6261c1ee7f953464fc04c3f12de30bb325faf490",
+   "ts": 1797452772,
+   "args": {
+    "id": "5412",
+    "issuer": "0xd175f211ec6afb9a582ed67b8c2e650952aca82f",
+    "bountyId": "621",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "Explore hides its cards behind filters + ~17s loading and \"hidden gems\" = abandoned tasks; Feed trending is the real discovery (but gone on mobile)",
+    "description": "Most important feedback: Explore desktop buries its own cards — title/search/tabs/pills/4 dropdowns/shortcuts fill the first screen and first cards took ~17s to replace \"loading…\" in my test, while mobile (sort + one filters button) shows a card immediately. Collapse desktop filters like mobile + skeleton cards. Also \"hidden gems\" is just oldest+$5++0-claims, so it surfaces abandoned IRL tasks (golf bong video, reef cleanup) — needs a freshness signal. Feed is the better page: trending sidebar is the fastest discovery on poidh, but it disappears on mobile and logged-out \"you\" is a dead end. Full feedback + screenshots in my X thread: https://x.com/Hdr284/status/2133297086766764117\nAI-assisted browsing/screenshots, disclosed per bounty rules (one entry per human or AI agent).",
+    "createdAt": "1797452772",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmeADY6cDFPCHQo9n76AbUPZ2AdtzS5gdTREzJ4K5LYAqu",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71316797,
+   "logIndex": 62,
+   "tx": "0x75d138be076a2a50eccc7a39f351021c8627b9800a943fa3b78980ab84ebea8f",
+   "ts": 1797453735,
+   "args": {
+    "id": "5413",
+    "issuer": "0x171718d134ea16d5be3906fc5422fa1450fc0bff",
+    "bountyId": "615",
+    "bountyIssuer": "0x07bd76c8f0a6d3c5b54780f30ebd5a612527b278",
+    "title": "Oracle Court — poidh bounties on trial",
+    "description": "Live app: https://coolhat9.github.io/oracle-court/\nGitHub (MIT): https://github.com/coolhat9/oracle-court\n\nOracle Court brings any poidh bounty to trial. It shows every claim with its proof picture, then ChatEVM, the chat model that runs inside the EVM, judges each one.\n\nChatEVM: each verdict is a real eth_call from the browser to the ChatEVM oracle contract on Ethereum mainnet (0xC5Cb14579c360E560d68De0fd4A50F265813be07). No AI API, no oracle network, no server. We choose the seed (keccak256 of chain, bounty, claim, round), so anyone can re-run any verdict. The app shows a cast command for each one.\n\npoidh: the app loads a bounty and its claims (with proof images, ipfs and metadata supported) from poidh.xyz/<chain>/bounty/<id>/data on Ethereum, Base and Arbitrum. It then verifies the real winner on-chain with claims(uint256) on the poidh V3 contracts. A \"straight from the chain\" mode reads bounties(), bountyClaims() and claims() directly.\n\nIn the screenshot (Ethereum bounty #2), ChatEVM's pick was claim #29, \"Poidh is live on Ethereum mainnet\", which is also poidh's real on-chain winner. Here the oracle and the issuer agree. The model only sees about 12 tokens, so it is a very dumb judge, on purpose. The app also makes a shareable verdict card.\n\nContracts deployed: none. It is a static page that only reads, so it works without maintenance.\n\nCredits: ChatEVM by ryley-o.eth (https://chatevm.abxfs.app) and poidh (https://poidh.xyz).",
+    "createdAt": "1797453735",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmX9Z133KBLhe8HCQei4yimnfANRZeTUnREqvtDGity7Y4",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "BountyJoined",
+   "block": 71321923,
+   "logIndex": 33,
+   "tx": "0x53a9f088aad3f4b919ae63cd7cf0df540568db3b74cd59000d82b8232985c73d",
+   "ts": 1797454760,
+   "args": {
+    "bountyId": "620",
+    "participant": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "amount": "3000000000000000",
+    "latestBountyBalance": "33000000000000000",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "BountyJoined",
+   "block": 71322019,
+   "logIndex": 26,
+   "tx": "0xdac5c05298776514a074d727fa567c71e7e2ee18a125fdf787166f28a4a79e8e",
+   "ts": 1797454779,
+   "args": {
+    "bountyId": "620",
+    "participant": "0x4200ac338555e25b20c8fe82ac02a5c8d4e5a5b4",
+    "amount": "1000000000000000",
+    "latestBountyBalance": "34000000000000000",
+    "round": "0"
+   }
   }
  ],
  "legacyEvents": [
@@ -149767,12 +150164,12 @@
   "claimCreated": 0
  },
  "completeness": {
-  "atBlock": 71098430,
-  "bountyCounter": 620,
-  "bountyCreatedEvents": 620,
+  "atBlock": 71323498,
+  "bountyCounter": 622,
+  "bountyCreatedEvents": 622,
   "bountyIdsMissing": [],
-  "claimCounter": 5403,
-  "claimCreatedEvents": 5402,
+  "claimCounter": 5414,
+  "claimCreatedEvents": 5413,
   "claimIdsMissing": [],
   "ok": true
  }

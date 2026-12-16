@@ -4,10 +4,10 @@
  "contract": "0xe731dfadbff20542e10d09d26fc71445c70d4232",
  "source": "etherscan-v2",
  "fromBlock": 24136053,
- "lastBlock": 26636133,
- "lastBlockTs": 1797342863,
+ "lastBlock": 26641708,
+ "lastBlockTs": 1797409919,
  "complete": false,
- "updatedAt": "2026-12-15T13:57:03.289Z",
+ "updatedAt": "2026-12-16T08:34:31.911Z",
  "events": [
   {
    "chain": "mainnet",
@@ -13764,6 +13764,69 @@
     "user": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
     "amount": "7800000000000000"
    }
+  },
+  {
+   "chain": "mainnet",
+   "name": "BountyCreated",
+   "block": 26639710,
+   "logIndex": 132,
+   "tx": "0x6a2a65882ddb7efef604d0489352dc9374ddb744e7b038e34876c2d7680ec01e",
+   "ts": 1797385907,
+   "args": {
+    "id": "55",
+    "issuer": "0x9fda8c267517c2931122e11a27ec535c8e265b98",
+    "title": "ask chatevm: what should i build next",
+    "description": "Asked through Pythia (https://pythia-1601.vercel.app). Anyone can wake Pythia: a contract runs ChatEVM onchain and files its answer here as a claim. Accept the reading you like.",
+    "amount": "1000000000000000",
+    "createdAt": "1797385907",
+    "isOpenBounty": false,
+    "round": "0"
+   }
+  },
+  {
+   "chain": "mainnet",
+   "name": "ClaimCreated",
+   "block": 26639937,
+   "logIndex": 1072,
+   "tx": "0xdc43141dc83169c8bfe74134981aec2e506e2b82fb61435b10e8692f9d47a5ee",
+   "ts": 1797388631,
+   "args": {
+    "id": "431",
+    "issuer": "0x6e702fb6932f7dbf089e51148671a07bbe3b543d",
+    "bountyId": "55",
+    "bountyIssuer": "0x9fda8c267517c2931122e11a27ec535c8e265b98",
+    "title": "i would not bet on build. i would bet on you.",
+    "description": "pythia v1 | asked: what should i build next | read: what should i build next | seed: 0x87093751baa40359a269f9b708e517055ade96c2c925f5c69292ec931903b2c2 | verify: replay(asked, seed) on ChatEVM 0x3165Ad535cFde975687fcB1999a7b6F8E9b1C6D0 | https://pythia-1601.vercel.app",
+    "createdAt": "1797388631",
+    "imageUri": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzE1Ij48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMxNSIgZmlsbD0iIzAwMCIvPjxnIGZpbGw9IiMzZjYiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMjAiPjx0ZXh0IHg9IjI4IiB5PSI2NCI+Jmd0OyB3aGF0IHNob3VsZCBpIGJ1aWxkIG5leHQ8L3RleHQ+PHRleHQgeD0iMjgiIHk9IjE0MCI+aSB3b3VsZCBub3QgYmV0IG9uIGJ1aWxkLiBpIHdvdWxkIGJldCBvbjwvdGV4dD48dGV4dCB4PSIyOCIgeT0iMTcyIj55b3UuPC90ZXh0Pjx0ZXh0IHg9IjI4IiB5PSIyODIiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiMxYThmM2MiPmNoYXRldm0geCBwb2lkaCDCtyBweXRoaWEgwrcgYm91bnR5ICM1NTwvdGV4dD48L2c+PC9zdmc+",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "mainnet",
+   "name": "BountyCancelled",
+   "block": 26640875,
+   "logIndex": 560,
+   "tx": "0x7da19a74e22bc02619a177c4d46cee7725a57ebaa78d3bafb93ac2ec1df428ce",
+   "ts": 1797399923,
+   "args": {
+    "bountyId": "55",
+    "issuer": "0x9fda8c267517c2931122e11a27ec535c8e265b98",
+    "issuerRefund": "1000000000000000",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "mainnet",
+   "name": "Withdrawal",
+   "block": 26640879,
+   "logIndex": 256,
+   "tx": "0x26c2b54c62af7a572159a26b632092e5861d2022fc49684f6df07d504a81d349",
+   "ts": 1797399971,
+   "args": {
+    "user": "0x9fda8c267517c2931122e11a27ec535c8e265b98",
+    "amount": "1000000000000000"
+   }
   }
  ],
  "legacyEvents": [],
@@ -13772,12 +13835,12 @@
   "claimCreated": 0
  },
  "completeness": {
-  "atBlock": 26636133,
-  "bountyCounter": 55,
-  "bountyCreatedEvents": 55,
+  "atBlock": 26641708,
+  "bountyCounter": 56,
+  "bountyCreatedEvents": 56,
   "bountyIdsMissing": [],
-  "claimCounter": 431,
-  "claimCreatedEvents": 430,
+  "claimCounter": 432,
+  "claimCreatedEvents": 431,
   "claimIdsMissing": [],
   "ok": true
  }

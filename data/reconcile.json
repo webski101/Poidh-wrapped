@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-15T14:01:53.815Z",
+ "generatedAt": "2026-12-16T08:39:10.045Z",
  "source": "https://poidh.xyz/account/{address}/data",
  "scope": "v3, v2 and interim contracts on Ethereum, Arbitrum and Base; items created 2026-01-01..2026-12-31 UTC and no later than each chain's snapshot block",
  "snapshotCutoff": {
-  "mainnet": "2026-12-15T13:54:23.000Z",
-  "arbitrum": "2026-12-15T13:55:59.000Z",
-  "base": "2026-12-15T13:56:53.000Z"
+  "mainnet": "2026-12-16T08:31:59.000Z",
+  "arbitrum": "2026-12-16T08:33:13.000Z",
+  "base": "2026-12-16T08:34:21.000Z"
  },
  "wallets": 50,
  "walletsFetched": 50,
@@ -38,11 +38,11 @@
    "compared": 50
   }
  },
- "differences": 103,
+ "differences": 104,
  "differenceReasons": {
   "interim_contract_not_on_poidh_xyz": 31,
   "not_listed_on_poidh_xyz": 33,
-  "joined_then_withdrew": 14,
+  "joined_then_withdrew": 15,
   "on_bounty_page_missing_from_account_data": 25
  },
  "reasonGlossary": {
@@ -60,12 +60,12 @@
  "results": [
   {
    "address": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
-   "eventCount": 609,
+   "eventCount": 616,
    "allMatch": false,
    "fields": {
     "posted": {
-     "ours": 215,
-     "theirs": 208,
+     "ours": 217,
+     "theirs": 210,
      "match": false,
      "onlyOurs": [
       "arbitrum:100000",
@@ -79,8 +79,8 @@
      "onlyTheirs": []
     },
     "funded": {
-     "ours": 147,
-     "theirs": 141,
+     "ours": 148,
+     "theirs": 142,
      "match": false,
      "onlyOurs": [
       "arbitrum:144",
@@ -111,8 +111,8 @@
      "onlyTheirs": []
     },
     "fundedEthWei": {
-     "ours": "343400000000000000",
-     "theirs": "343300000000000000",
+     "ours": "346150000000000000",
+     "theirs": "346050000000000000",
      "match": false
     }
    },
@@ -265,7 +265,7 @@
   },
   {
    "address": "0x4200ac338555e25b20c8fe82ac02a5c8d4e5a5b4",
-   "eventCount": 489,
+   "eventCount": 496,
    "allMatch": false,
    "fields": {
     "posted": {
@@ -276,11 +276,12 @@
      "onlyTheirs": []
     },
     "funded": {
-     "ours": 203,
+     "ours": 204,
      "theirs": 197,
      "match": false,
      "onlyOurs": [
       "arbitrum:107",
+      "base:120",
       "base:159",
       "base:237",
       "base:386",
@@ -304,8 +305,8 @@
      "onlyTheirs": []
     },
     "fundedEthWei": {
-     "ours": "1494520000000000000",
-     "theirs": "1494520000000000000",
+     "ours": "1493020000000000000",
+     "theirs": "1493020000000000000",
      "match": true
     }
    },
@@ -318,6 +319,15 @@
      "tx": "0x56f1dd02b697033ed7209350b7841f4bc7395383e40b4bc56ad80beb863d9298",
      "txUrl": "https://arbiscan.io/tx/0x56f1dd02b697033ed7209350b7841f4bc7395383e40b4bc56ad80beb863d9298",
      "poidhUrl": "https://poidh.xyz/arbitrum/bounty/287"
+    },
+    {
+     "field": "funded",
+     "item": "base:120",
+     "side": "onchain_only",
+     "reason": "joined_then_withdrew",
+     "tx": "0x7399654ebfcb1eecd1d418f373aa33b287fadf93e1aa6dd7951b8c75391ff3b5",
+     "txUrl": "https://basescan.org/tx/0x7399654ebfcb1eecd1d418f373aa33b287fadf93e1aa6dd7951b8c75391ff3b5",
+     "poidhUrl": "https://poidh.xyz/base/bounty/1106"
     },
     {
      "field": "funded",
@@ -368,12 +378,12 @@
   },
   {
    "address": "0x171718d134ea16d5be3906fc5422fa1450fc0bff",
-   "eventCount": 141,
+   "eventCount": 142,
    "allMatch": false,
    "fields": {
     "posted": {
-     "ours": 7,
-     "theirs": 7,
+     "ours": 8,
+     "theirs": 8,
      "match": true,
      "onlyOurs": [],
      "onlyTheirs": []

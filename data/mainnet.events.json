@@ -4,10 +4,10 @@
  "contract": "0xe731dfadbff20542e10d09d26fc71445c70d4232",
  "source": "etherscan-v2",
  "fromBlock": 24136053,
- "lastBlock": 26650230,
- "lastBlockTs": 1797512555,
+ "lastBlock": 26652925,
+ "lastBlockTs": 1797544991,
  "complete": false,
- "updatedAt": "2026-12-17T13:05:08.860Z",
+ "updatedAt": "2026-12-17T22:05:38.755Z",
  "events": [
   {
    "chain": "mainnet",
@@ -13846,6 +13846,84 @@
     "imageUri": "https://poidh.xyz/base/bounty/1609",
     "round": "0"
    }
+  },
+  {
+   "chain": "mainnet",
+   "name": "BountyCreated",
+   "block": 26651739,
+   "logIndex": 28,
+   "tx": "0xe6447182415de5aae833e668a7bb7a9402c85c440695a5817ec9cdd995321bc6",
+   "ts": 1797530699,
+   "args": {
+    "id": "56",
+    "issuer": "0x823b92d6a4b2aed4b15675c7917c9f922ea8adad",
+    "title": "🍊 Help Juicebox get through Glamsterdam!",
+    "description": "Ethereum's upcoming Glamsterdam upgrade is introducing changes that will impact Juicebox's existing smart contracts. The team is raising funds for protocol adjustments, security audits, redeployments, and project migrations.\n\nYou can read more about the situation on the [Juicebox SOS campaign page](https://juicebox.money/eth:13).\n\nIn the meantime, [@me_jango](https://x.com/me_jango) has just [announced a new Juicebox feature](https://x.com/me_jango/status/2133219589127283044) that allows anyone to create community shop items for existing crowdfunding campaigns.\n\nCreators can choose their own price and supply, and route up to 70% of sales wherever they want, with the remainder going towards the underlying campaign. The only catch is that you have to purchase the first copy yourself!\n\nLet's put this new feature to the test.\n\n### How to enter\n\n1. Create an original community shop item for the [Juicebox SOS campaign](https://juicebox.money/eth:13).\n2. Purchase the first copy to publish your item. Min cost of 0.003 ETH.\n3. Promote your item in a public post on X, tagging [@juicebox_money](https://x.com/juicebox_money) and [@poidhxyz](https://x.com/poidhxyz).\n4. Upload a screenshot of your published shop item here on poidh and include a link to your item and your X post in the claim description.\n\n### What should I create?\n\nThat's entirely up to you! Some ideas:\n\n- Original Ethereum-themed artwork\n- A collectible commemorating the Glamsterdam upgrade\n- Juicebox-inspired memes\n- Pixel art or animated GIFs\n- A digital badge for supporters of immutable smart contracts\n\n### How to win\n\nThe shop item that generates the most funding for the Juicebox SOS campaign by the deadline wins the bounty.\n\nJuicebox already ranks community shop items by how much their sales have contributed to the underlying campaign, so you can follow the competition in real time.\n\nSelf-purchases, including the mandatory first purchase, will be excluded from the final tally wherever identifiable. Attempts to artificially inflate sales will result in disqualification.\n\nIn the event of a tie, creativity, originality, and execution will determine the winner.\n\n### Deadline\n\nSunday, December 27th at 11:59pm PST.\n\nGood luck and let's raise some money for Juicebox! :tangerine:",
+    "amount": "100000000000000000",
+    "createdAt": "1797530699",
+    "isOpenBounty": true,
+    "round": "0"
+   }
+  },
+  {
+   "chain": "mainnet",
+   "name": "BountyJoined",
+   "block": 26651771,
+   "logIndex": 154,
+   "tx": "0xf22bf8e2c9efdeceb15e0fa0a14d0d753f0cd5344552d70d2f418c3f324934e4",
+   "ts": 1797531083,
+   "args": {
+    "bountyId": "56",
+    "participant": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "amount": "15000000000000000",
+    "latestBountyBalance": "115000000000000000",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "mainnet",
+   "name": "BountyJoined",
+   "block": 26651775,
+   "logIndex": 312,
+   "tx": "0xbceb260bc8bc48220a35324e28c74dad89f5b7fda5e1038e85d753da0411f346",
+   "ts": 1797531131,
+   "args": {
+    "bountyId": "56",
+    "participant": "0x4200ac338555e25b20c8fe82ac02a5c8d4e5a5b4",
+    "amount": "1000000000000000",
+    "latestBountyBalance": "116000000000000000",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "mainnet",
+   "name": "BountyJoined",
+   "block": 26651779,
+   "logIndex": 279,
+   "tx": "0x9d6bd9cce74dcfc96c2aa7c43ea7e83565dc7b175086859381a7569faf63d748",
+   "ts": 1797531179,
+   "args": {
+    "bountyId": "56",
+    "participant": "0x07bd76c8f0a6d3c5b54780f30ebd5a612527b278",
+    "amount": "1000000000000000",
+    "latestBountyBalance": "117000000000000000",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "mainnet",
+   "name": "BountyJoined",
+   "block": 26651787,
+   "logIndex": 418,
+   "tx": "0x4306a00831a922378d6ab70bc6d7f5c37a4f485530f637199b52af663e6784a5",
+   "ts": 1797531275,
+   "args": {
+    "bountyId": "56",
+    "participant": "0x0e7f38ee61156d57b2b8ab4baa1648b0daa40217",
+    "amount": "1000000000000000",
+    "latestBountyBalance": "118000000000000000",
+    "round": "0"
+   }
   }
  ],
  "legacyEvents": [],
@@ -13854,9 +13932,9 @@
   "claimCreated": 0
  },
  "completeness": {
-  "atBlock": 26650230,
-  "bountyCounter": 56,
-  "bountyCreatedEvents": 56,
+  "atBlock": 26652925,
+  "bountyCounter": 57,
+  "bountyCreatedEvents": 57,
   "bountyIdsMissing": [],
   "claimCounter": 433,
   "claimCreatedEvents": 432,

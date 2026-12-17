@@ -4,10 +4,10 @@
  "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
  "source": "etherscan-v2",
  "fromBlock": 416593974,
- "lastBlock": 534159871,
- "lastBlockTs": 1797512642,
+ "lastBlock": 534280629,
+ "lastBlockTs": 1797545069,
  "complete": false,
- "updatedAt": "2026-12-17T13:05:13.198Z",
+ "updatedAt": "2026-12-17T22:05:40.335Z",
  "events": [
   {
    "chain": "arbitrum",
@@ -24692,6 +24692,32 @@
     "user": "0x8d2a253a5885806aa14e583c80c8833a904fb252",
     "amount": "10822500000000000"
    }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "BountyCancelled",
+   "block": 534229423,
+   "logIndex": 1,
+   "tx": "0x8150f2682de4488ea10f3ef84dd5bfa201d04930d289261267537fda858a3dce",
+   "ts": 1797530970,
+   "args": {
+    "bountyId": "170",
+    "issuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "issuerRefund": "15000000000000000",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "Withdrawal",
+   "block": 534229520,
+   "logIndex": 4,
+   "tx": "0x0639644295f9d5027b2747e69c9a5218e4956b5389f35e12e241b5b452d10e5c",
+   "ts": 1797530997,
+   "args": {
+    "user": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "amount": "15000000000000000"
+   }
   }
  ],
  "legacyEvents": [
@@ -25177,13 +25203,13 @@
  "crossCheck": {
   "source": "rpc:arb1.arbitrum.io",
   "fromBlock": 416593974,
-  "toBlock": 534159871,
-  "primary": 1413,
-  "secondary": 1413,
+  "toBlock": 534280629,
+  "primary": 1415,
+  "secondary": 1415,
   "ok": true
  },
  "completeness": {
-  "atBlock": 534159871,
+  "atBlock": 534280629,
   "bountyCounter": 171,
   "bountyCreatedEvents": 171,
   "bountyIdsMissing": [],

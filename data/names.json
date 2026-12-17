@@ -826,5 +826,9 @@
  "0x9e6c590252af9ebb8c97c962e1fade65e5f23901": {
   "name": null,
   "at": 1797455205589
+ },
+ "0x823b92d6a4b2aed4b15675c7917c9f922ea8adad": {
+  "name": "jango.eth",
+  "at": 1797545248635
  }
 }

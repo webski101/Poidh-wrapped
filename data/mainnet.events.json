@@ -4,10 +4,10 @@
  "contract": "0xe731dfadbff20542e10d09d26fc71445c70d4232",
  "source": "etherscan-v2",
  "fromBlock": 24136053,
- "lastBlock": 26648078,
- "lastBlockTs": 1797486623,
+ "lastBlock": 26650230,
+ "lastBlockTs": 1797512555,
  "complete": false,
- "updatedAt": "2026-12-17T05:52:50.377Z",
+ "updatedAt": "2026-12-17T13:05:08.860Z",
  "events": [
   {
    "chain": "mainnet",
@@ -13827,6 +13827,25 @@
     "user": "0x9fda8c267517c2931122e11a27ec535c8e265b98",
     "amount": "1000000000000000"
    }
+  },
+  {
+   "chain": "mainnet",
+   "name": "ClaimCreated",
+   "block": 26648230,
+   "logIndex": 489,
+   "tx": "0x3e2596e138bdf9af807cea58145ad7220560fa8e7c0fd14f8c5637d50922e544",
+   "ts": 1797488447,
+   "args": {
+    "id": "432",
+    "issuer": "0x455f7c3d91bd41b72060a23df0a291a1f9e88c35",
+    "bountyId": "53",
+    "bountyIssuer": "0x4200ac338555e25b20c8fe82ac02a5c8d4e5a5b4",
+    "title": "Draw the map of your internet 🗺️ (Base #1609)",
+    "description": "Entry for Best Bounty (December 2026): \"Draw the map of your internet\" https://poidh.xyz/base/bounty/1609 (posted Dec 17, 2026, 0.0015 ETH, solo).\n\nThe idea: everyone lives in a different internet, so draw yours as a fantasy map. Your apps are kingdoms, the feed you can't stop scrolling is a whirlpool, group chats are taverns, the inbox is a swamp, abandoned accounts are ruins. Label 8+ places, any medium, hand-made encouraged, no AI images, nothing private.\n\nWhy it should inspire good claims: zero cost and no travel to enter, works in any skill level (a pen sketch is as valid as pixel art), and every map is personal, funny and different, so the claim gallery is fun to browse on its own. Winner = the map that is most fun to explore.\n",
+    "createdAt": "1797488447",
+    "imageUri": "https://poidh.xyz/base/bounty/1609",
+    "round": "0"
+   }
   }
  ],
  "legacyEvents": [],
@@ -13835,12 +13854,12 @@
   "claimCreated": 0
  },
  "completeness": {
-  "atBlock": 26648078,
+  "atBlock": 26650230,
   "bountyCounter": 56,
   "bountyCreatedEvents": 56,
   "bountyIdsMissing": [],
-  "claimCounter": 432,
-  "claimCreatedEvents": 431,
+  "claimCounter": 433,
+  "claimCreatedEvents": 432,
   "claimIdsMissing": [],
   "ok": true
  }

@@ -1423,5 +1423,10 @@
   "url": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmfJbJFGfU1M97cDUd7g6AAfhmP1ZpDFtj8qLAFHAJvpyr",
   "type": "image",
   "checkedAt": "2026-12-17T05:53:23.292Z"
+ },
+ "https://poidhfrontend.vercel.app/og.png": {
+  "url": "https://poidhfrontend.vercel.app/og.png",
+  "type": "image",
+  "checkedAt": "2026-12-17T13:06:56.725Z"
  }
 }

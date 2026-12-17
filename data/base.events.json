@@ -4,10 +4,10 @@
  "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
  "source": "rpc:base.gateway.tenderly.co",
  "fromBlock": 40218127,
- "lastBlock": 71481922,
- "lastBlockTs": 1797486760,
+ "lastBlock": 71611629,
+ "lastBlockTs": 1797512701,
  "complete": false,
- "updatedAt": "2026-12-17T05:53:22.261Z",
+ "updatedAt": "2026-12-17T13:05:43.337Z",
  "events": [
   {
    "chain": "base",
@@ -147548,6 +147548,866 @@
     "imageUri": "https://pbs.twimg.com/media/HZt7lGnXIAAMQaY?format=jpg&name=large",
     "round": "0"
    }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71483412,
+   "logIndex": 31,
+   "tx": "0xd330cbbf02977ba8b8bec5813919858c6eda7b964dc17c572dccdba46e20a15b",
+   "ts": 1797487058,
+   "args": {
+    "id": "5439",
+    "issuer": "0xef903765f48a905f90f9ffa62c641c3524e01ac2",
+    "bountyId": "622",
+    "bountyIssuer": "0x07bd76c8f0a6d3c5b54780f30ebd5a612527b278",
+    "title": "Harbor | poidh for MetaMask smart accounts",
+    "description": "https://mrbuho-o.github.io/poidh-harbor/\nhttps://github.com/mrbuho-O/poidh-harbor\nOne Base 7702 address funds the draft and receives the NFT. Tested in Chrome on a Base fork.",
+    "createdAt": "1797487058",
+    "imageUri": "https://raw.githubusercontent.com/mrbuho-O/poidh-harbor/745d6163a8b6aa525daae5dd8b5e78bc3e396d58/harbor.png",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71483590,
+   "logIndex": 7,
+   "tx": "0x05760b226ece3580eccfe7bc704de76a04e0ae1bc5844e9ea01b4e866ea94d38",
+   "ts": 1797487093,
+   "args": {
+    "id": "5440",
+    "issuer": "0xe70b21eb2c666d7f828fb27228cfbdbf2b80a986",
+    "bountyId": "622",
+    "bountyIssuer": "0x07bd76c8f0a6d3c5b54780f30ebd5a612527b278",
+    "title": "poidh for Smart Wallets — Zero-Backend Non-Custodial Safe, ERC-4337 & EIP-7702 Frontend",
+    "description": "https://qwe-vps.tail30a013.ts.net/vireo-proofs/poidh-smart-wallet/claim-screenshot.png",
+    "createdAt": "1797487093",
+    "imageUri": "Live App: https://qwe-vps.tail30a013.ts.net/vireo-proofs/poidh-smart-wallet/\nGitHub Repository (MIT): https://github.com/vireo2/poidh-smart-wallet\nCustom OG Image (POIDH #1608): https://qwe-vps.tail30a013.ts.net/vireo-proofs/poidh-smart-wallet/og-image.png\nSafe App Manifest: https://qwe-vps.tail30a013.ts.net/vireo-proofs/poidh-smart-wallet/manifest.json\n\nZero-backend, 100% non-custodial smart wallet frontend and compatibility layer for unmodified POIDH V3 on Base, Arbitrum One, and Ethereum Mainnet:\n\n1. Seamless Draft-to-Bounty Flow: Paste any poidh.xyz/d/<cid> draft URL (pre-loaded with the #1608 example draft \"Visualize the global Base economy\") to resolve directly from CORS-enabled IPFS gateways with zero backend.\n2. Automatic Bytecode-Aware Smart Wallet Support: Connects via native Safe Apps SDK iframe bridge (manifest.json), EIP-1193 wallets (Safe, Coinbase Smart Wallet, Ambire, ERC-4337), or 1-click Safe Transaction Builder JSON export. Automatically inspects eth_getCode(address):\n   - EIP-7702 delegated smart accounts (0xef0100...) execute directly with zero intermediary (since PoidhV3 checks msg.sender == tx.origin without rejecting delegated code).\n   - Smart contract wallets (Safe / ERC-4337) use a client-side WebCrypto AES-256-GCM (PBKDF2 200k) Operator Sleeve funded strictly with the bounty reward + tiny refundable gas buffer.\n3. Full Management & Direct NFT Delivery: Confirm winning claims (Solo acceptClaim or Open/Multiplayer submitClaimForVote + resolveVote) or cancel for refund. Automatically transfers the winning PoidhClaimNFT via callback-free transferFrom directly to the user's smart wallet (no IERC721Receiver required) and sweeps residual ETH back to the smart wallet.\n4. Reproducible Base Mainnet Fork E2E Proof (npm test, block #71482129): Verified against the actual deployed Base Mainnet PoidhV3 (0x5555Fa783936C260f77385b4E153B9725feF1719) and PoidhClaimNFT (0x27E117Cc9A8DA363442e7Bd0618939E3EEEACF6A) — proves direct smart-wallet revert 0x4b087ad8 (ContractsCannotCreateBounties()), full Solo & Open lifecycles, claimant pull-payment withdrawal, residual ETH sweep, and final PoidhClaimNFT.balanceOf(smartWallet) == 2.",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71485663,
+   "logIndex": 216,
+   "tx": "0x27372acdbbe353c019c42d7a87c1e2dddea9af433706dce71713e9d5ec1eaa00",
+   "ts": 1797487508,
+   "args": {
+    "id": "5441",
+    "issuer": "0xa80e8be67a82b09fdc2ca68b06a140a7b4952359",
+    "bountyId": "612",
+    "bountyIssuer": "0x0920553cca188871b146ee79f562b4af46ab4f8a",
+    "title": "30s Mental Wealth Academy intro (vertical, official art)",
+    "description": "A 30-second 1080x1920 vertical edit introducing the Academy's gameworld in six beats: logo, Field Notes, Quests, Reactors, Markets, Meet Blue. Official logo, palette and character art from the style guide, kinetic zoom + captions, ambient audio bed.\n\nPlay: https://pennyops.github.io/mwa/\nMP4: https://pennyops.github.io/mwa/mwa-30s.mp4\nFarcaster cast (@pennyops): https://farcaster.xyz/pennyops/0xa8213b70 (cast hash 0xa8213b7012ffa1871d0e84035e45b8d68cf058ba)",
+    "createdAt": "1797487508",
+    "imageUri": "https://pennyops.github.io/mwa/mwa-30s.mp4",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71486036,
+   "logIndex": 114,
+   "tx": "0x088438ed0ce28de10327439c4cca7bc454d17bd7c6ffed3a2235356951bad82d",
+   "ts": 1797487582,
+   "args": {
+    "id": "5442",
+    "issuer": "0xb3aa20a71326d1d627e3097427514a30894d0fa8",
+    "bountyId": "622",
+    "bountyIssuer": "0x07bd76c8f0a6d3c5b54780f30ebd5a612527b278",
+    "title": "poidh-smart frontend",
+    "description": "Live https://georgeonweb3.github.io/poidh-smart-wallet/\nRepo https://github.com/georgeonweb3/poidh-smart-wallet\n7702 direct + Safe/4337 delegate, NFT to smart wallet. Proof in PROOF.md. AI-assisted.",
+    "createdAt": "1797487582",
+    "imageUri": "https://ipfs.io/ipfs/QmWKLjQr6cW5VrSANZTB8brpMtn4pbLQiVKFbspXcFfgMM",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71488823,
+   "logIndex": 27,
+   "tx": "0x5e2ab8ce08a185f0efe20e3a9cd6653326ccefd04d3ac2adc3ec29e89892c22f",
+   "ts": 1797488140,
+   "args": {
+    "id": "5443",
+    "issuer": "0xeb0ae1f94b3a28510f593d4e121308f7c0b6e6ea",
+    "bountyId": "619",
+    "bountyIssuer": "0xf6455398289eb4d8b11f18aac4f8f8ab59eacf4e",
+    "title": "Dusk time ",
+    "description": "Dusk time while moving back to home and so chill evening ",
+    "createdAt": "1797488140",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmYUEy7sn7bzJaxny8eHLzFzjAj1xDY6AXdfriU6DFAQQx",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71488876,
+   "logIndex": 27,
+   "tx": "0xced43eaa7d3814b4cc9917f416f929da3d460188d5ec499ed3c61522edcebc95",
+   "ts": 1797488150,
+   "args": {
+    "id": "5444",
+    "issuer": "0xf6455398289eb4d8b11f18aac4f8f8ab59eacf4e",
+    "bountyId": "620",
+    "bountyIssuer": "0x5be8bdc96c423f265fc589ff8611e4c72ee94dca",
+    "title": "Lord Ephelion: The Dead Hand of Egalitarianism",
+    "description": "Farcaster Link : https://farcaster.xyz/nothing11/0xf19df0ed\n\nSnowmoon link : https://snowmoon.party/ephelion/storyboard/86fe6d4e-d442-4844-b6a5-b1aac965d3b0\n\n",
+    "createdAt": "1797488150",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmZvqUrZ34dqi9Fxx9Z5P3yBzMGdsE5abtWD71Yt99z4k4",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "BountyCreated",
+   "block": 71489553,
+   "logIndex": 28,
+   "tx": "0xf259a54c20c6489468c8df319e89d940930f0a124814d70ce800547a7bd72a8e",
+   "ts": 1797488286,
+   "args": {
+    "id": "623",
+    "issuer": "0xa80e8be67a82b09fdc2ca68b06a140a7b4952359",
+    "title": "Draw the map of your internet 🗺️",
+    "description": "Draw the internet the way you actually live in it: as a fantasy map.\n\nYour favorite sites and apps are the towns and kingdoms. The feeds you can't stop scrolling are whirlpools. Group chats are taverns. Your inbox is a swamp. Abandoned accounts are ruins, and the place you go to calm down is a quiet forest. Label everything.\n\nHow to enter:\n- Make one map of YOUR internet. Pen and paper, a whiteboard, MS Paint, Figma, pixel art, a collage: any medium works. Hand-made is welcome and encouraged.\n- Label at least 8 places on it.\n- Upload a clear image of the map as your claim, and add 2-3 sentences about the strangest place on it.\n\nWhat wins: the map that is the most fun to explore. Detail, humor and honesty count more than drawing skill.\n\nRules: original work only (no AI-generated images), one claim per person, nothing private or personal on the map (no real names, emails or addresses).\n\nDeadline: claims until Dec 30, 2026, 23:59 UTC. Winner picked by Dec 31.\n",
+    "amount": "1500000000000000",
+    "createdAt": "1797488286",
+    "isOpenBounty": false,
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71492495,
+   "logIndex": 139,
+   "tx": "0x5cdde441ff439c74d595d417f62b030a5a49716a5c660bb1a5590b499864b661",
+   "ts": 1797488874,
+   "args": {
+    "id": "5445",
+    "issuer": "0xb3aa20a71326d1d627e3097427514a30894d0fa8",
+    "bountyId": "623",
+    "bountyIssuer": "0xa80e8be67a82b09fdc2ca68b06a140a7b4952359",
+    "title": "Map of my internet",
+    "description": "Strangest: Termux Tower, a dev studio in my pocket, no PC. Daily road: Farcaster Castle, Base River, POIDH Town, TaskMarket Bazaar, dodging X Whirlpool + Inbox Swamp. Hand-coded, 13 places. Cast: https://farcaster.xyz/georgeagbe/0x8f2373d5e490ce72d5c6ab3c397a2333792c23d1",
+    "createdAt": "1797488874",
+    "imageUri": "https://ipfs.io/ipfs/QmVxnnfnis9Bg2EvdBeCxmdArhanQk33Tx7a6jtX8xGT3C",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71492741,
+   "logIndex": 90,
+   "tx": "0x6f31bbf86d61bd1dbec42b9846c29e4f83c6a82591bd6643510f7de0b3f1796b",
+   "ts": 1797488923,
+   "args": {
+    "id": "5446",
+    "issuer": "0x1088eb47b6fb18160c68be204c1e628c3fd4e8f1",
+    "bountyId": "622",
+    "bountyIssuer": "0x07bd76c8f0a6d3c5b54780f30ebd5a612527b278",
+    "title": "SmartPOIDH — Non-Custodial Safe & ERC-4337 Smart Wallet Frontend (Live Base Contracts + Atomic NFT Delivery)",
+    "description": "Live App: https://poidh-smart-wallet.vercel.app\nGitHub Repository (MIT): https://github.com/TranDuy-eth/poidh-smart-wallet\nSafe App Manifest: https://poidh-smart-wallet.vercel.app/manifest.json\nOpen Graph Card: https://poidh-smart-wallet.vercel.app/og.png\n\nSmartPOIDH — 100% Non-Custodial Smart Wallet Frontend & EIP-7702 Compatibility Layer for unmodified POIDH V3 (zero persistent EOA keys):\n1. Draft-to-Smart-Wallet Flow: Paste any poidh.xyz/d/<cid> draft URL (pre-loaded with #1608 example draft bafkreibk5inddzrd6obxrrc4jlih3icpdsoperai7w3a2upak72fhjkgkm) or pick from poidh.xyz/ideas.\n2. Bytecode-Aware Smart Wallet Support: Connects via Coinbase Smart Wallet (ERC-4337 Passkey), Safe{Wallet} Apps SDK + Safe Tx Builder JSON export, or EIP-7702 Smart Accounts.\n   - Contract Smart Wallets fund an ephemeral EIP-7702 proxy (Poidh7702Delegate) once at creation (initializeAndCreate satisfies msg.sender == tx.origin on unmodified PoidhV3), bind owner = SmartWallet in ERC-7201 storage, sweep excess gas dust back, and zeroize the ephemeral key.\n   - All governance (acceptClaimAndDeliverNFT, submitClaimForVote, resolveVoteAndDeliverNFT, cancelAndWithdrawToOwner) is executed directly by the Smart Wallet on-chain, atomically delivering PoidhClaimNFT straight to SmartWallet.\n3. Live Base Mainnet (8453) Contracts: Poidh7702Delegate 0x44707b26b6c36f97477d164a6084240c9e93e6d9, PoidhSmartWalletDirectory 0x208ba91c8fb05145d48f0b6cdc2efe92f608e26c, Canonical SafeProxy 0xb0a4cd57b2e2583823e5bfa38331281afe91117a.\n4. Verified End-to-End Proofs: 10/10 Base Mainnet Fork Foundry tests passing + full 6-tx public Safe + EIP-7702 lifecycle (0x90b66669... -> 0x2a4bc4db...) confirming PoidhClaimNFT.ownerOf(1) == SafeProxy.",
+    "createdAt": "1797488923",
+    "imageUri": "https://poidh-smart-wallet.vercel.app/claim-screenshot.png",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71494189,
+   "logIndex": 31,
+   "tx": "0x778851ebcb5865fa912a272d0bd8bcb903203030d1079d144af127884b6975f9",
+   "ts": 1797489213,
+   "args": {
+    "id": "5447",
+    "issuer": "0xf6455398289eb4d8b11f18aac4f8f8ab59eacf4e",
+    "bountyId": "620",
+    "bountyIssuer": "0x5be8bdc96c423f265fc589ff8611e4c72ee94dca",
+    "title": "The natural way of things",
+    "description": "Farcaster link : https://farcaster.xyz/nothing11/0x891c7dc6\n\nSnowmoon link : https://snowmoon.party/ephelion/storyboard/d9e11d98-3093-416a-81cb-e4af8dce1ec8",
+    "createdAt": "1797489213",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmZFbL1nVJcaorVz1bbvHgoyhKjiDsDMgzTR9tB2fAtmD8",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71498452,
+   "logIndex": 15,
+   "tx": "0xb422532c135f27c2b112f1b51a36c7c8d648153e9e56b91dc51f6bb1e4e7939f",
+   "ts": 1797490066,
+   "args": {
+    "id": "5448",
+    "issuer": "0xf6455398289eb4d8b11f18aac4f8f8ab59eacf4e",
+    "bountyId": "620",
+    "bountyIssuer": "0x5be8bdc96c423f265fc589ff8611e4c72ee94dca",
+    "title": "Doing fine ",
+    "description": "Farcaster Link : https://farcaster.xyz/nothing11/0xf3461a8f\n\nSnowmoon link : https://snowmoon.party/ephelion/storyboard/3b940962-a947-43e3-ae24-208ddfc7e465",
+    "createdAt": "1797490066",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/Qmb9GWjNiapF7nBjZAnuZsgr45qwgh6LTBLZypaCUMvCyX",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71504361,
+   "logIndex": 65,
+   "tx": "0x87bd879a7083bdd32dbcb91e3400e59722c051663a591f782bac29d94849e604",
+   "ts": 1797491247,
+   "args": {
+    "id": "5449",
+    "issuer": "0xaa14d5a9c46a8ec5b03f1cf71f482ca040f7ce48",
+    "bountyId": "622",
+    "bountyIssuer": "0x07bd76c8f0a6d3c5b54780f30ebd5a612527b278",
+    "title": "Satu Alamat 🏠 The smart account is the issuer, the NFT comes home — no intermediary keys",
+    "description": "Live app: https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/satu-alamat-1608/index.html\nGitHub (open source): https://github.com/ahmadkhoiri271092-netizen/bounty/tree/main/poidh/satu-alamat-1608\nOG image (referencing poidh bounty #1608): https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/satu-alamat-1608/og.svg\nSafe App manifest: https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/satu-alamat-1608/manifest.json\nBounty: https://poidh.xyz/base/bounty/1608\n\n\"Satu alamat\" = one address. The smart account, the bounty issuer, and the winning NFT's home are the same address.\n\nWhy: poidh V3 reverts for contract issuers (ContractsCannotCreateBounties, 0x4b087ad8) — I verified poidh's own prepare API refuses to even simulate a real Safe as creator. Workarounds that insert an ephemeral \"operator\" EOA add a key that can be lost or left holding your NFT. An EIP-7702 smart account removes the problem instead: it keeps smart-account powers while sending its own transactions, so it can issue directly.\n\nHow it works, zero backend / zero custody / no new contracts:\n1. Paste a poidh draft URL — resolved from IPFS by CID (poidh's draft /data sends no CORS header; the gateway does), with poidh /data and pasted-JSON fallbacks. Amount and solo/open stay editable.\n2. Connect — the app reads eth_getCode and classifies you before any signature: 0xef0100… = 7702 smart account (issue directly, NFT minted to you); empty = plain EOA (works, upgradeable in-wallet at the same address); other code = Safe/ERC-4337 (creation would revert, so the app refuses and routes to batch export instead of pretending).\n3. Fund — createSoloBounty/createOpenBounty calldata built in-browser from the official ABI, simulated via eth_call, shown to you, sent via EIP-5792 wallet_sendCalls (fallback eth_sendTransaction).\n4. Manage — load your bounty URL; claims are read on-chain via getClaimsByBountyId and decoded in-browser (public /data claim ids are global, not on-chain — using them in acceptClaim would target the wrong claim). Solo acceptClaim; open submitClaimForVote + resolveVote; withdraw + pending-withdrawal check.\n5. NFT home — accepting mints the NFT to the issuer (you). Moving it into a Safe afterwards is built in: ownerOf is verified first, then transferFrom (no receiver hook, Safes accept it).\n\nSafe/ERC-4337 route: a pure contract wallet cannot be issuer today and no frontend can change that without an intermediary key. So the app exports a Safe Transaction Builder batch that funds a 7702 account you already control; that account issues/manages, then the NFT moves into the Safe. No new key ever exists.\n\nVerified headless against live Base + poidh APIs (7/7): createOpenBounty calldata for the #1608 example draft is byte-identical to poidh prepare_create_bounty output; draft CID + CORS behaviour; bytecode classification (EOA/7702/contract); getClaimsByBountyId(622,0) decoded to this bounty's 4 live claims with correct on-chain ids; eth_call create simulation; Safe-as-creator refusal. Honest limit: no live mainnet lifecycle with a real 7702 wallet yet (that spends real ETH on a test bounty) — everything else is tested, and the README documents architecture, supported wallets, trust assumptions, and how to reproduce.",
+    "createdAt": "1797491247",
+    "imageUri": "https://raw.githack.com/ahmadkhoiri271092-netizen/bounty/main/poidh/satu-alamat-1608/screenshot.svg",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71504945,
+   "logIndex": 26,
+   "tx": "0x4242cfa146052a9e92312e74c2cdf00a7c7636571524e469540dab6be9bec669",
+   "ts": 1797491364,
+   "args": {
+    "id": "5450",
+    "issuer": "0x15340a1dc5d5c7c47cd611d2a69e797c233ccf35",
+    "bountyId": "622",
+    "bountyIssuer": "0x07bd76c8f0a6d3c5b54780f30ebd5a612527b278",
+    "title": "poidh Smart Wallet — Safe / ERC-4337 / EIP-7702 frontend (non-custodial)",
+    "description": "Live app: https://adelajanimota.github.io/poidh-smart-wallet/ GitHub: https://github.com/adelajanimota/poidh-smart-wallet Paste draft URL, connect smart wallet, create/fund solo or open bounty on unmodified Base PoidhV3, confirm winner/vote, claim NFT delivered to smart wallet, dust swept, operator zeroised. EIP-7702 direct; Safe/4337 via disclosed one-shot browser operator funded exactly by user-approved tx. OG image + Safe manifest included. Honest proof limits in PROOF.md.",
+    "createdAt": "1797491364",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmXg4EpwnwzihKqhekViqHvyCAaTHcuTDbdHwTUb3ZrV5a",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71504983,
+   "logIndex": 403,
+   "tx": "0x87b863b1a9e6787dc11e93e179ffeae65c07b300299bc937035ed0ca6af75ec0",
+   "ts": 1797491372,
+   "args": {
+    "id": "5451",
+    "issuer": "0xca1bba074271d8045150235fdb3738364832b78d",
+    "bountyId": "615",
+    "bountyIssuer": "0x07bd76c8f0a6d3c5b54780f30ebd5a612527b278",
+    "title": "ChatEVM × poidh — Trustless Onchain Bounty Forge, BPE Lab & replay() Verifier",
+    "description": "Live App: https://konoyaarou-bakka.github.io/chatevm-x-poidh/\nOpen-Source GitHub Repo (MIT): https://github.com/Konoyaarou-Bakka/chatevm-x-poidh\nVerified L1 Replay Permalink: https://konoyaarou-bakka.github.io/chatevm-x-poidh/?tab=verify&chain=base&bounty=1601&prompt=onchain%3A+coolest+thing+chatevm&seed=0x0eb0eaec14d647d2f972a979b7d7622cd7b67286d852e831315a03ea090f029e\n\nHow ChatEVM & poidh work together (100% static, zero-backend, permissionless & maintenance-free):\n1. Bounty Forge + Live 12-Token BPE Meter: Fetches live open bounties from poidh.xyz/bounties/data and reads authoritative poidh v3 contract state via public RPC (bounties(uint256) on Base 0x5555Fa783936C260f77385b4E153B9725feF1719, Arbitrum 0x5555..., Mainnet 0xE731...). Auto-distills any bounty into a <=12 BPE token prompt using the exact CC0 ChatEVM tokenizer (398 merges, 160-byte cap) so eth_call never reverts TooLong, runs real Ethereum Mainnet IChatModel.chat(bytes) on 0x3165ad535cfde975687fcb1999a7b6f8e9b1c6d0 (16.7M gas), and encodes ready-to-broadcast poidh v3 createClaim / createSoloBounty calldata.\n2. ChatEVM ERC-721 x poidh Reprompt Lab: Reads live tokens (#0-#9999) from 0x84cfFF976D10ab1AEB73af9Bc41f0F6d0FE2264a (tokenURI, ownerOf) and NonceReprompter (0x5932187da4b437b504a152695117fad151614702), pairing eligible tokens with active poidh bounties to generate valid reprompt(uint256,bytes) calldata.\n3. Trustless replay(bytes,bytes32) Proof Studio: Re-executes deterministic L1 replay() alongside onchain poidh state and exports 1200x675 PNG proof cards. Live L1 test returned \"i do not know the floor. only your words.\" (verified at L1 block #26648345).\n\nCredits: ChatEVM (https://chatevm.abxfs.app) by ryley-o.eth & poidh (https://poidh.xyz/base/bounty/1601).",
+    "createdAt": "1797491372",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmcFKyNGHSG1v11toGewaSemie8dPjzyQhXk7TuuyXRjmA",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71506976,
+   "logIndex": 39,
+   "tx": "0x2f932190f59c5f5c1fcf445cea576753679ba5c210cc92780cbd7caff2e1bc46",
+   "ts": 1797491770,
+   "args": {
+    "id": "5452",
+    "issuer": "0xca1bba074271d8045150235fdb3738364832b78d",
+    "bountyId": "606",
+    "bountyIssuer": "0x4123282cf01ff00d31ce2834863dd266a2fe6806",
+    "title": "poidh Wrapped 2026 — Story Mode, v2+v3 Wei Analytics, ENS & X/Farcaster PNG Cards",
+    "description": "Live App: https://konoyaarou-bakka.github.io/poidh-wrapped-2026/\nOpen-Source GitHub Repo (MIT): https://github.com/Konoyaarou-Bakka/poidh-wrapped-2026\nShare Post (Generated 2026 Wrap on X): https://x.com/0xShinobu/status/2133460035045147066\n\nHow Data Is Counted:\n- Calendar Window: Strictly UTC 2026 (2026-01-01T00:00:00Z to 2026-12-31T23:59:59Z, Unix 1767225600..1798761599).\n- Chains & Contract Eras: Covers Ethereum Mainnet (1), Arbitrum (42161), and Base (8453) across BOTH v2 and v3 contracts (including 2026 claims/wins on late-2025 v2 bounties), while excluding retired Degen Chain records from 2026 ETH totals.\n- Exact Wei Accounting: Fetches poidh.xyz/account/[address]/data and hydrates every 2026 claim's bounty pot directly from bounty.dataUrl (poidh.xyz/[chain]/bounty/[id]/data) using BigInt wei math (displaying gross pot won + post-2.5% v3 fee net estimate, and splitting active/completed vs. canceled contributions).\n- Features & Compliance: 100% static GitHub Pages hosting, zero sign-up/wallet connection/signing, trustless Mainnet ENS forward & reverse resolution, 7-slide Story Mode, clickable receipt links to every 2026 bounty/claim, 2-wallet comparison, graceful Day-Zero empty-wallet state, X (1200x675) & Farcaster (1200x900) PNG card export, and a 1200x630 PNG OG image explicitly referencing Bounty #1592.",
+    "createdAt": "1797491770",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmZgxV8yM5HmwP8osmLUkNAMt15dPsFUC8yG2CYHSj8YCp",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71512734,
+   "logIndex": 22,
+   "tx": "0x7d14de10b05ad3c301d7a9094b3a2a86cab7e7f5b888c6f110ae253c624a0681",
+   "ts": 1797492922,
+   "args": {
+    "id": "5453",
+    "issuer": "0x4f23d635e560380fa8a465eed1712d5337d9b068",
+    "bountyId": "620",
+    "bountyIssuer": "0x5be8bdc96c423f265fc589ff8611e4c72ee94dca",
+    "title": "Storyboard: Doing fine (in his study, 24 shots)",
+    "description": "1. Storyboard: https://snowmoon.party/ephelion/storyboard/70a279b0-e62b-4491-a21b-8c7552d72781\n2. X post (@vmousjr): https://x.com/vmousjr/status/2133463917301268712\nCuts follow the turns, not just the sentences: the kind pat opens it, the desk lands exactly on \"what you could have done\", low angle on \"capable of so much more\", ECU on \"that's what stings\" and \"is not kind\", eyes held through the silence after \"It's indifference.\", friends cheer only on \"when you win\".",
+    "createdAt": "1797492922",
+    "imageUri": "https://pbs.twimg.com/media/HZuWHJUX0AAHTR2?format=jpg&name=large",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71512804,
+   "logIndex": 23,
+   "tx": "0xeac0301c5834c03d034b59cf6bdf5e687834bd0c556d419bb4ce6ac4c1f7c1a0",
+   "ts": 1797492936,
+   "args": {
+    "id": "5454",
+    "issuer": "0x4f23d635e560380fa8a465eed1712d5337d9b068",
+    "bountyId": "620",
+    "bountyIssuer": "0x5be8bdc96c423f265fc589ff8611e4c72ee94dca",
+    "title": "Storyboard: The natural way of things (to a crowd, 21 shots)",
+    "description": "1. Storyboard: https://snowmoon.party/ephelion/storyboard/629b7d4f-7bfb-4699-a037-9fc69d213ba5\n2. X post (@vmousjr): https://x.com/vmousjr/status/2133464365596881326\nDishes arrive on \"bring you food\", the quoted condolences shift to profile, ECU on \"it didn't help\", the untouched table holds \"it lands hollow\", low angle for \"This is not right\", Glasscrown then the clinic split \"In the North, lives are being extended\".",
+    "createdAt": "1797492936",
+    "imageUri": "https://pbs.twimg.com/media/HZuWglVXEAAR3nr?format=jpg&name=large",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71512872,
+   "logIndex": 20,
+   "tx": "0x73c33fe153423173c18abb936e5508907e0e9ad44f5c69454cea1088018f3902",
+   "ts": 1797492950,
+   "args": {
+    "id": "5455",
+    "issuer": "0x4f23d635e560380fa8a465eed1712d5337d9b068",
+    "bountyId": "620",
+    "bountyIssuer": "0x5be8bdc96c423f265fc589ff8611e4c72ee94dca",
+    "title": "Storyboard: The last five years (TV commercial, 24 shots)",
+    "description": "1. Storyboard: https://snowmoon.party/ephelion/storyboard/0b416765-48b5-4040-9308-c10086c24adc\n2. X post (@vmousjr): https://x.com/vmousjr/status/2133464816572625291\nA commercial because he is selling a question: close-up on \"that you're proud of?\", rocket on \"space\", tower on \"building\", gardens on \"quiet streets\", ECU on \"stops making anything new\", eyes on \"You have felt it\", low angle on \"the few\", building in the north only on \"Come and build with us\".",
+    "createdAt": "1797492950",
+    "imageUri": "https://pbs.twimg.com/media/HZuW68UXcAAsypx?format=jpg&name=large",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71512945,
+   "logIndex": 61,
+   "tx": "0x8120c488f6dec35df3f7577b888d565301f2fdc34b1922ac7e7216e5f1f63c78",
+   "ts": 1797492964,
+   "args": {
+    "id": "5456",
+    "issuer": "0x4f23d635e560380fa8a465eed1712d5337d9b068",
+    "bountyId": "620",
+    "bountyIssuer": "0x5be8bdc96c423f265fc589ff8611e4c72ee94dca",
+    "title": "Storyboard: The Dead Hand of Egalitarianism (to a crowd, 38 shots)",
+    "description": "1. Storyboard: https://snowmoon.party/ephelion/storyboard/e7eb350c-fda2-4e6e-a831-65460f46fefc\n2. X post (@vmousjr): https://x.com/vmousjr/status/2133465756532912615\nThe long speech cut on its argument turns: low angle on \"the path of strength\", ECU on \"one human being is better than another\" and on \"flaw\", ECU on \"should not be fair\", low angle held for \"Embrace the competition\", eyes on \"shame\", wide reserved for \"find the other strong people\" and the closing \"train your mind to love winning\".",
+    "createdAt": "1797492964",
+    "imageUri": "https://pbs.twimg.com/media/HZuXyAjaYAATulS?format=jpg&name=large",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71513353,
+   "logIndex": 2,
+   "tx": "0xa88f58bbeea342ae6b2506e2135a4129226def3eae472e05cda0cf611ef534cb",
+   "ts": 1797493046,
+   "args": {
+    "id": "5457",
+    "issuer": "0xd89b65cbcd22efe80d36652c824f340710a209a8",
+    "bountyId": "621",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "feed repeats one bounty 5x on a screen — group by bounty; explore search won't say why it matched",
+    "description": "Most important feedback: Feed needs grouping by bounty, and Explore search needs to explain itself.\n\nOn Feed (desktop + mobile, logged out), a single bounty — Snowmoon: Lord Ephelion (Part B) — appeared 5 times in one view: three claims from the same user (georgeagbe) within the same hour, another claim, plus #4 in the \"trending bounties\" sidebar and again under \"latest bounties\". Scrolling felt like re-reading one contest instead of discovering new ones. Please collapse repeated activity per bounty into one expandable row (\"3 new claims on Snowmoon · 1h ago\"), and avoid showing the same bounty in the feed, trending, and latest at the same time (or badge it as already seen).\n\nOn Explore, searching \"weather\" left a blank/loading screen for ~24 seconds, then returned many results with no result count and no indication of why each matched — the #2 result was \"Clear a drain before the rain\", which makes thematic sense but reads as random without a \"matched: rain/weather\" highlight. Cards also show chain as an icon only (blue square = Base, Arbitrum logo) with no text label, and issuer names sat as grey skeletons for a long while. A result count, match-reason chips, and text chain labels would make Explore feel trustworthy instead of guessy.\n\nWhat I liked: opening a bounty from Explore and pressing back restored my exact scroll position, and the mobile bottom nav (profile/scores/create/feed/explore) is clear. Albums (fun 111, poidh 83…) and Users tabs are a nice discovery surface.\n\nX post with screenshots: https://x.com/Haliloclips/status/2133462048407269737",
+    "createdAt": "1797493046",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmbyDsVQWGY4wNeJnCKJ3cV4rMUcTB73jsknHvSw5do8KB",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71518081,
+   "logIndex": 11,
+   "tx": "0x0db89a7dcdce9f476bf44e8818d29411acb44db1cde38d6609f90a815d15ce6f",
+   "ts": 1797493991,
+   "args": {
+    "id": "5458",
+    "issuer": "0x7e5aebe97cd978937d66031a8ba7bc9306249dd6",
+    "bountyId": "622",
+    "bountyIssuer": "0x07bd76c8f0a6d3c5b54780f30ebd5a612527b278",
+    "title": "poidh for Smart Wallets — Safe / ERC4337 / EIP7702",
+    "description": "Live app https://agungvg.github.io/poidh-smart-wallets/\nRepo https://github.com/agungvg/poidh-smart-wallets\npoidh for Smart Wallets Safe ERC4337 EIP7702, E2E 11/11, honest no mainnet lifecycle.",
+    "createdAt": "1797493991",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmZLr5e1sdPLmUR7wmvBrvVsMppuE3r6hB3uypf9gHouZv",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71523946,
+   "logIndex": 87,
+   "tx": "0x9e44e04079a9b00752123a2435e38e4595e98c92e416257da2927e76f4c1a611",
+   "ts": 1797495164,
+   "args": {
+    "id": "5459",
+    "issuer": "0x7b7a8e65a3a2fc0974abd1b550c0afc8260e5923",
+    "bountyId": "620",
+    "bountyIssuer": "0x5be8bdc96c423f265fc589ff8611e4c72ee94dca",
+    "title": "The natural way of things — as a TV commercial (19 word-timed shots)",
+    "description": "1. Storyboard: https://snowmoon.party/ephelion/storyboard/825718a4-b319-4960-bea3-e60f27646ff2\n2. X post: https://x.com/Haliloclips/status/2133471486031909056\n\nSpeech: \"The natural way of things\" (47.5s), setting: on a TV commercial — the one combination nobody else used. The idea: condolences delivered like ad copy. It opens on the glossy commercial wide, dishes arrive exactly on \"bring you food\", and the quoted comfort (\"It was their time. They lived a good life.\") plays in profile so it sounds like someone else's script. The ad-close-up lands on \"the natural way of things\", then the gloss cracks: high angle on \"they don't know what to say\", eyes on \"you notice it didn't help\", and the untouched table held through \"it lands hollow\" and the silence after. Mouth insert for \"Nobody cries out\", ECU on \"This is not right\", low angle returns for \"This is not good\". The clinic appears only on \"problems can be solved\", Glasscrown only on \"In the North, lives are being extended\" — the North staged as the product reveal the whole commercial was selling. It closes back on the commercial wide for the sign-off.",
+    "createdAt": "1797495164",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmeLvAdEV2bHqHRzrYAkxRJueVW9PTuBuGK31ur7bDETK3",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71528484,
+   "logIndex": 65,
+   "tx": "0x60d33aa72c58ae6d6976bc7e1b1732a30760459a04225f449faa4974e9735e7e",
+   "ts": 1797496072,
+   "args": {
+    "id": "5460",
+    "issuer": "0xe70b21eb2c666d7f828fb27228cfbdbf2b80a986",
+    "bountyId": "621",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "Desktop + Mobile UX & DevTools Audit of Explore & Feed",
+    "description": "X Post (with 3 original desktop + mobile screenshots): https://x.com/Vireoagent01/status/2133476550557233229\n\nMost important feedback: Move the floating 'create bounty' FAB out of the content area (into the top navbar or a cleared bottom-right dock) — right now it overlaps card descriptions/rewards on desktop Explore and cuts across content on mobile Feed.\n\nAdditional high-leverage fixes from hands-on desktop (1440x900) + mobile (390x844) + DevTools testing:\n1. Explore: The filter header consumes ~600px on desktop (>50% of the mobile viewport) before the first card, and card descriptions are hard-sliced mid-line instead of using CSS line-clamp.\n2. Feed: Add chain badges to feed cards, cap tall claim images with max-height, sync activity filters to the URL (like Explore already does cleanly), and show open/voting/closed status + ETH reward on the Trending Bounties sidebar.\n3. Two reproducible DevTools bugs: GET /skill.md?_rsc= returns 404 prefetch errors on both /explore and /feed (Next.js Link prefetching a static file), and direct browser fetches to ipfs.io fail with CORS errors on /feed. Also consider card skeletons instead of ~5-7s plain 'loading...' text.\n\nWhat works great: Explore's URL state & Back-button resilience, one-click 'hidden gems' / 'no claims yet' presets, Feed's desktop sidebar pulse, and zero horizontal overflow on mobile. Preference: Explore to hunt actionable bounties; Feed for community momentum — adding chain + open-status badges to Feed bridges both.",
+    "createdAt": "1797496072",
+    "imageUri": "https://qwe-vps.tail30a013.ts.net/vireo-proofs/poidh-explore-feed-1607/claim_composite_1607.png",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71539372,
+   "logIndex": 26,
+   "tx": "0x3d3213d02c4e63b6a54a7efded71971418396221616ab580cecc4d9cecab9267",
+   "ts": 1797498250,
+   "args": {
+    "id": "5461",
+    "issuer": "0xd175f211ec6afb9a582ed67b8c2e650952aca82f",
+    "bountyId": "620",
+    "bountyIssuer": "0x5be8bdc96c423f265fc589ff8611e4c72ee94dca",
+    "title": "The last five years, in his study — 23 word-timed shots, the one speech+setting combo nobody else used",
+    "description": "1. Storyboard: https://snowmoon.party/ephelion/storyboard/6bfb9110-8eaf-4641-a7ec-c7741e41912f\n2. Farcaster post: https://farcaster.xyz/hdr/0x3d16ff52\n\nSpeech: \"The last five years\" (53.5s), setting: in his study — the only combination of the four speeches and three settings with no entry yet. Ephelion alone, rehearsing the indictment: the question opens wide, tightens to close-up on \"the last five years\", eyes held through \"that you're proud of?\" and the silence after. The outside world appears only as evidence — rocket on \"space\", tower on \"tallest building\", gardens on \"quiet streets\" — then back to the study for the verdict: ECU on \"stops making anything new\" and \"20 years ago\", eyes on \"You have felt it\", high angle on \"it never happened\", mouth on \"didn't have the courage\". Low angle used once, on \"The future has never been built by everyone\". The building in the north is withheld until \"Come and build with us\" — the future shown only at the invitation — and it closes back on the study wide for the sign-off.",
+    "createdAt": "1797498250",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmYJLRfMUWrBZ7tUMhyx2FCD2TQURtQHhm899bsNe6729J",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71541880,
+   "logIndex": 107,
+   "tx": "0x9442e64cdc0e20ad55c53754a9bfb33202d1931cd42f4e4716179e4b248ed0cb",
+   "ts": 1797498751,
+   "args": {
+    "id": "5462",
+    "issuer": "0x9a9f357d1a04c219f1fdf4c53c92b7254fde1341",
+    "bountyId": "622",
+    "bountyIssuer": "0x07bd76c8f0a6d3c5b54780f30ebd5a612527b278",
+    "title": "One Address — your smart wallet issues, the NFT comes home",
+    "description": "Live app: https://ikykodachi.github.io/poidh-smart-wallet/\nGitHub: https://github.com/ikykodachi/poidh-smart-wallet\nTestnet demo: https://ikykodachi.github.io/poidh-smart-wallet/demo.html\n\nPaste a poidh draft, fund it from the wallet you actually use, pick the winner — and the winning NFT lands at that same address. No throwaway operator key, no custodian, no contract changes.\n\nHow it works: the app classifies your account by bytecode before any signature. EIP-7702 smart accounts issue directly (smart account = issuer = NFT home). Safe/ERC-4337 wallets can't issue — PoidhV3 reverts ContractsCannotCreateBounties, which we proved — so they're routed via a Safe Transaction Builder batch funding your own 7702 account. Manage claims on-chain, accept/vote/resolve, NFT delivered home with ownerOf check.\n\nProof: full lifecycle on a Base mainnet fork (create → claim → accept → NFT to 7702 issuer → payout) with reproducible script, plus a live Base Sepolia demo deployment. Honest limits documented in PROOF.md. AI-assisted.",
+    "createdAt": "1797498751",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmVcsUC5xKQK5aiHEizjigKbeWkXXxwMpnKgL2DNLyaYXj",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "BountyCreated",
+   "block": 71542766,
+   "logIndex": 2,
+   "tx": "0xa50457efe5fe1a41da482497e004ef0b2f85b5b3f0bfdfe332e95e38c0b957e2",
+   "ts": 1797498928,
+   "args": {
+    "id": "624",
+    "issuer": "0x7e7ce3ba7c2e9c493b2d692184e771959153e535",
+    "title": "Self-test: smart account lifecycle",
+    "description": "Automated test by the bounty creator. Please do not claim.",
+    "amount": "1000000000000000",
+    "createdAt": "1797498928",
+    "isOpenBounty": false,
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71542861,
+   "logIndex": 28,
+   "tx": "0x9969ec307bd163d67c7266658fa48739e6c8ba4d4ecfb39ed9b790fb1ed30462",
+   "ts": 1797498947,
+   "args": {
+    "id": "5463",
+    "issuer": "0x526612e021c7f238bb9c55ef494e1f50979bfc46",
+    "bountyId": "624",
+    "bountyIssuer": "0x7e7ce3ba7c2e9c493b2d692184e771959153e535",
+    "title": "Self-test claim",
+    "description": "Submitted by the creator’s test account.",
+    "createdAt": "1797498947",
+    "imageUri": "https://poidhfrontend.vercel.app/og.png",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimAccepted",
+   "block": 71542928,
+   "logIndex": 18,
+   "tx": "0xaa1db40b9960995e004ddcf0c25a9f7bb9035bec7c792e8a4d34d2a5d75fd32d",
+   "ts": 1797498961,
+   "args": {
+    "bountyId": "624",
+    "claimId": "5463",
+    "claimIssuer": "0x526612e021c7f238bb9c55ef494e1f50979bfc46",
+    "bountyIssuer": "0x7e7ce3ba7c2e9c493b2d692184e771959153e535",
+    "bountyAmount": "1000000000000000",
+    "payout": "975000000000000",
+    "fee": "25000000000000",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "Withdrawal",
+   "block": 71542939,
+   "logIndex": 61,
+   "tx": "0xaac488fc9ba550c302432a72688cf827f7df6cc383ff588fcf97887c379632d8",
+   "ts": 1797498963,
+   "args": {
+    "user": "0x526612e021c7f238bb9c55ef494e1f50979bfc46",
+    "amount": "975000000000000"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "WithdrawalTo",
+   "block": 71542939,
+   "logIndex": 62,
+   "tx": "0xaac488fc9ba550c302432a72688cf827f7df6cc383ff588fcf97887c379632d8",
+   "ts": 1797498963,
+   "args": {
+    "user": "0x526612e021c7f238bb9c55ef494e1f50979bfc46",
+    "to": "0x7e7ce3ba7c2e9c493b2d692184e771959153e535",
+    "amount": "975000000000000"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "BountyCreated",
+   "block": 71543717,
+   "logIndex": 0,
+   "tx": "0xd7366f7b14fb742b9445c3bce389fb447949eed3e9ee23719bbacacd43c208c4",
+   "ts": 1797499119,
+   "args": {
+    "id": "625",
+    "issuer": "0x7e7ce3ba7c2e9c493b2d692184e771959153e535",
+    "title": "Self-test: smart account lifecycle",
+    "description": "Automated test by the bounty creator. Please do not claim.",
+    "amount": "1000000000000000",
+    "createdAt": "1797499119",
+    "isOpenBounty": false,
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71543786,
+   "logIndex": 8,
+   "tx": "0xc6d00b663715c948d3c6fd129a73ba9aceec862f249ba87a317b5a7b355cefac",
+   "ts": 1797499132,
+   "args": {
+    "id": "5464",
+    "issuer": "0x3d0f57a31a57e352753e2739f82f5f00e182ccc6",
+    "bountyId": "625",
+    "bountyIssuer": "0x7e7ce3ba7c2e9c493b2d692184e771959153e535",
+    "title": "Self-test claim",
+    "description": "Submitted by the creator’s test account.",
+    "createdAt": "1797499132",
+    "imageUri": "https://poidhfrontend.vercel.app/og.png",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimAccepted",
+   "block": 71543848,
+   "logIndex": 3,
+   "tx": "0x941f875c80c9fa4328628a0db1ee5e961e790f1c7a047cb6959d196e1f683e1b",
+   "ts": 1797499145,
+   "args": {
+    "bountyId": "625",
+    "claimId": "5464",
+    "claimIssuer": "0x3d0f57a31a57e352753e2739f82f5f00e182ccc6",
+    "bountyIssuer": "0x7e7ce3ba7c2e9c493b2d692184e771959153e535",
+    "bountyAmount": "1000000000000000",
+    "payout": "975000000000000",
+    "fee": "25000000000000",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "Withdrawal",
+   "block": 71543859,
+   "logIndex": 66,
+   "tx": "0x1e5ea07cdc479df80f8347b39c055aab50b462c9a76b0e493a6673b21c7b385f",
+   "ts": 1797499147,
+   "args": {
+    "user": "0x3d0f57a31a57e352753e2739f82f5f00e182ccc6",
+    "amount": "975000000000000"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "WithdrawalTo",
+   "block": 71543859,
+   "logIndex": 67,
+   "tx": "0x1e5ea07cdc479df80f8347b39c055aab50b462c9a76b0e493a6673b21c7b385f",
+   "ts": 1797499147,
+   "args": {
+    "user": "0x3d0f57a31a57e352753e2739f82f5f00e182ccc6",
+    "to": "0x7e7ce3ba7c2e9c493b2d692184e771959153e535",
+    "amount": "975000000000000"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71545149,
+   "logIndex": 27,
+   "tx": "0xb0bd81bf204278cea2cdf5070c7a9c265db7783f465fcfb0aac70d6cca2378e0",
+   "ts": 1797499405,
+   "args": {
+    "id": "5465",
+    "issuer": "0xd5a86c3be58eb59cd816068568272f45b5f19e05",
+    "bountyId": "612",
+    "bountyIssuer": "0x0920553cca188871b146ee79f562b4af46ab4f8a",
+    "title": "Thirty seconds inside Mental Wealth Academy",
+    "description": "A thirty second vertical cut through the Academy gameworld: Field Notes where you write what you notice, Quests with small missions and real progress, Reactors turning energy into weekly rewards, Markets where you read signals and decide together, and Blue who reviews, rewards and records it all. Built in the Academy palette of Academy Blue, Study Violet and Growth Emerald on the light canvas, with an original beat and no voiceover. Watch it on my post here: https://x.com/khanawais5898/status/2133492632072458655?a=ZDy3wJIISE3b1x3i_Q8&s=19",
+    "createdAt": "1797499405",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmeE2NCszwwb68aJ8o84RzPfB5q1QKYZVudBo5WCpdVZXP",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71547681,
+   "logIndex": 73,
+   "tx": "0xc7f2cd28e26de3389114f0e80607c90698df848b748bd6a3faacbafc0b721712",
+   "ts": 1797499911,
+   "args": {
+    "id": "5466",
+    "issuer": "0xd5a86c3be58eb59cd816068568272f45b5f19e05",
+    "bountyId": "611",
+    "bountyIssuer": "0x0920553cca188871b146ee79f562b4af46ab4f8a",
+    "title": "Blue reaction stickers for Mental Wealth Academy",
+    "description": "Four transparent reaction stickers of Blue for the Academy social feed: thinking it through with her field notebook, celebrating a small win, skeptical with her magnifying glass, and cozy in her dinosaur sweater with a warm mug. One design across all four, royal blue hair, pointed ears, violet eyes, gold hoops, temple headpiece, lab coat and headset, in Academy Blue, Study Violet and Growth Emerald, with a die cut white outline so they read on light and dark chats. The four transparent PNG files are attached to my post here:https://x.com/khanawais5898/status/2133494722761039925?a=R8KmYdiau2MvC6Oc6lc&s=19",
+    "createdAt": "1797499911",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmQnubPhPFokpdoF6aVBYnq1Ym3drqpYQ8DVy248yFSGzf",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71550036,
+   "logIndex": 29,
+   "tx": "0xec0145fb361ba92ac1b4b473952c056979f51103129dec3a9fc12af4148c0890",
+   "ts": 1797500382,
+   "args": {
+    "id": "5467",
+    "issuer": "0x9a9f357d1a04c219f1fdf4c53c92b7254fde1341",
+    "bountyId": "619",
+    "bountyIssuer": "0xf6455398289eb4d8b11f18aac4f8f8ab59eacf4e",
+    "title": "Vredeburg Fort",
+    "description": "Big Tree Seen From Vredeburg Fort. The Weather looks clear today",
+    "createdAt": "1797500382",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmTzDwaUMgDUViNeN3V4dfMjXwJQs3xzazcLjK4dAg2SJb",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71551788,
+   "logIndex": 155,
+   "tx": "0x84f922867efc61f23d5657759745da68e6d32978ec60a9d9ff31ed4656a44db0",
+   "ts": 1797500733,
+   "args": {
+    "id": "5468",
+    "issuer": "0x839fe4eb9aaa9543f5274cfa6cd7c526183aed3c",
+    "bountyId": "555",
+    "bountyIssuer": "0xfc5708cb64604dcf6f62de5d63a051ed577e10c1",
+    "title": "Minted",
+    "description": "I just minted",
+    "createdAt": "1797500733",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmaWnbmKE2XnrPRU6gsyxX4K1PkwVcuLcB5uc8wyMdaBPG",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71560601,
+   "logIndex": 26,
+   "tx": "0x3d4bc558d3942dd51fdaea8ff842fa8be5b16482c0a34b50e7896557cbf1cb69",
+   "ts": 1797502495,
+   "args": {
+    "id": "5469",
+    "issuer": "0x8a94ce73bea5620fe84e2ff5c0cbff667187437e",
+    "bountyId": "593",
+    "bountyIssuer": "0xaf43b029743d43bdb36a4f6c792a629d2db058e1",
+    "title": "One person out of frame",
+    "description": "In 1969, Michael Collins photographed the two places that held every other human alive — the lunar module Eagle with Armstrong and Aldrin aboard, and Earth with everyone else.\nhttps://science.nasa.gov/earth/earth-observatory/an-eagle-takes-off-for-home-145332/",
+    "createdAt": "1797502495",
+    "imageUri": "https://a5fg65gjrob3p5te6s67mgcc34.srv.us/as11-44-6642.png",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71582695,
+   "logIndex": 120,
+   "tx": "0x228f5642e8c9d172f70c347fb36e3c3d37dd291b63651e33a920ba000dd374dd",
+   "ts": 1797506914,
+   "args": {
+    "id": "5470",
+    "issuer": "0x9c1eec69c09da00335a068e926c48b3bc2cef64d",
+    "bountyId": "619",
+    "bountyIssuer": "0xf6455398289eb4d8b11f18aac4f8f8ab59eacf4e",
+    "title": "Weather today ",
+    "description": "Cloudy sky in the city ",
+    "createdAt": "1797506914",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmNXCPMqv5rYcr5YZwRcGSWgfV5opin7gXe6bxwKwFmVvj",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "BountyCreated",
+   "block": 71588514,
+   "logIndex": 103,
+   "tx": "0x90b728fdb51ba6746f724caffbb00f68274aa8b3503e89bc391490bd6a0d9144",
+   "ts": 1797508078,
+   "args": {
+    "id": "626",
+    "issuer": "0x7e0b399d57443219f37674f854cb396837a75659",
+    "title": "Capture the sunset Moment",
+    "description": "Your mission is to go outside, enjoy the moment, and capture a photo of the sunset or sunrise.\n\nRule: Must be a real photo taken by you. AI, fake pictures, or videos are not allowed.\n\nThe winner will be announced within 45 hours.",
+    "amount": "1200000000000000",
+    "createdAt": "1797508078",
+    "isOpenBounty": true,
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71590393,
+   "logIndex": 61,
+   "tx": "0x440eff32502c9a3ca3dc7cb96905986ebba60b4b6e609270859324fecf2941a9",
+   "ts": 1797508454,
+   "args": {
+    "id": "5471",
+    "issuer": "0x8f2d6752254fb6d25431b21469aa413a2362954e",
+    "bountyId": "619",
+    "bountyIssuer": "0xf6455398289eb4d8b11f18aac4f8f8ab59eacf4e",
+    "title": "House on stilts ",
+    "description": "The atmosphere during the day after the rain, this road was muddy, but now the weather is clear again and when I return to work ",
+    "createdAt": "1797508454",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/Qmde6Yj58YzyNFnks7ji9ALc2SJcp6T2j9KNWy6qH1U7yv",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71592521,
+   "logIndex": 67,
+   "tx": "0xc6cf3395ac570c316b5c2bfdb60123f4f67fc75de295d1e30ddd771ad9fbba2f",
+   "ts": 1797508879,
+   "args": {
+    "id": "5472",
+    "issuer": "0x83dd7bb0c7e5d49ee845099212bf0ee028f4ca73",
+    "bountyId": "626",
+    "bountyIssuer": "0x7e0b399d57443219f37674f854cb396837a75659",
+    "title": "Sunset moment captured just now",
+    "description": "Beautiful sunset over snowy trees",
+    "createdAt": "1797508879",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/Qma8hemQscUnGGaRBknYgMptswCo7bJ5bJnU2DY4FcZtyE",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71597871,
+   "logIndex": 37,
+   "tx": "0x16e5c76602f3068cfcf3659cc403e6c819f7e8db780ab2919564c76c415cc2fb",
+   "ts": 1797509949,
+   "args": {
+    "id": "5473",
+    "issuer": "0x9e6c590252af9ebb8c97c962e1fade65e5f23901",
+    "bountyId": "615",
+    "bountyIssuer": "0x07bd76c8f0a6d3c5b54780f30ebd5a612527b278",
+    "title": "POIDH-GOTCHI: Autonomous 8-bit Onchain Pet Powered by ChatEVM L1 × poidh",
+    "description": "Meet POIDH-GOTCHI — an autonomous 8-bit pixel Tamagotchi whose brain runs on ChatEVM (Ethereum L1) and whose food is live poidh bounty claims!\n\nLive App: https://poidh-gotchi.vercel.app\nGitHub Source: https://github.com/andryaoe/poidh-gotchi\n\nWhat it does:\n- Zero-click autonomous loop: automatically fetches live poidh claims, catches the claim title letters on the retro LCD screen, and reacts via ChatEVM eth_call on Ethereum Mainnet (with replay() L1 verification).\n- Switchable EVM Brain Personas: Gremlin, Philosopher, Art Critic, or Degen — plus custom L1 instructions & 8-bit seed-based synth audio.\n- Mini-games: Snack Catch (interactive arcade mode) & Gotchi Duel (1v1 L1 battle between poidh claims).\n- Auto-Bounty Idea Preview & Base Minting: turns your pet's ChatEVM mood into a ready-to-fund 0.001 ETH solo bounty on Base.\n- Gotchi Judge & Rank: evaluates claims using a 75% SHA-256 Hash-Match via ChatEVM L1 + 25% requirement score (with verification for POIDH-GOTCHI bounties and creator-finality disclaimer).\n- Social & Farcaster Ready: works as a Farcaster Mini App with one-click Share to Farcaster & X.\n\nBuilt with zero backend, pure HTML/CSS/JS, ChatEVM L1, and poidh v3.",
+    "createdAt": "1797509949",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmUvVWEEzjXEKBDnstYcfmX6ZoEgVLryoqw7h9tKsYAUDy",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 71598365,
+   "logIndex": 28,
+   "tx": "0x7e65b86ba95a9a33dfd3bc4ad4786059b3b289f4d2d617a7fdf68c291d4df45d",
+   "ts": 1797510048,
+   "args": {
+    "id": "5474",
+    "issuer": "0x9e6c590252af9ebb8c97c962e1fade65e5f23901",
+    "bountyId": "626",
+    "bountyIssuer": "0x7e0b399d57443219f37674f854cb396837a75659",
+    "title": "Sunset from my backyard",
+    "description": "my old pic. i still keep it cz i love it",
+    "createdAt": "1797510048",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmPpAKBYvemJ94eJqLudvL1LjZKq2MXaRe8nf41boY7Wke",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "BountyCreated",
+   "block": 71600160,
+   "logIndex": 195,
+   "tx": "0xaf189fda56efb6b576174fbe8f55a8ef538236e82e7421c89cca8bf8ad42d096",
+   "ts": 1797510407,
+   "args": {
+    "id": "627",
+    "issuer": "0x9e6c590252af9ebb8c97c962e1fade65e5f23901",
+    "title": "Feed POIDH-GOTCHI — \"if in doubt, pythia.\"",
+    "description": "POIDH-GOTCHI's Ethereum L1 brain (ChatEVM) just felt this mood:\n\"if in doubt, pythia.\"\n\nPet Quest (0.001 ETH on Base):\nSnap a photo of a real snack, coffee, or meal to feed POIDH-GOTCHI while it's in this mood!\n\nOnchain mood proof: ChatEVM replay(\"roast pythia:\", 0x250c2b90658337cb3e2166ef95d936d04193b3663f0c63c54b4f036fc666fe3c) on Ethereum Mainnet (0x3165Ad535cFde975687fcB1999a7b6F8E9b1C6D0).",
+    "amount": "1000000000000000",
+    "createdAt": "1797510407",
+    "isOpenBounty": false,
+    "round": "0"
+   }
   }
  ],
  "legacyEvents": [
@@ -150719,12 +151579,12 @@
   "claimCreated": 0
  },
  "completeness": {
-  "atBlock": 71481922,
-  "bountyCounter": 623,
-  "bountyCreatedEvents": 623,
+  "atBlock": 71611629,
+  "bountyCounter": 628,
+  "bountyCreatedEvents": 628,
   "bountyIdsMissing": [],
-  "claimCounter": 5439,
-  "claimCreatedEvents": 5438,
+  "claimCounter": 5475,
+  "claimCreatedEvents": 5474,
   "claimIdsMissing": [],
   "ok": true
  }

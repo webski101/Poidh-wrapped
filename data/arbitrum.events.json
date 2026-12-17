@@ -4,10 +4,10 @@
  "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
  "source": "etherscan-v2",
  "fromBlock": 416593974,
- "lastBlock": 533954782,
- "lastBlockTs": 1797455016,
+ "lastBlock": 534066227,
+ "lastBlockTs": 1797486698,
  "complete": false,
- "updatedAt": "2026-12-16T21:04:46.719Z",
+ "updatedAt": "2026-12-17T05:52:51.857Z",
  "events": [
   {
    "chain": "arbitrum",
@@ -24628,6 +24628,58 @@
     "weight": "8500000000000000",
     "round": "1"
    }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "ClaimAccepted",
+   "block": 533975897,
+   "logIndex": 2,
+   "tx": "0x3a6eab3e4368a76d57a8f1c257eb0dd407b5e7e7b610181d29c9344fb7faeb76",
+   "ts": 1797461042,
+   "args": {
+    "bountyId": "155",
+    "claimId": "755",
+    "claimIssuer": "0x8d2a253a5885806aa14e583c80c8833a904fb252",
+    "bountyIssuer": "0x7cccff608dda05bde58a28b6910ebc78aea1d4a3",
+    "bountyAmount": "11100000000000000",
+    "payout": "10822500000000000",
+    "fee": "277500000000000",
+    "round": "1"
+   }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "VotingResolved",
+   "block": 533975897,
+   "logIndex": 4,
+   "tx": "0x3a6eab3e4368a76d57a8f1c257eb0dd407b5e7e7b610181d29c9344fb7faeb76",
+   "ts": 1797461042,
+   "args": {
+    "bountyId": "155",
+    "claimId": "755",
+    "passed": true,
+    "yes": "11100000000000000",
+    "no": "0",
+    "round": "1"
+   }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "BountyCreated",
+   "block": 533981717,
+   "logIndex": 2,
+   "tx": "0x619cdaa1a6ec89f2f9dd5a5a07135dc2a2db0534cd00b0739555961f8565fb20",
+   "ts": 1797462679,
+   "args": {
+    "id": "170",
+    "issuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "poidh on air with Stephen A. Smith 🎙️",
+    "description": "[Stephen A. Smith](https://x.com/stephenasmith) is taking calls tonight on his SiriusXM show, Straight Shooter, and I want someone from the poidh community to get on the air!\n\nTonight's topic:\n\n> When it comes to politics, who has YOUR attention right now: President Trump or the upcoming 120th Congress? I want to hear from YOU! Call in tonight and tell me WHY!\n\n### How to win\n\n1. Call into the show at **866-967-6887**.\n2. Get on the air with Stephen A. Smith.\n3. Start your appearance by saying **\"this is for poidh\"** (pronounced \"poyd\").\n4. Give a legitimate, thoughtful take on tonight's topic.\n\nI don't care which side of the political aisle you're on, just make it a good conversation!\n\n### Show details\n\n📞 866-967-6887\n📻 SiriusXM POTUS Channel 124\n🗓️ Wednesday, December 16th\n⏰ 6–8 PM ET (3–5 PM PT)\n\n### How to submit your claim\n\n1. Get a recording of your on-air appearance, including both the poidh shoutout and your actual take.\n2. Post the clip publicly on X and tag [@kennyistyping](https://x.com/kennyistyping).\n3. Submit a claim here on poidh with a screenshot from the show (if you can find one) or a screenshot of your X post.\n4. Include a link to your X post in the claim description.\n\nSimply calling in, getting put on hold, or speaking with a producer doesn't count. You must make it onto the live broadcast.\n\n**First legit claim wins.**\n\nGood luck 🫡",
+    "amount": "15000000000000000",
+    "createdAt": "1797462679",
+    "isOpenBounty": true,
+    "round": "0"
+   }
   }
  ],
  "legacyEvents": [
@@ -25113,15 +25165,15 @@
  "crossCheck": {
   "source": "rpc:arb1.arbitrum.io",
   "fromBlock": 416593974,
-  "toBlock": 533954782,
-  "primary": 1409,
-  "secondary": 1409,
+  "toBlock": 534066227,
+  "primary": 1412,
+  "secondary": 1412,
   "ok": true
  },
  "completeness": {
-  "atBlock": 533954782,
-  "bountyCounter": 170,
-  "bountyCreatedEvents": 170,
+  "atBlock": 534066227,
+  "bountyCounter": 171,
+  "bountyCreatedEvents": 171,
   "bountyIdsMissing": [],
   "claimCounter": 763,
   "claimCreatedEvents": 762,

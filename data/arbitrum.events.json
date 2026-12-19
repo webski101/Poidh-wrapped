@@ -4,10 +4,10 @@
  "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
  "source": "etherscan-v2",
  "fromBlock": 416593974,
- "lastBlock": 534680255,
- "lastBlockTs": 1797657126,
+ "lastBlock": 534766312,
+ "lastBlockTs": 1797682021,
  "complete": false,
- "updatedAt": "2026-12-19T05:13:16.607Z",
+ "updatedAt": "2026-12-19T12:08:11.498Z",
  "events": [
   {
    "chain": "arbitrum",
@@ -24718,6 +24718,25 @@
     "user": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
     "amount": "15000000000000000"
    }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "ClaimCreated",
+   "block": 534691717,
+   "logIndex": 4,
+   "tx": "0xa660355577cd99a2d44af5ede783c4fc1c53ac0a98727d276a7ee2899b46ede0",
+   "ts": 1797660584,
+   "args": {
+    "id": "763",
+    "issuer": "0x9a6c3498bdc8d02c9d8946af8e0be34263c6eaae",
+    "bountyId": "169",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "Foam ball ornament..🎄",
+    "description": "I saw this at the mall, on one of the fanciest store’s Christmas tree.\n \nThe rest of the tree actually looked pretty nice, but seeing the giant out of place Styrofoam ball made me remember this bounty, & I had to grab a pic to share here!!😅\n(I guess it’s supposed to be a snowball, but it’s sooo oversized!)⛄️",
+    "createdAt": "1797660584",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmYzVZg5CF9djoDyoJeCKnELVXBCjK5LBuupc2GDcK3fJT",
+    "round": "0"
+   }
   }
  ],
  "legacyEvents": [
@@ -25203,18 +25222,18 @@
  "crossCheck": {
   "source": "rpc:arb1.arbitrum.io",
   "fromBlock": 416593974,
-  "toBlock": 534680255,
-  "primary": 1415,
-  "secondary": 1415,
+  "toBlock": 534766312,
+  "primary": 1416,
+  "secondary": 1416,
   "ok": true
  },
  "completeness": {
-  "atBlock": 534680255,
+  "atBlock": 534766312,
   "bountyCounter": 171,
   "bountyCreatedEvents": 171,
   "bountyIdsMissing": [],
-  "claimCounter": 763,
-  "claimCreatedEvents": 762,
+  "claimCounter": 764,
+  "claimCreatedEvents": 763,
   "claimIdsMissing": [],
   "ok": true
  }

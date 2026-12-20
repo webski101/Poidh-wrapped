@@ -4,10 +4,10 @@
  "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
  "source": "etherscan-v2",
  "fromBlock": 416593974,
- "lastBlock": 534880210,
- "lastBlockTs": 1797715082,
+ "lastBlock": 534973321,
+ "lastBlockTs": 1797742752,
  "complete": false,
- "updatedAt": "2026-12-19T21:19:16.661Z",
+ "updatedAt": "2026-12-20T05:00:22.791Z",
  "events": [
   {
    "chain": "arbitrum",
@@ -24737,6 +24737,44 @@
     "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmYzVZg5CF9djoDyoJeCKnELVXBCjK5LBuupc2GDcK3fJT",
     "round": "0"
    }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "ClaimCreated",
+   "block": 534885081,
+   "logIndex": 35,
+   "tx": "0x1e3d5df9358627153076bd90b856cdee4053c6bdb8b79356a73befb6bfb9e8dd",
+   "ts": 1797716549,
+   "args": {
+    "id": "764",
+    "issuer": "0x98bb6321aa10562ba458e9e449485a9d93520263",
+    "bountyId": "169",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "Instant noodles",
+    "description": "Instant noodles",
+    "createdAt": "1797716549",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmcZJ5ZUysyJya4CYT61KFRzgPqD86pzcawkWPu8KvL9B8",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "ClaimCreated",
+   "block": 534958863,
+   "logIndex": 2,
+   "tx": "0xa111a5afe8bab627d9643b3cbdf61ee3a8e1ebee6a1dc85be9b0a7094bf014d0",
+   "ts": 1797738454,
+   "args": {
+    "id": "765",
+    "issuer": "0x9a6c3498bdc8d02c9d8946af8e0be34263c6eaae",
+    "bountyId": "169",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": " It’s cute but…",
+    "description": "This one I think was a thrift store score!\nIt has a certain charm but also feels a little but thrown together with the base not really matching the vibe of the other materials and artistic style..",
+    "createdAt": "1797738454",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmVGV7RvmkNYn8XBQmV7RwWAnMpk4P23JVq9rTewYtfwPY",
+    "round": "0"
+   }
   }
  ],
  "legacyEvents": [
@@ -25222,18 +25260,18 @@
  "crossCheck": {
   "source": "rpc:arb1.arbitrum.io",
   "fromBlock": 416593974,
-  "toBlock": 534880210,
-  "primary": 1416,
-  "secondary": 1416,
+  "toBlock": 534973321,
+  "primary": 1418,
+  "secondary": 1418,
   "ok": true
  },
  "completeness": {
-  "atBlock": 534880210,
+  "atBlock": 534973321,
   "bountyCounter": 171,
   "bountyCreatedEvents": 171,
   "bountyIdsMissing": [],
-  "claimCounter": 764,
-  "claimCreatedEvents": 763,
+  "claimCounter": 766,
+  "claimCreatedEvents": 765,
   "claimIdsMissing": [],
   "ok": true
  }

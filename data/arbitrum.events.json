@@ -4,10 +4,10 @@
  "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
  "source": "etherscan-v2",
  "fromBlock": 416593974,
- "lastBlock": 535273699,
- "lastBlockTs": 1797831583,
+ "lastBlock": 535396719,
+ "lastBlockTs": 1797866467,
  "complete": false,
- "updatedAt": "2026-12-21T05:40:52.860Z",
+ "updatedAt": "2026-12-21T15:22:14.137Z",
  "events": [
   {
    "chain": "arbitrum",
@@ -25260,13 +25260,13 @@
  "crossCheck": {
   "source": "rpc:arb1.arbitrum.io",
   "fromBlock": 416593974,
-  "toBlock": 535273699,
+  "toBlock": 535396719,
   "primary": 1418,
   "secondary": 1418,
   "ok": true
  },
  "completeness": {
-  "atBlock": 535273699,
+  "atBlock": 535396719,
   "bountyCounter": 171,
   "bountyCreatedEvents": 171,
   "bountyIdsMissing": [],

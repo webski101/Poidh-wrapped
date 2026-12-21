@@ -4,10 +4,10 @@
  "contract": "0xe731dfadbff20542e10d09d26fc71445c70d4232",
  "source": "etherscan-v2",
  "fromBlock": 24136053,
- "lastBlock": 26676719,
- "lastBlockTs": 1797831503,
+ "lastBlock": 26679612,
+ "lastBlockTs": 1797866375,
  "complete": false,
- "updatedAt": "2026-12-21T05:40:51.389Z",
+ "updatedAt": "2026-12-21T15:22:12.259Z",
  "events": [
   {
    "chain": "mainnet",
@@ -13924,6 +13924,25 @@
     "latestBountyBalance": "118000000000000000",
     "round": "0"
    }
+  },
+  {
+   "chain": "mainnet",
+   "name": "ClaimCreated",
+   "block": 26678709,
+   "logIndex": 887,
+   "tx": "0x0218bf850465399c93f028459454b950572ce2f0cca010120e7038f283a0e450",
+   "ts": 1797855527,
+   "args": {
+    "id": "433",
+    "issuer": "0xd34f10e24ecce7b943aaa859460d7cd5c6e50f60",
+    "bountyId": "53",
+    "bountyIssuer": "0x4200ac338555e25b20c8fe82ac02a5c8d4e5a5b4",
+    "title": "The window you looked out of most in 2026 🪟 (Base #1625)",
+    "description": "Entry for Best Bounty (December 2026): https://poidh.xyz/base/bounty/1625 (posted 21 Dec 2026, 0.0015 ETH, solo).\n\nThe ask: one photo of the view you looked out at most this year, taken this week, plus 1-3 sentences about something you watched happen out there in 2026. Anyone with a phone can do it in a minute, anywhere in the world, so the claims become a gallery of windows onto other people's years. Real photos only, with privacy rules built in (no addresses, plates or people who did not agree). Claims close 31 Dec 23:59 UTC.",
+    "createdAt": "1797855527",
+    "imageUri": "https://files.catbox.moe/trg5ag.png",
+    "round": "0"
+   }
   }
  ],
  "legacyEvents": [],
@@ -13932,12 +13951,12 @@
   "claimCreated": 0
  },
  "completeness": {
-  "atBlock": 26676719,
+  "atBlock": 26679612,
   "bountyCounter": 57,
   "bountyCreatedEvents": 57,
   "bountyIdsMissing": [],
-  "claimCounter": 433,
-  "claimCreatedEvents": 432,
+  "claimCounter": 434,
+  "claimCreatedEvents": 433,
   "claimIdsMissing": [],
   "ok": true
  }

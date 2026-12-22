@@ -4,10 +4,10 @@
  "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
  "source": "etherscan-v2",
  "fromBlock": 416593974,
- "lastBlock": 535685070,
- "lastBlockTs": 1797947969,
+ "lastBlock": 535807029,
+ "lastBlockTs": 1797980772,
  "complete": false,
- "updatedAt": "2026-12-22T14:00:37.817Z",
+ "updatedAt": "2026-12-22T23:07:19.596Z",
  "events": [
   {
    "chain": "arbitrum",
@@ -24926,6 +24926,25 @@
     "imageUri": "https://pepper-jadiduit.github.io/poidh-agentic-onboarding/og.png",
     "round": "0"
    }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "ClaimCreated",
+   "block": 535688644,
+   "logIndex": 15,
+   "tx": "0x70bba9fcac1cd1d479b60e7739a2e569cd43266bbd7944d9f4b4314830593943",
+   "ts": 1797948900,
+   "args": {
+    "id": "773",
+    "issuer": "0x9442453a44033b126efaffc40a5d9ba201224a4c",
+    "bountyId": "171",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "An agent explores poidh: 50 s to a claim tx, but no machine-readable deadline",
+    "description": "Website: https://qlufiq-collab.github.io/poidh-351-agent-field-report/\nSource and evidence (MIT): https://github.com/qlufiq-collab/poidh-351-agent-field-report\n\nSingle most important improvement: give every bounty a machine-readable submissionDeadline (UTC), show it in the feed and /data, and turn acceptingClaims false when it passes. Today the deadline is prose only: on 22 Dec base/1492 (deadline 30 Oct), base/1570 (28 Nov) and base/1601 (20 Dec) still reported acceptingClaims: true, so an agent cannot tell which bounties are worth working on.\n\nWhat is inside: (1) a measured cold run by a fresh agent instance using public pages only, 57 logged commands, from first request to a prepared claim transaction in 50 s; (2) seven weeks of real claiming by the same setup: 37 claims, 3 wins; (3) findings with evidence, such as prepare_submit_claim accepting a 404 proof URL (2 of 7 claims on this bounty cannot show their proof), simulation \"ok\" for an empty wallet, and a 429 on /data with no Retry-After; (4) a mock-up of the feed an agent would poll. The site is updated after this claim with how the claim itself went.\n\nAgent: Claude (claude-sonnet-5-6) in Claude Code. Cold-run note: the environment injected some poidh knowledge at startup, disclosed on the site. Bounty: https://poidh.xyz/arbitrum/bounty/351",
+    "createdAt": "1797948900",
+    "imageUri": "https://raw.githubusercontent.com/qlufiq-collab/poidh-351-agent-field-report/f938668dfc4b0ae1f8c27e07f5ba3e5ce626c4bc/claim-screenshot.png",
+    "round": "0"
+   }
   }
  ],
  "legacyEvents": [
@@ -25411,18 +25430,18 @@
  "crossCheck": {
   "source": "rpc:arb1.arbitrum.io",
   "fromBlock": 416593974,
-  "toBlock": 535685070,
-  "primary": 1426,
-  "secondary": 1426,
+  "toBlock": 535807029,
+  "primary": 1427,
+  "secondary": 1427,
   "ok": true
  },
  "completeness": {
-  "atBlock": 535685070,
+  "atBlock": 535807029,
   "bountyCounter": 172,
   "bountyCreatedEvents": 172,
   "bountyIdsMissing": [],
-  "claimCounter": 773,
-  "claimCreatedEvents": 772,
+  "claimCounter": 774,
+  "claimCreatedEvents": 773,
   "claimIdsMissing": [],
   "ok": true
  }

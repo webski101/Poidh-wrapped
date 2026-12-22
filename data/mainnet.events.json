@@ -4,10 +4,10 @@
  "contract": "0xe731dfadbff20542e10d09d26fc71445c70d4232",
  "source": "etherscan-v2",
  "fromBlock": 24136053,
- "lastBlock": 26686387,
- "lastBlockTs": 1797947879,
+ "lastBlock": 26689109,
+ "lastBlockTs": 1797980687,
  "complete": false,
- "updatedAt": "2026-12-22T14:00:36.079Z",
+ "updatedAt": "2026-12-22T23:07:18.060Z",
  "events": [
   {
    "chain": "mainnet",
@@ -14025,6 +14025,36 @@
     "imageUri": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzE1Ij48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMxNSIgZmlsbD0iIzAwMCIvPjxnIGZpbGw9IiMzZjYiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMjAiPjx0ZXh0IHg9IjI4IiB5PSI2NCI+Jmd0OyB3aGF0IGlzIEV0aGVyZXVtIHRvIHlvdT88L3RleHQ+PHRleHQgeD0iMjgiIHk9IjE0MCI+YSBsaWUgaXMgYSBsb2FuIGZyb20geW91ciBmdXR1cmUgc2VsZi4gaXQ8L3RleHQ+PHRleHQgeD0iMjgiIHk9IjE3MiI+Y29tZXMgZHVlLjwvdGV4dD48dGV4dCB4PSIyOCIgeT0iMjgyIiBmb250LXNpemU9IjE0IiBmaWxsPSIjMWE4ZjNjIj5jaGF0ZXZtIHggcG9pZGggwrcgcHl0aGlhIMK3IGJvdW50eSAjNTc8L3RleHQ+PC9nPjwvc3ZnPg==",
     "round": "0"
    }
+  },
+  {
+   "chain": "mainnet",
+   "name": "ClaimAccepted",
+   "block": 26687570,
+   "logIndex": 1212,
+   "tx": "0x8a902add3e11586133dc11cf0db9444e3010b1ae463acbd3a74dd643f945296b",
+   "ts": 1797962123,
+   "args": {
+    "bountyId": "57",
+    "claimId": "435",
+    "claimIssuer": "0x6e702fb6932f7dbf089e51148671a07bbe3b543d",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "bountyAmount": "2000000000000000",
+    "payout": "1950000000000000",
+    "fee": "50000000000000",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "mainnet",
+   "name": "Withdrawal",
+   "block": 26687653,
+   "logIndex": 174,
+   "tx": "0x4c455ca1ba4ba3503437f1c28d2d7139caa127c936b86c32e715967c58ce4cc7",
+   "ts": 1797963119,
+   "args": {
+    "user": "0x6e702fb6932f7dbf089e51148671a07bbe3b543d",
+    "amount": "1950000000000000"
+   }
   }
  ],
  "legacyEvents": [],
@@ -14033,7 +14063,7 @@
   "claimCreated": 0
  },
  "completeness": {
-  "atBlock": 26686387,
+  "atBlock": 26689109,
   "bountyCounter": 58,
   "bountyCreatedEvents": 58,
   "bountyIdsMissing": [],

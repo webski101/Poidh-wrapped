@@ -4,10 +4,10 @@
  "contract": "0xe731dfadbff20542e10d09d26fc71445c70d4232",
  "source": "etherscan-v2",
  "fromBlock": 24136053,
- "lastBlock": 26679612,
- "lastBlockTs": 1797866375,
+ "lastBlock": 26682378,
+ "lastBlockTs": 1797899639,
  "complete": false,
- "updatedAt": "2026-12-21T15:22:12.259Z",
+ "updatedAt": "2026-12-22T00:36:35.116Z",
  "events": [
   {
    "chain": "mainnet",
@@ -13943,6 +13943,50 @@
     "imageUri": "https://files.catbox.moe/trg5ag.png",
     "round": "0"
    }
+  },
+  {
+   "chain": "mainnet",
+   "name": "RefundClaimed",
+   "block": 26679780,
+   "logIndex": 873,
+   "tx": "0x5ec5b72460164903b7238391e3367d2606543ef639b8b3a51fb6d355a4018ad7",
+   "ts": 1797868391,
+   "args": {
+    "bountyId": "11",
+    "participant": "0x9fd25b6be40aecea5eb5eceea31d6c0ac9c83e11",
+    "amount": "400000000000000",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "mainnet",
+   "name": "Withdrawal",
+   "block": 26679782,
+   "logIndex": 349,
+   "tx": "0x8344e72e20bbb85232628d8713e9d6734b89c0a02db41250bbb66c61fb08745a",
+   "ts": 1797868415,
+   "args": {
+    "user": "0x9fd25b6be40aecea5eb5eceea31d6c0ac9c83e11",
+    "amount": "400000000000000"
+   }
+  },
+  {
+   "chain": "mainnet",
+   "name": "BountyCreated",
+   "block": 26681823,
+   "logIndex": 60,
+   "tx": "0x614fc4e7b51e02d6846a4bfdd7e6d802f5e44ef4b86d637d0fd2596c46e2a9fd",
+   "ts": 1797892979,
+   "args": {
+    "id": "57",
+    "issuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "ask chatevm: what is Ethereum to you?",
+    "description": "Asked through Pythia (https://pythia-1601.vercel.app). Anyone can wake Pythia: a contract runs ChatEVM onchain and files its answer here as a claim. Accept the reading you like.",
+    "amount": "2000000000000000",
+    "createdAt": "1797892979",
+    "isOpenBounty": false,
+    "round": "0"
+   }
   }
  ],
  "legacyEvents": [],
@@ -13951,9 +13995,9 @@
   "claimCreated": 0
  },
  "completeness": {
-  "atBlock": 26679612,
-  "bountyCounter": 57,
-  "bountyCreatedEvents": 57,
+  "atBlock": 26682378,
+  "bountyCounter": 58,
+  "bountyCreatedEvents": 58,
   "bountyIdsMissing": [],
   "claimCounter": 434,
   "claimCreatedEvents": 433,

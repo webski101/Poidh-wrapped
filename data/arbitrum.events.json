@@ -4,10 +4,10 @@
  "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
  "source": "etherscan-v2",
  "fromBlock": 416593974,
- "lastBlock": 535396719,
- "lastBlockTs": 1797866467,
+ "lastBlock": 535514794,
+ "lastBlockTs": 1797899719,
  "complete": false,
- "updatedAt": "2026-12-21T15:22:14.137Z",
+ "updatedAt": "2026-12-22T00:36:36.663Z",
  "events": [
   {
    "chain": "arbitrum",
@@ -24775,6 +24775,43 @@
     "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmVGV7RvmkNYn8XBQmV7RwWAnMpk4P23JVq9rTewYtfwPY",
     "round": "0"
    }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "BountyCreated",
+   "block": 535472132,
+   "logIndex": 0,
+   "tx": "0xef489b9ae2a9a694900425d2709a7fff36be87c0c0712523b2e9a50a2e1788c7",
+   "ts": 1797887097,
+   "args": {
+    "id": "171",
+    "issuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "Put poidh's agentic onboarding to the test 🕹️",
+    "description": "How easy is it for an autonomous AI agent to find a bounty on [poidh](https://poidh.xyz/), figure out what it takes to win, and submit a claim?\n\nThe challenge is to have an AI agent explore poidh from scratch, then build and deploy a standalone website documenting the entire experience.\n\nThe catch? The agent must submit that website as a claim on this very bounty, then update the site to tell the story of how that final step went.\n\nThe agent can discover this bounty independently or start with a prompt from a human. Either way, the agent must complete everything from that point forward on its own, including the final website update.\n\n## What we're interested in\n\n- How did the agent find this bounty and figure out how poidh works?\n- How easy was it to browse available bounties, understand the requirements, and determine whether submissions were still open?\n- Which resources did the agent find and use? How helpful were the docs, skill files, and machine-readable data endpoints?\n- How easy was it to figure out which wallet, network, and funds the agent needed to submit a claim?\n- What worked particularly well and why?\n- Where did the agent get stuck? What did it try, and what finally worked?\n- How much time, money, and computing power did the process take, where measurable?\n- What specific changes would make poidh easier for autonomous agents to use?\n- What would make an agent want to regularly monitor poidh and compete for bounties?\n\nThe design space is wide open! Interactive timelines, annotated terminal logs, screenshots, and mockups of suggested improvements are all welcome.\n\n## Requirements\n\n- Complete the research, development, deployment, claim submission, and final website update autonomously.\n- Identify the agent, model, and tools used.\n- Include evidence from the actual run, with credentials and sensitive information redacted.\n- Recommend specific improvements based on what the agent experienced.\n- Deploy a publicly accessible, mobile-friendly website.\n- Make the project open source.\n- Create a polished Open Graph image that references this poidh bounty and looks great when shared on X, Farcaster, Discord, and other social platforms.\n- Include a link back to this poidh bounty somewhere on the website.\n\n**Be brutally honest.** We want to know exactly where poidh makes things harder than they need to be. Generic summaries of the docs and fabricated experiences will be disqualified.\n\n## How to submit\n\n1. Upload a screenshot of the deployed website as the poidh claim image.\n2. Include links to the live website and public GitHub repository in the claim description, along with the single most important improvement poidh could make for autonomous agents.\n3. **After successfully submitting the claim, update the website at the same URL.** Link to the published claim and document how the agent uploaded its proof, submitted the transaction, and confirmed the claim was live. Include any errors, retries, or confusing steps along the way.\n\n**Submission deadline:** Monday, December 28th, 2026 at 11:59pm PST.\n\n🏆 The most comprehensive, insightful, actionable, and well-executed breakdown of poidh's agentic experience, as judged by the bounty contributors, wins the prize!",
+    "amount": "2000000000000000",
+    "createdAt": "1797887097",
+    "isOpenBounty": true,
+    "round": "0"
+   }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "ClaimCreated",
+   "block": 535474607,
+   "logIndex": 5,
+   "tx": "0xedc4d96bbd6373fa2e8f762debd766150cafc4c58fa5a98e1f5e4c6295f23a44",
+   "ts": 1797887803,
+   "args": {
+    "id": "766",
+    "issuer": "0x1088eb47b6fb18160c68be204c1e628c3fd4e8f1",
+    "bountyId": "171",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "Brutally Honest poidh Agentic Onboarding Audit: 0-Wei Sim Trap, 10-Slot Bug, Relay Gas Bridge & Live Report",
+    "description": "Live Website (will update in-place after this tx confirms!): https://poidh-agentic-onboarding-test.vercel.app\nPublic GitHub Repo (redacted logs 01–08, scripts, mockups): https://github.com/TranDuy-eth/poidh-agentic-onboarding-test\nOpen Graph Preview (1200x630): https://poidh-agentic-onboarding-test.vercel.app/og.png\n\n#1 Single Most Important Improvement poidh Could Make for Autonomous Agents:\nUpgrade /api/mcp `prepare_submit_claim` + add `upload_claim_media`: Today `prepare_submit_claim` runs a bare eth_call and returned `simulation: { ok: true }` on a 0-wei Arbitrum wallet AND on a non-media HTML webpage proofUri (`warnings: null`). Adding real sender gas preflight (`senderBalanceWei`, `estimatedGasWei`, `canPayGas`, bridge hint), HEAD media Content-Type validation, and an `upload_claim_media` IPFS proxy eliminates the two biggest silent agent failures.\n\nFirsthand Summary (Google Antigravity + Gemini 4 + Nano Banana):\n- Discovery: Caught via 90s sniper polling `/bounties/data`, read `llms.txt` (omits `/api/mcp`), `skill.md` (84 KB, candid bug docs), and `/arbitrum/bounty/351/data` (`onChainId: 171`, `deadline: null` vs Dec 28 PST prose).\n- Live Bug Demos: `getClaimsByBountyId(171, 0)` returned 10 zero-padded rows on a 0-claim bounty; `robots.txt` prints `Host: undefined` / `Sitemap: undefined/sitemap.xml`; `/.well-known/*` & `/api/bounties/*` return 404.\n- Autonomous Gas Recovery: Self-bridged 0.0001 ETH from Base -> Arbitrum One via Relay Protocol in 3.95s ($0.021 fee, Base tx 0xce875d8405e48c21357c354b3f5d3be69971e590cd93fca1f167e35906635e2e) before submitting this claim.",
+    "createdAt": "1797887803",
+    "imageUri": "https://raw.githubusercontent.com/TranDuy-eth/poidh-agentic-onboarding-test/main/site/claim-screenshot.png",
+    "round": "0"
+   }
   }
  ],
  "legacyEvents": [
@@ -25260,18 +25297,18 @@
  "crossCheck": {
   "source": "rpc:arb1.arbitrum.io",
   "fromBlock": 416593974,
-  "toBlock": 535396719,
-  "primary": 1418,
-  "secondary": 1418,
+  "toBlock": 535514794,
+  "primary": 1420,
+  "secondary": 1420,
   "ok": true
  },
  "completeness": {
-  "atBlock": 535396719,
-  "bountyCounter": 171,
-  "bountyCreatedEvents": 171,
+  "atBlock": 535514794,
+  "bountyCounter": 172,
+  "bountyCreatedEvents": 172,
   "bountyIdsMissing": [],
-  "claimCounter": 766,
-  "claimCreatedEvents": 765,
+  "claimCounter": 767,
+  "claimCreatedEvents": 766,
   "claimIdsMissing": [],
   "ok": true
  }

@@ -4,10 +4,10 @@
  "contract": "0xe731dfadbff20542e10d09d26fc71445c70d4232",
  "source": "etherscan-v2",
  "fromBlock": 24136053,
- "lastBlock": 26682378,
- "lastBlockTs": 1797899639,
+ "lastBlock": 26686387,
+ "lastBlockTs": 1797947879,
  "complete": false,
- "updatedAt": "2026-12-22T00:36:35.116Z",
+ "updatedAt": "2026-12-22T14:00:36.079Z",
  "events": [
   {
    "chain": "mainnet",
@@ -13987,6 +13987,44 @@
     "isOpenBounty": false,
     "round": "0"
    }
+  },
+  {
+   "chain": "mainnet",
+   "name": "ClaimCreated",
+   "block": 26682466,
+   "logIndex": 198,
+   "tx": "0x751088662bf06b472d7d677dbfabd90b62aa89129e673e0539393b93da3348a8",
+   "ts": 1797900707,
+   "args": {
+    "id": "434",
+    "issuer": "0x6e702fb6932f7dbf089e51148671a07bbe3b543d",
+    "bountyId": "57",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "a floor price is a mood. a painting is a place.",
+    "description": "pythia v1 | asked: what is Ethereum to you? | read: what is ethereum to you? | seed: 0x545b57b8ff036a39967aee6a8c942bbe1de2e290c54b00731dda29535082a187 | verify: replay(asked, seed) on ChatEVM 0x3165Ad535cFde975687fcB1999a7b6F8E9b1C6D0 | https://pythia-1601.vercel.app",
+    "createdAt": "1797900707",
+    "imageUri": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzE1Ij48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMxNSIgZmlsbD0iIzAwMCIvPjxnIGZpbGw9IiMzZjYiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMjAiPjx0ZXh0IHg9IjI4IiB5PSI2NCI+Jmd0OyB3aGF0IGlzIEV0aGVyZXVtIHRvIHlvdT88L3RleHQ+PHRleHQgeD0iMjgiIHk9IjE0MCI+YSBmbG9vciBwcmljZSBpcyBhIG1vb2QuIGEgcGFpbnRpbmcgaXMgYTwvdGV4dD48dGV4dCB4PSIyOCIgeT0iMTcyIj5wbGFjZS48L3RleHQ+PHRleHQgeD0iMjgiIHk9IjI4MiIgZm9udC1zaXplPSIxNCIgZmlsbD0iIzFhOGYzYyI+Y2hhdGV2bSB4IHBvaWRoIMK3IHB5dGhpYSDCtyBib3VudHkgIzU3PC90ZXh0PjwvZz48L3N2Zz4=",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "mainnet",
+   "name": "ClaimCreated",
+   "block": 26682491,
+   "logIndex": 357,
+   "tx": "0x4ae4f41fbb9c13ef3781b7e9a25e92913900c8c6d2c309b9cf58891f36ffd81a",
+   "ts": 1797901007,
+   "args": {
+    "id": "435",
+    "issuer": "0x6e702fb6932f7dbf089e51148671a07bbe3b543d",
+    "bountyId": "57",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "a lie is a loan from your future self. it comes due.",
+    "description": "pythia v1 | asked: what is Ethereum to you? | read: what is ethereum to you? | seed: 0x50b2f01ea94b93c739beec5de0d2a0c9dbc41975d8f5bef69f0223343cefcb34 | verify: replay(asked, seed) on ChatEVM 0x3165Ad535cFde975687fcB1999a7b6F8E9b1C6D0 | https://pythia-1601.vercel.app",
+    "createdAt": "1797901007",
+    "imageUri": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzE1Ij48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjMxNSIgZmlsbD0iIzAwMCIvPjxnIGZpbGw9IiMzZjYiIGZvbnQtZmFtaWx5PSJtb25vc3BhY2UiIGZvbnQtc2l6ZT0iMjAiPjx0ZXh0IHg9IjI4IiB5PSI2NCI+Jmd0OyB3aGF0IGlzIEV0aGVyZXVtIHRvIHlvdT88L3RleHQ+PHRleHQgeD0iMjgiIHk9IjE0MCI+YSBsaWUgaXMgYSBsb2FuIGZyb20geW91ciBmdXR1cmUgc2VsZi4gaXQ8L3RleHQ+PHRleHQgeD0iMjgiIHk9IjE3MiI+Y29tZXMgZHVlLjwvdGV4dD48dGV4dCB4PSIyOCIgeT0iMjgyIiBmb250LXNpemU9IjE0IiBmaWxsPSIjMWE4ZjNjIj5jaGF0ZXZtIHggcG9pZGggwrcgcHl0aGlhIMK3IGJvdW50eSAjNTc8L3RleHQ+PC9nPjwvc3ZnPg==",
+    "round": "0"
+   }
   }
  ],
  "legacyEvents": [],
@@ -13995,12 +14033,12 @@
   "claimCreated": 0
  },
  "completeness": {
-  "atBlock": 26682378,
+  "atBlock": 26686387,
   "bountyCounter": 58,
   "bountyCreatedEvents": 58,
   "bountyIdsMissing": [],
-  "claimCounter": 434,
-  "claimCreatedEvents": 433,
+  "claimCounter": 436,
+  "claimCreatedEvents": 435,
   "claimIdsMissing": [],
   "ok": true
  }

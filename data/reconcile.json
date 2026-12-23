@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-23T13:54:03.330Z",
+ "generatedAt": "2026-12-23T23:00:54.637Z",
  "source": "https://poidh.xyz/account/{address}/data",
  "scope": "v3, v2 and interim contracts on Ethereum, Arbitrum and Base; items created 2026-01-01..2026-12-31 UTC and no later than each chain's snapshot block",
  "snapshotCutoff": {
-  "mainnet": "2026-12-23T13:47:23.000Z",
-  "arbitrum": "2026-12-23T13:48:48.000Z",
-  "base": "2026-12-23T13:49:44.000Z"
+  "mainnet": "2026-12-23T22:54:11.000Z",
+  "arbitrum": "2026-12-23T22:55:40.000Z",
+  "base": "2026-12-23T22:56:37.000Z"
  },
  "wallets": 50,
  "walletsFetched": 50,
@@ -60,7 +60,7 @@
  "results": [
   {
    "address": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
-   "eventCount": 641,
+   "eventCount": 642,
    "allMatch": false,
    "fields": {
     "posted": {
@@ -79,8 +79,8 @@
      "onlyTheirs": []
     },
     "funded": {
-     "ours": 158,
-     "theirs": 152,
+     "ours": 159,
+     "theirs": 153,
      "match": false,
      "onlyOurs": [
       "arbitrum:144",
@@ -111,8 +111,8 @@
      "onlyTheirs": []
     },
     "fundedEthWei": {
-     "ours": "378450000000000000",
-     "theirs": "378350000000000000",
+     "ours": "379450000000000000",
+     "theirs": "379350000000000000",
      "match": false
     }
    },
@@ -265,7 +265,7 @@
   },
   {
    "address": "0x4200ac338555e25b20c8fe82ac02a5c8d4e5a5b4",
-   "eventCount": 512,
+   "eventCount": 513,
    "allMatch": false,
    "fields": {
     "posted": {
@@ -276,8 +276,8 @@
      "onlyTheirs": []
     },
     "funded": {
-     "ours": 214,
-     "theirs": 207,
+     "ours": 215,
+     "theirs": 208,
      "match": false,
      "onlyOurs": [
       "arbitrum:107",
@@ -305,8 +305,8 @@
      "onlyTheirs": []
     },
     "fundedEthWei": {
-     "ours": "1503770000000000000",
-     "theirs": "1503770000000000000",
+     "ours": "1504770000000000000",
+     "theirs": "1504770000000000000",
      "match": true
     }
    },
@@ -2970,7 +2970,7 @@
   },
   {
    "address": "0x9a6c3498bdc8d02c9d8946af8e0be34263c6eaae",
-   "eventCount": 37,
+   "eventCount": 38,
    "allMatch": true,
    "fields": {
     "posted": {
@@ -2988,8 +2988,8 @@
      "onlyTheirs": []
     },
     "claimsSubmitted": {
-     "ours": 30,
-     "theirs": 30,
+     "ours": 31,
+     "theirs": 31,
      "match": true,
      "onlyOurs": [],
      "onlyTheirs": []

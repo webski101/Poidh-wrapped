@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T23:09:16.075Z",
+ "generatedAt": "2026-12-23T06:02:16.642Z",
  "window": {
   "from": "2026-01-01T00:00:00Z",
   "to": "2026-12-31T23:59:59Z"
@@ -9,8 +9,8 @@
    "contract": "0xe731dfadbff20542e10d09d26fc71445c70d4232",
    "source": "etherscan-v2",
    "fromBlock": 24136053,
-   "lastBlock": 26689109,
-   "lastBlockTime": "2026-12-22T23:04:47.000Z",
+   "lastBlock": 26691156,
+   "lastBlockTime": "2026-12-23T05:57:59.000Z",
    "complete": false,
    "firstEvent": {
     "ts": 1778735771,
@@ -21,7 +21,7 @@
    "events": 813,
    "legacyEvents": 0,
    "completeness": {
-    "atBlock": 26689109,
+    "atBlock": 26691156,
     "bountyCounter": 58,
     "bountyCreatedEvents": 58,
     "bountyIdsMissing": [],
@@ -35,8 +35,8 @@
    "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
    "source": "etherscan-v2",
    "fromBlock": 416593974,
-   "lastBlock": 535807029,
-   "lastBlockTime": "2026-12-22T23:06:12.000Z",
+   "lastBlock": 535893642,
+   "lastBlockTime": "2026-12-23T05:59:24.000Z",
    "complete": false,
    "firstEvent": {
     "ts": 1768937835,
@@ -47,7 +47,7 @@
    "events": 1427,
    "legacyEvents": 25,
    "completeness": {
-    "atBlock": 535807029,
+    "atBlock": 535893642,
     "bountyCounter": 172,
     "bountyCreatedEvents": 172,
     "bountyIdsMissing": [],
@@ -59,7 +59,7 @@
    "crossCheck": {
     "source": "rpc:arb1.arbitrum.io",
     "fromBlock": 416593974,
-    "toBlock": 535807029,
+    "toBlock": 535893642,
     "primary": 1427,
     "secondary": 1427,
     "ok": true
@@ -69,8 +69,8 @@
    "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
    "source": "rpc:base.gateway.tenderly.co",
    "fromBlock": 40218127,
-   "lastBlock": 73952261,
-   "lastBlockTime": "2026-12-22T23:07:07.000Z",
+   "lastBlock": 74076245,
+   "lastBlockTime": "2026-12-23T06:00:24.000Z",
    "complete": false,
    "firstEvent": {
     "ts": 1768930349,
@@ -78,15 +78,15 @@
     "tx": "0x820316aaa715e7f89bcc6f2e3c03c04fd166bc63f7040b62f6b442874562ac75",
     "name": "BountyCreated"
    },
-   "events": 8831,
+   "events": 8854,
    "legacyEvents": 165,
    "completeness": {
-    "atBlock": 73952261,
-    "bountyCounter": 642,
-    "bountyCreatedEvents": 642,
+    "atBlock": 74076245,
+    "bountyCounter": 643,
+    "bountyCreatedEvents": 643,
     "bountyIdsMissing": [],
-    "claimCounter": 5913,
-    "claimCreatedEvents": 5912,
+    "claimCounter": 5923,
+    "claimCreatedEvents": 5922,
     "claimIdsMissing": [],
     "ok": true
    }
@@ -94,20 +94,20 @@
  },
  "totals": {
   "wallets": 1828,
-  "bountiesPosted": 887,
-  "openBounties": 744,
-  "ethPostedWei": "19025886071696163745",
-  "joins": 713,
-  "bountiesWithContributors": 356,
-  "ethJoinedWei": "8283677663316425808",
-  "claimsSubmitted": 7260,
-  "claimsAccepted": 552,
-  "ethPaidOutWei": "13903086312089234048",
-  "feesWei": "356489392617672667",
-  "bountiesCancelled": 211,
-  "votingRounds": 278,
+  "bountiesPosted": 888,
+  "openBounties": 745,
+  "ethPostedWei": "19032786071696163745",
+  "joins": 715,
+  "bountiesWithContributors": 357,
+  "ethJoinedWei": "8285677663316425808",
+  "claimsSubmitted": 7270,
+  "claimsAccepted": 554,
+  "ethPaidOutWei": "13911373812089234048",
+  "feesWei": "356701892617672667",
+  "bountiesCancelled": 212,
+  "votingRounds": 279,
   "votesCast": 262,
-  "cashedOutWei": "24595513198152364548"
+  "cashedOutWei": "24610638198152364548"
  },
  "byChain": {
   "mainnet": {
@@ -146,20 +146,20 @@
   },
   "base": {
    "wallets": 1586,
-   "bountiesPosted": 654,
-   "openBounties": 537,
-   "ethPostedWei": "5738258862181686715",
-   "joins": 543,
-   "bountiesWithContributors": 279,
-   "ethJoinedWei": "3503040663316425808",
-   "claimsSubmitted": 6036,
-   "claimsAccepted": 393,
-   "ethPaidOutWei": "6359985162089234048",
-   "feesWei": "163076542617672667",
-   "bountiesCancelled": 156,
-   "votingRounds": 215,
+   "bountiesPosted": 655,
+   "openBounties": 538,
+   "ethPostedWei": "5745158862181686715",
+   "joins": 545,
+   "bountiesWithContributors": 280,
+   "ethJoinedWei": "3505040663316425808",
+   "claimsSubmitted": 6046,
+   "claimsAccepted": 395,
+   "ethPaidOutWei": "6368272662089234048",
+   "feesWei": "163289042617672667",
+   "bountiesCancelled": 157,
+   "votingRounds": 216,
    "votesCast": 207,
-   "cashedOutWei": "7680097848152364548"
+   "cashedOutWei": "7695222848152364548"
   }
  },
  "months": {
@@ -302,16 +302,16 @@
    "WithdrawFromOpenBounty": 1
   },
   "2026-12": {
-   "BountyCreated": 69,
-   "ClaimCreated": 1147,
-   "RefundClaimed": 2,
-   "Withdrawal": 68,
-   "ClaimAccepted": 53,
-   "VotingResolved": 20,
-   "VotingStarted": 21,
+   "BountyCreated": 70,
+   "ClaimCreated": 1157,
+   "RefundClaimed": 3,
+   "Withdrawal": 72,
+   "ClaimAccepted": 55,
+   "VotingResolved": 21,
+   "VotingStarted": 22,
    "VoteCast": 25,
-   "BountyCancelled": 11,
-   "BountyJoined": 54,
+   "BountyCancelled": 12,
+   "BountyJoined": 56,
    "WithdrawFromOpenBounty": 5,
    "WithdrawalTo": 3
   }
@@ -403,6 +403,7 @@
    "39585000000000000",
    "39000000000000000",
    "39000000000000000",
+   "37878750000000000",
    "37839750000000000",
    "37050000000000000",
    "36952500000000000",
@@ -412,7 +413,6 @@
    "32955000000000000",
    "32662500000000000",
    "30712500000000000",
-   "30566250000000000",
    "30517500000000000",
    "30517500000000000",
    "30420000000000000",
@@ -612,6 +612,7 @@
    "975000000000000",
    "975000000000000",
    "975000000000000",
+   "975000000000000",
    "975000000000000"
   ],
   "posted": [
@@ -722,7 +723,7 @@
    "2",
    "2",
    "2",
-   "1",
+   "2",
    "1",
    "1",
    "1",
@@ -844,7 +845,7 @@
   "claims": [
    "131",
    "99",
-   "87",
+   "88",
    "87",
    "80",
    "77",
@@ -861,10 +862,10 @@
    "49",
    "49",
    "46",
+   "44",
    "43",
    "42",
    "41",
-   "40",
    "39",
    "38",
    "38",
@@ -981,6 +982,7 @@
    "12",
    "12",
    "12",
+   "12",
    "11",
    "11",
    "11",
@@ -1060,7 +1062,6 @@
    "8",
    "8",
    "8",
-   "8",
    "7",
    "7",
    "7",
@@ -1648,7 +1649,7 @@
    "2",
    "2",
    "2",
-   "1",
+   "2",
    "1",
    "1",
    "1",
@@ -2462,10 +2463,10 @@
    "1"
   ],
   "funded": [
-   "1531770000000000000",
+   "1532770000000000000",
    "1527000000000000000",
    "1000000000000000000",
-   "389950000000000000",
+   "390950000000000000",
    "350000000000000000",
    "230840000000000000",
    "202567890000000000",
@@ -2730,9 +2731,9 @@
   ]
  },
  "archetypes": {
-  "patron": 241,
+  "patron": 240,
   "degen": 54,
-  "hunter": 1532,
+  "hunter": 1533,
   "juror": 1
  },
  "ruleChecks": {
@@ -2792,28 +2793,28 @@
   },
   "base": {
    "creatorNeverJoinsOwnBounty": {
-    "ok": 543,
-    "of": 543
+    "ok": 545,
+    "of": 545
    },
    "joinBalanceModel": {
-    "ok": 543,
-    "of": 543
+    "ok": 545,
+    "of": 545
    },
    "payoutPlusFeeIsPot": {
-    "ok": 392,
-    "of": 392
+    "ok": 394,
+    "of": 394
    },
    "feeIs2_5Percent": {
-    "ok": 392,
-    "of": 392
+    "ok": 394,
+    "of": 394
    },
    "issuerRefundIsOwnStake": {
-    "ok": 153,
-    "of": 153
+    "ok": 154,
+    "of": 154
    },
    "voteRule": {
-    "ok": 211,
-    "of": 211
+    "ok": 212,
+    "of": 212
    },
    "voteTies": 0
   }
@@ -3404,7 +3405,7 @@
    },
    {
     "address": "0x2481e29895b43e87e547a50fb0bb5aa1e70585eb",
-    "value": "87",
+    "value": "88",
     "count": 18
    },
    {
@@ -3488,6 +3489,11 @@
     "count": 0
    },
    {
+    "address": "0x9442453a44033b126efaffc40a5d9ba201224a4c",
+    "value": "44",
+    "count": 3
+   },
+   {
     "address": "0x9e6c590252af9ebb8c97c962e1fade65e5f23901",
     "value": "43",
     "count": 4
@@ -3501,11 +3507,6 @@
     "address": "0xc8115c770efaaf0de401898e4b86f3be36eb2f42",
     "value": "41",
     "count": 2
-   },
-   {
-    "address": "0x9442453a44033b126efaffc40a5d9ba201224a4c",
-    "value": "40",
-    "count": 3
    },
    {
     "address": "0xc9d0ab76b5e9cbe3da320347ccdaa111e515e6d0",
@@ -3635,7 +3636,7 @@
    {
     "address": "0xc8fe48f669ce743ba2286cdbdf118473038179a4",
     "value": "25",
-    "count": 2
+    "count": 3
    },
    {
     "address": "0xad6ea928fdd73a4766fbe6a07098038ba8c37bcf",
@@ -3646,8 +3647,8 @@
   "funders": [
    {
     "address": "0x4200ac338555e25b20c8fe82ac02a5c8d4e5a5b4",
-    "value": "1531770000000000000",
-    "count": 213
+    "value": "1532770000000000000",
+    "count": 214
    },
    {
     "address": "0xc0163e58648b247c143023cfb26c2baa42c9d9a9",
@@ -3661,8 +3662,8 @@
    },
    {
     "address": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
-    "value": "389950000000000000",
-    "count": 157
+    "value": "390950000000000000",
+    "count": 158
    },
    {
     "address": "0x864405169b4abca041dda945d2a028703b70585a",
@@ -3898,8 +3899,8 @@
   "patrons": [
    {
     "address": "0x4200ac338555e25b20c8fe82ac02a5c8d4e5a5b4",
-    "value": "3036330000000000000",
-    "count": 326
+    "value": "3037330000000000000",
+    "count": 327
    },
    {
     "address": "0xc0163e58648b247c143023cfb26c2baa42c9d9a9",
@@ -3913,8 +3914,8 @@
    },
    {
     "address": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
-    "value": "1491647000000000000",
-    "count": 381
+    "value": "1490247000000000000",
+    "count": 382
    },
    {
     "address": "0xd8da6bf26964af9d7eed9e03e53415d37aa96045",

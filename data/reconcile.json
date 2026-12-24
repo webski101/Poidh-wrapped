@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-24T06:09:30.953Z",
+ "generatedAt": "2026-12-24T13:57:37.969Z",
  "source": "https://poidh.xyz/account/{address}/data",
  "scope": "v3, v2 and interim contracts on Ethereum, Arbitrum and Base; items created 2026-01-01..2026-12-31 UTC and no later than each chain's snapshot block",
  "snapshotCutoff": {
-  "mainnet": "2026-12-24T06:02:35.000Z",
-  "arbitrum": "2026-12-24T06:04:05.000Z",
-  "base": "2026-12-24T06:05:03.000Z"
+  "mainnet": "2026-12-24T13:50:59.000Z",
+  "arbitrum": "2026-12-24T13:52:32.000Z",
+  "base": "2026-12-24T13:53:26.000Z"
  },
  "wallets": 50,
  "walletsFetched": 50,
@@ -1696,7 +1696,7 @@
   },
   {
    "address": "0xd5a86c3be58eb59cd816068568272f45b5f19e05",
-   "eventCount": 51,
+   "eventCount": 52,
    "allMatch": true,
    "fields": {
     "posted": {
@@ -1714,8 +1714,8 @@
      "onlyTheirs": []
     },
     "claimsSubmitted": {
-     "ours": 49,
-     "theirs": 49,
+     "ours": 50,
+     "theirs": 50,
      "match": true,
      "onlyOurs": [],
      "onlyTheirs": []

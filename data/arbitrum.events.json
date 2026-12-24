@@ -4,10 +4,10 @@
  "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
  "source": "etherscan-v2",
  "fromBlock": 416593974,
- "lastBlock": 536199091,
- "lastBlockTs": 1798092245,
+ "lastBlock": 536301338,
+ "lastBlockTs": 1798120352,
  "complete": false,
- "updatedAt": "2026-12-24T06:05:15.582Z",
+ "updatedAt": "2026-12-24T13:53:38.423Z",
  "events": [
   {
    "chain": "arbitrum",
@@ -24964,6 +24964,44 @@
     "imageUri": "https://files.catbox.moe/hkg3gb.jpg",
     "round": "0"
    }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "ClaimCreated",
+   "block": 536243451,
+   "logIndex": 2,
+   "tx": "0x89e207914ef136f5771e23f57e14d1406e2290f2a336787abc876ba6e583eb2c",
+   "ts": 1798104610,
+   "args": {
+    "id": "775",
+    "issuer": "0x6ab6b47a45a536456cf1d8ec20bddc838d57f410",
+    "bountyId": "167",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "Santa Paws Is Sleeping Through Christmas",
+    "description": "My white cat slept through her whole Christmas debut: Santa hat on, one paw stretched out, eyes shut, completely unbothered. I expected her to shake the hat off in two seconds, but she just kept sleeping like she had clocked out early and left the presents to someone else. The handwritten poidh sign in front of her is her proof of work. Merry Christmas from the laziest, cutest Santa in the house.",
+    "createdAt": "1798104610",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmQfkPd31p8JaupdsgNPYmR68QqS4oHMvmSWvzdKFVti7e",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "ClaimCreated",
+   "block": 536292859,
+   "logIndex": 6,
+   "tx": "0xd2df2c11fce8a769b0db6c4acd4cb1a12a62150dfb45ae25a58fe93ad40cfed4",
+   "ts": 1798118050,
+   "args": {
+    "id": "776",
+    "issuer": "0x6ab6b47a45a536456cf1d8ec20bddc838d57f410",
+    "bountyId": "169",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "The Supermarket Tree That Tried Its Best",
+    "description": "A real leafy tree planted right in the middle of pink apples, dressed with a red bow, green baubles, gold bells and one glitter butterfly. It is not a pine, it is not tidy, and that is exactly why it is adorable.",
+    "createdAt": "1798118050",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmZFa76MdWG1CLJMcAm46nUoccbFaQLdDRYWa3s74nANLe",
+    "round": "0"
+   }
   }
  ],
  "legacyEvents": [
@@ -25449,18 +25487,18 @@
  "crossCheck": {
   "source": "rpc:arb1.arbitrum.io",
   "fromBlock": 416593974,
-  "toBlock": 536199091,
-  "primary": 1428,
-  "secondary": 1428,
+  "toBlock": 536301338,
+  "primary": 1430,
+  "secondary": 1430,
   "ok": true
  },
  "completeness": {
-  "atBlock": 536199091,
+  "atBlock": 536301338,
   "bountyCounter": 172,
   "bountyCreatedEvents": 172,
   "bountyIdsMissing": [],
-  "claimCounter": 775,
-  "claimCreatedEvents": 774,
+  "claimCounter": 777,
+  "claimCreatedEvents": 776,
   "claimIdsMissing": [],
   "ok": true
  }

@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-23T23:00:54.637Z",
+ "generatedAt": "2026-12-24T06:09:30.953Z",
  "source": "https://poidh.xyz/account/{address}/data",
  "scope": "v3, v2 and interim contracts on Ethereum, Arbitrum and Base; items created 2026-01-01..2026-12-31 UTC and no later than each chain's snapshot block",
  "snapshotCutoff": {
-  "mainnet": "2026-12-23T22:54:11.000Z",
-  "arbitrum": "2026-12-23T22:55:40.000Z",
-  "base": "2026-12-23T22:56:37.000Z"
+  "mainnet": "2026-12-24T06:02:35.000Z",
+  "arbitrum": "2026-12-24T06:04:05.000Z",
+  "base": "2026-12-24T06:05:03.000Z"
  },
  "wallets": 50,
  "walletsFetched": 50,
@@ -60,7 +60,7 @@
  "results": [
   {
    "address": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
-   "eventCount": 642,
+   "eventCount": 643,
    "allMatch": false,
    "fields": {
     "posted": {
@@ -79,8 +79,8 @@
      "onlyTheirs": []
     },
     "funded": {
-     "ours": 159,
-     "theirs": 153,
+     "ours": 160,
+     "theirs": 154,
      "match": false,
      "onlyOurs": [
       "arbitrum:144",
@@ -111,8 +111,8 @@
      "onlyTheirs": []
     },
     "fundedEthWei": {
-     "ours": "379450000000000000",
-     "theirs": "379350000000000000",
+     "ours": "380450000000000000",
+     "theirs": "380350000000000000",
      "match": false
     }
    },
@@ -1519,6 +1519,47 @@
    ]
   },
   {
+   "address": "0x9e6c590252af9ebb8c97c962e1fade65e5f23901",
+   "eventCount": 56,
+   "allMatch": true,
+   "fields": {
+    "posted": {
+     "ours": 4,
+     "theirs": 4,
+     "match": true,
+     "onlyOurs": [],
+     "onlyTheirs": []
+    },
+    "funded": {
+     "ours": 0,
+     "theirs": 0,
+     "match": true,
+     "onlyOurs": [],
+     "onlyTheirs": []
+    },
+    "claimsSubmitted": {
+     "ours": 44,
+     "theirs": 44,
+     "match": true,
+     "onlyOurs": [],
+     "onlyTheirs": []
+    },
+    "claimsWon": {
+     "ours": 4,
+     "theirs": 4,
+     "match": true,
+     "onlyOurs": [],
+     "onlyTheirs": []
+    },
+    "fundedEthWei": {
+     "ours": "0",
+     "theirs": "0",
+     "match": true
+    }
+   },
+   "differences": []
+  },
+  {
    "address": "0x76b9d2f5bf9b1661f135c230f3bc7843ada11bc7",
    "eventCount": 54,
    "allMatch": false,
@@ -1654,47 +1695,6 @@
    "differences": []
   },
   {
-   "address": "0x9e6c590252af9ebb8c97c962e1fade65e5f23901",
-   "eventCount": 54,
-   "allMatch": true,
-   "fields": {
-    "posted": {
-     "ours": 3,
-     "theirs": 3,
-     "match": true,
-     "onlyOurs": [],
-     "onlyTheirs": []
-    },
-    "funded": {
-     "ours": 0,
-     "theirs": 0,
-     "match": true,
-     "onlyOurs": [],
-     "onlyTheirs": []
-    },
-    "claimsSubmitted": {
-     "ours": 43,
-     "theirs": 43,
-     "match": true,
-     "onlyOurs": [],
-     "onlyTheirs": []
-    },
-    "claimsWon": {
-     "ours": 4,
-     "theirs": 4,
-     "match": true,
-     "onlyOurs": [],
-     "onlyTheirs": []
-    },
-    "fundedEthWei": {
-     "ours": "0",
-     "theirs": "0",
-     "match": true
-    }
-   },
-   "differences": []
-  },
-  {
    "address": "0xd5a86c3be58eb59cd816068568272f45b5f19e05",
    "eventCount": 51,
    "allMatch": true,
@@ -1737,7 +1737,7 @@
   },
   {
    "address": "0x9442453a44033b126efaffc40a5d9ba201224a4c",
-   "eventCount": 50,
+   "eventCount": 51,
    "allMatch": true,
    "fields": {
     "posted": {
@@ -1762,8 +1762,8 @@
      "onlyTheirs": []
     },
     "claimsWon": {
-     "ours": 3,
-     "theirs": 3,
+     "ours": 4,
+     "theirs": 4,
      "match": true,
      "onlyOurs": [],
      "onlyTheirs": []

@@ -4,10 +4,10 @@
  "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
  "source": "etherscan-v2",
  "fromBlock": 416593974,
- "lastBlock": 536501777,
- "lastBlockTs": 1798178371,
+ "lastBlock": 536600095,
+ "lastBlockTs": 1798206377,
  "complete": false,
- "updatedAt": "2026-12-25T06:00:46.090Z",
+ "updatedAt": "2026-12-25T13:47:22.859Z",
  "events": [
   {
    "chain": "arbitrum",
@@ -25059,6 +25059,25 @@
     "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmbDk7WGXiPQ7oL7hStzTgB2N3E9YZYUtFwJdNqeQXtAxp",
     "round": "0"
    }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "ClaimCreated",
+   "block": 536528340,
+   "logIndex": 68,
+   "tx": "0xfd6aa37144ac5c825dbec9f7f24d2220a4a233c8872bec976bde3f558abeb85d",
+   "ts": 1798186364,
+   "args": {
+    "id": "780",
+    "issuer": "0x6ab6b47a45a536456cf1d8ec20bddc838d57f410",
+    "bountyId": "168",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "Pikachu Put On a Santa Hat and the Whole City Showed Up",
+    "description": "Christmas in Jakarta, Indonesia, where I live. I took these three photos myself on Christmas night at Tribeca Park, Central Park Mall, and combined them into one collage so you can see the whole scene at once. On the left, people fill the park below the lights, taking photos, walking with family, and enjoying the night together. In the center is the giant public Christmas tree wrapped in red lights with a golden star on top, Pikachu wearing a Santa hat right on the tree, surrounded by snowflakes, Poké Balls and glowing gold decorations. On the right, the tree stands against the Central Park Mall skyline and the city towers rising behind it. This is what Christmas looks like in my city: warm, crowded, a little playful, and impossible to miss. Real photos, taken by me for this bounty, no AI and nothing downloaded.",
+    "createdAt": "1798186364",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmQ2BaUE2dzB26CP9oHG9CrBq7ZNgTvSWbJkRi2jsXnu2C",
+    "round": "0"
+   }
   }
  ],
  "legacyEvents": [
@@ -25544,18 +25563,18 @@
  "crossCheck": {
   "source": "rpc:arb1.arbitrum.io",
   "fromBlock": 416593974,
-  "toBlock": 536501777,
-  "primary": 1433,
-  "secondary": 1433,
+  "toBlock": 536600095,
+  "primary": 1434,
+  "secondary": 1434,
   "ok": true
  },
  "completeness": {
-  "atBlock": 536501777,
+  "atBlock": 536600095,
   "bountyCounter": 172,
   "bountyCreatedEvents": 172,
   "bountyIdsMissing": [],
-  "claimCounter": 780,
-  "claimCreatedEvents": 779,
+  "claimCounter": 781,
+  "claimCreatedEvents": 780,
   "claimIdsMissing": [],
   "ok": true
  }

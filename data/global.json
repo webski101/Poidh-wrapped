@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T06:02:32.089Z",
+ "generatedAt": "2026-12-25T13:49:07.387Z",
  "window": {
   "from": "2026-01-01T00:00:00Z",
   "to": "2026-12-31T23:59:59Z"
@@ -9,8 +9,8 @@
    "contract": "0xe731dfadbff20542e10d09d26fc71445c70d4232",
    "source": "etherscan-v2",
    "fromBlock": 24136053,
-   "lastBlock": 26705443,
-   "lastBlockTime": "2026-12-25T05:58:11.000Z",
+   "lastBlock": 26707754,
+   "lastBlockTime": "2026-12-25T13:44:47.000Z",
    "complete": false,
    "firstEvent": {
     "ts": 1778735771,
@@ -21,7 +21,7 @@
    "events": 818,
    "legacyEvents": 0,
    "completeness": {
-    "atBlock": 26705443,
+    "atBlock": 26707754,
     "bountyCounter": 58,
     "bountyCreatedEvents": 58,
     "bountyIdsMissing": [],
@@ -35,8 +35,8 @@
    "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
    "source": "etherscan-v2",
    "fromBlock": 416593974,
-   "lastBlock": 536501777,
-   "lastBlockTime": "2026-12-25T05:59:31.000Z",
+   "lastBlock": 536600095,
+   "lastBlockTime": "2026-12-25T13:46:17.000Z",
    "complete": false,
    "firstEvent": {
     "ts": 1768937835,
@@ -44,24 +44,24 @@
     "tx": "0xf65e17d7a5074eb7cd03dae833fc45e18efb4b1930466ab63ce477d8b5b46fab",
     "name": "BountyCreated"
    },
-   "events": 1433,
+   "events": 1434,
    "legacyEvents": 25,
    "completeness": {
-    "atBlock": 536501777,
+    "atBlock": 536600095,
     "bountyCounter": 172,
     "bountyCreatedEvents": 172,
     "bountyIdsMissing": [],
-    "claimCounter": 780,
-    "claimCreatedEvents": 779,
+    "claimCounter": 781,
+    "claimCreatedEvents": 780,
     "claimIdsMissing": [],
     "ok": true
    },
    "crossCheck": {
     "source": "rpc:arb1.arbitrum.io",
     "fromBlock": 416593974,
-    "toBlock": 536501777,
-    "primary": 1433,
-    "secondary": 1433,
+    "toBlock": 536600095,
+    "primary": 1434,
+    "secondary": 1434,
     "ok": true
    }
   },
@@ -69,8 +69,8 @@
    "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
    "source": "rpc:base.gateway.tenderly.co",
    "fromBlock": 40218127,
-   "lastBlock": 74940293,
-   "lastBlockTime": "2026-12-25T06:00:34.000Z",
+   "lastBlock": 75080277,
+   "lastBlockTime": "2026-12-25T13:47:11.000Z",
    "complete": false,
    "firstEvent": {
     "ts": 1768930349,
@@ -78,29 +78,29 @@
     "tx": "0x820316aaa715e7f89bcc6f2e3c03c04fd166bc63f7040b62f6b442874562ac75",
     "name": "BountyCreated"
    },
-   "events": 8957,
+   "events": 8960,
    "legacyEvents": 165,
    "completeness": {
-    "atBlock": 74940293,
+    "atBlock": 75080277,
     "bountyCounter": 646,
     "bountyCreatedEvents": 646,
     "bountyIdsMissing": [],
-    "claimCounter": 6004,
-    "claimCreatedEvents": 6003,
+    "claimCounter": 6007,
+    "claimCreatedEvents": 6006,
     "claimIdsMissing": [],
     "ok": true
    }
   }
  },
  "totals": {
-  "wallets": 1848,
+  "wallets": 1851,
   "bountiesPosted": 891,
   "openBounties": 747,
   "ethPostedWei": "19037416071696163745",
   "joins": 720,
   "bountiesWithContributors": 359,
   "ethJoinedWei": "8294677663316425808",
-  "claimsSubmitted": 7361,
+  "claimsSubmitted": 7365,
   "claimsAccepted": 559,
   "ethPaidOutWei": "13942096062089234048",
   "feesWei": "357489642617672667",
@@ -135,7 +135,7 @@
    "joins": 62,
    "bountiesWithContributors": 45,
    "ethJoinedWei": "1767844000000000000",
-   "claimsSubmitted": 795,
+   "claimsSubmitted": 796,
    "claimsAccepted": 123,
    "ethPaidOutWei": "2952915225000000000",
    "feesWei": "75715775000000000",
@@ -145,14 +145,14 @@
    "cashedOutWei": "3273291250000000000"
   },
   "base": {
-   "wallets": 1605,
+   "wallets": 1608,
    "bountiesPosted": 658,
    "openBounties": 540,
    "ethPostedWei": "5749788862181686715",
    "joins": 549,
    "bountiesWithContributors": 282,
    "ethJoinedWei": "3509040663316425808",
-   "claimsSubmitted": 6127,
+   "claimsSubmitted": 6130,
    "claimsAccepted": 400,
    "ethPaidOutWei": "6398994912089234048",
    "feesWei": "164076792617672667",
@@ -303,7 +303,7 @@
   },
   "2026-12": {
    "BountyCreated": 73,
-   "ClaimCreated": 1248,
+   "ClaimCreated": 1252,
    "RefundClaimed": 3,
    "Withdrawal": 76,
    "ClaimAccepted": 60,
@@ -937,7 +937,7 @@
    "16",
    "16",
    "16",
-   "15",
+   "16",
    "15",
    "15",
    "15",
@@ -1664,6 +1664,9 @@
    "2",
    "2",
    "2",
+   "1",
+   "1",
+   "1",
    "1",
    "1",
    "1",
@@ -2757,7 +2760,7 @@
  "archetypes": {
   "patron": 241,
   "degen": 54,
-  "hunter": 1552,
+  "hunter": 1555,
   "juror": 1
  },
  "ruleChecks": {

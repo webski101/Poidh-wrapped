@@ -4,10 +4,10 @@
  "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
  "source": "rpc:base.gateway.tenderly.co",
  "fromBlock": 40218127,
- "lastBlock": 74940293,
- "lastBlockTs": 1798178434,
+ "lastBlock": 75080277,
+ "lastBlockTs": 1798206431,
  "complete": false,
- "updatedAt": "2026-12-25T06:01:16.813Z",
+ "updatedAt": "2026-12-25T13:47:55.763Z",
  "events": [
   {
    "chain": "base",
@@ -160162,6 +160162,63 @@
     "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmR5zZYEDdnHspY2UkNHNjGPuGRe9KE6QW1HSvY2ve1ATz",
     "round": "0"
    }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 74976588,
+   "logIndex": 22,
+   "tx": "0xe6b3419ef689c9c86e374e4124d80fcfa147f62ceb12cd9f9dd10a31067617be",
+   "ts": 1798185693,
+   "args": {
+    "id": "6004",
+    "issuer": "0xcd1fdb2ee00cb737e97be810318eba34c8bbf57d",
+    "bountyId": "642",
+    "bountyIssuer": "0xf0462fdb41eb037ca184391d674b9c1f11bd14a2",
+    "title": "claim",
+    "description": "x: @ngocluan202011",
+    "createdAt": "1798185693",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmV4Tebq4iYNEzAJbqS8X3eFpvKSd9Dd9vkoux1u6DmTtU",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 74981608,
+   "logIndex": 2,
+   "tx": "0x7b62b66fc6f3667a3492b25dc29de11e84b66803f61d16344f7085850769ad6e",
+   "ts": 1798186697,
+   "args": {
+    "id": "6005",
+    "issuer": "0x00d415404751c5baac56eadd9dd6d618fc521c58",
+    "bountyId": "635",
+    "bountyIssuer": "0x70d9b2084d24823789073d3732a327b2c18a7e6f",
+    "title": "Giftedbox",
+    "description": "Entry",
+    "createdAt": "1798186697",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/Qmcqds2zbinWXTEh6ZyKzvYcfAGUxtQP7cRwyjca7HkosG",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "base",
+   "name": "ClaimCreated",
+   "block": 75066527,
+   "logIndex": 451,
+   "tx": "0xcc130679c972fb59878edc66d87434d10cf6186673fa73c73d15dffd215edc2d",
+   "ts": 1798203681,
+   "args": {
+    "id": "6006",
+    "issuer": "0xb453a74ea6839e83959417acd640cc5c3b2c108f",
+    "bountyId": "601",
+    "bountyIssuer": "0x41f2600443691cba7775f0488d87ada2f279a64d",
+    "title": "It Was A Joke Bounty",
+    "description": "Every poidh poster has that moment: you fund a ridiculous bounty as a joke, then a stranger actually does it and sends photographic evidence. The pot does not care that you were kidding.",
+    "createdAt": "1798203681",
+    "imageUri": "https://poidh.borodutch.com/u/633e8b0ac4a0554a644a137437c953518e918291bfe54058a957e4516a643ce6.png",
+    "round": "0"
+   }
   }
  ],
  "legacyEvents": [
@@ -163333,12 +163390,12 @@
   "claimCreated": 0
  },
  "completeness": {
-  "atBlock": 74940293,
+  "atBlock": 75080277,
   "bountyCounter": 646,
   "bountyCreatedEvents": 646,
   "bountyIdsMissing": [],
-  "claimCounter": 6004,
-  "claimCreatedEvents": 6003,
+  "claimCounter": 6007,
+  "claimCreatedEvents": 6006,
   "claimIdsMissing": [],
   "ok": true
  }

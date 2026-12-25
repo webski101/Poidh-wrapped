@@ -4,10 +4,10 @@
  "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
  "source": "etherscan-v2",
  "fromBlock": 416593974,
- "lastBlock": 536600095,
- "lastBlockTs": 1798206377,
+ "lastBlock": 536709451,
+ "lastBlockTs": 1798239261,
  "complete": false,
- "updatedAt": "2026-12-25T13:47:22.859Z",
+ "updatedAt": "2026-12-25T22:55:35.255Z",
  "events": [
   {
    "chain": "arbitrum",
@@ -25078,6 +25078,25 @@
     "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmQ2BaUE2dzB26CP9oHG9CrBq7ZNgTvSWbJkRi2jsXnu2C",
     "round": "0"
    }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "ClaimCreated",
+   "block": 536671840,
+   "logIndex": 13,
+   "tx": "0xb2486a4c6024648aaa293c7bf1d17d1cb773b53b795a292f32eefaff08965754",
+   "ts": 1798227486,
+   "args": {
+    "id": "781",
+    "issuer": "0x17a12d2db238343ed9c6918e2e945621fdbeb2b1",
+    "bountyId": "168",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "A Grand Christmas Tree Took Over the Mall",
+    "description": "Christmas in Jakarta, Indonesia, photographed by me at Grand Indonesia, the large shopping mall at Jalan M.H. Thamrin No. 1 in Menteng, Central Jakarta, near the Hotel Indonesia roundabout and the Bundaran HI MRT station. A giant tree, teddy bears in Santa hats, and no snow in sight, just lights, colour, and a very crowded mall.",
+    "createdAt": "1798227486",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmYtX4behK5ekPqRrwbydqzbhVpXt4nrLwjdE1DgpUMf84",
+    "round": "0"
+   }
   }
  ],
  "legacyEvents": [
@@ -25563,18 +25582,18 @@
  "crossCheck": {
   "source": "rpc:arb1.arbitrum.io",
   "fromBlock": 416593974,
-  "toBlock": 536600095,
-  "primary": 1434,
-  "secondary": 1434,
+  "toBlock": 536709451,
+  "primary": 1435,
+  "secondary": 1435,
   "ok": true
  },
  "completeness": {
-  "atBlock": 536600095,
+  "atBlock": 536709451,
   "bountyCounter": 172,
   "bountyCreatedEvents": 172,
   "bountyIdsMissing": [],
-  "claimCounter": 781,
-  "claimCreatedEvents": 780,
+  "claimCounter": 782,
+  "claimCreatedEvents": 781,
   "claimIdsMissing": [],
   "ok": true
  }

@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-25T22:59:47.472Z",
+ "generatedAt": "2026-12-26T05:58:06.250Z",
  "source": "https://poidh.xyz/account/{address}/data",
  "scope": "v3, v2 and interim contracts on Ethereum, Arbitrum and Base; items created 2026-01-01..2026-12-31 UTC and no later than each chain's snapshot block",
  "snapshotCutoff": {
-  "mainnet": "2026-12-25T22:52:59.000Z",
-  "arbitrum": "2026-12-25T22:54:21.000Z",
-  "base": "2026-12-25T22:55:23.000Z"
+  "mainnet": "2026-12-26T05:51:23.000Z",
+  "arbitrum": "2026-12-26T05:52:34.000Z",
+  "base": "2026-12-26T05:53:45.000Z"
  },
  "wallets": 50,
  "walletsFetched": 50,
@@ -1466,6 +1466,47 @@
    ]
   },
   {
+   "address": "0x9e6c590252af9ebb8c97c962e1fade65e5f23901",
+   "eventCount": 57,
+   "allMatch": true,
+   "fields": {
+    "posted": {
+     "ours": 4,
+     "theirs": 4,
+     "match": true,
+     "onlyOurs": [],
+     "onlyTheirs": []
+    },
+    "funded": {
+     "ours": 0,
+     "theirs": 0,
+     "match": true,
+     "onlyOurs": [],
+     "onlyTheirs": []
+    },
+    "claimsSubmitted": {
+     "ours": 45,
+     "theirs": 45,
+     "match": true,
+     "onlyOurs": [],
+     "onlyTheirs": []
+    },
+    "claimsWon": {
+     "ours": 4,
+     "theirs": 4,
+     "match": true,
+     "onlyOurs": [],
+     "onlyTheirs": []
+    },
+    "fundedEthWei": {
+     "ours": "0",
+     "theirs": "0",
+     "match": true
+    }
+   },
+   "differences": []
+  },
+  {
    "address": "0xd175f211ec6afb9a582ed67b8c2e650952aca82f",
    "eventCount": 56,
    "allMatch": false,
@@ -1517,47 +1558,6 @@
      "poidhUrl": "https://poidh.xyz/arbitrum/bounty/326"
     }
    ]
-  },
-  {
-   "address": "0x9e6c590252af9ebb8c97c962e1fade65e5f23901",
-   "eventCount": 56,
-   "allMatch": true,
-   "fields": {
-    "posted": {
-     "ours": 4,
-     "theirs": 4,
-     "match": true,
-     "onlyOurs": [],
-     "onlyTheirs": []
-    },
-    "funded": {
-     "ours": 0,
-     "theirs": 0,
-     "match": true,
-     "onlyOurs": [],
-     "onlyTheirs": []
-    },
-    "claimsSubmitted": {
-     "ours": 44,
-     "theirs": 44,
-     "match": true,
-     "onlyOurs": [],
-     "onlyTheirs": []
-    },
-    "claimsWon": {
-     "ours": 4,
-     "theirs": 4,
-     "match": true,
-     "onlyOurs": [],
-     "onlyTheirs": []
-    },
-    "fundedEthWei": {
-     "ours": "0",
-     "theirs": "0",
-     "match": true
-    }
-   },
-   "differences": []
   },
   {
    "address": "0x76b9d2f5bf9b1661f135c230f3bc7843ada11bc7",

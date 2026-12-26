@@ -4,10 +4,10 @@
  "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
  "source": "etherscan-v2",
  "fromBlock": 416593974,
- "lastBlock": 536876623,
- "lastBlockTs": 1798290148,
+ "lastBlock": 536978791,
+ "lastBlockTs": 1798321746,
  "complete": false,
- "updatedAt": "2026-12-26T13:03:39.374Z",
+ "updatedAt": "2026-12-26T21:50:33.968Z",
  "events": [
   {
    "chain": "arbitrum",
@@ -25116,6 +25116,72 @@
     "imageUri": "https://garrs27.github.io/poidh-agentic-breakdown/og.png",
     "round": "0"
    }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "ClaimAccepted",
+   "block": 536927653,
+   "logIndex": 0,
+   "tx": "0x67b998543310191730e3f0b2da262de08fe05697e3c2811d406790847daae34a",
+   "ts": 1798305098,
+   "args": {
+    "bountyId": "167",
+    "claimId": "775",
+    "claimIssuer": "0x6ab6b47a45a536456cf1d8ec20bddc838d57f410",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "bountyAmount": "1500000000000000",
+    "payout": "1462500000000000",
+    "fee": "37500000000000",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "ClaimAccepted",
+   "block": 536927786,
+   "logIndex": 0,
+   "tx": "0xb645168ed7117d8cbf30bb4330986282969e625f40734aff34e5cc262c58d110",
+   "ts": 1798305138,
+   "args": {
+    "bountyId": "168",
+    "claimId": "778",
+    "claimIssuer": "0x9a6c3498bdc8d02c9d8946af8e0be34263c6eaae",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "bountyAmount": "1500000000000000",
+    "payout": "1462500000000000",
+    "fee": "37500000000000",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "ClaimAccepted",
+   "block": 536928076,
+   "logIndex": 30,
+   "tx": "0x3c7d337f240052dc41e01c47e7709bb887c6f90291a3297e5d643bb8b586206f",
+   "ts": 1798305232,
+   "args": {
+    "bountyId": "169",
+    "claimId": "764",
+    "claimIssuer": "0x98bb6321aa10562ba458e9e449485a9d93520263",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "bountyAmount": "1500000000000000",
+    "payout": "1462500000000000",
+    "fee": "37500000000000",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "Withdrawal",
+   "block": 536933885,
+   "logIndex": 0,
+   "tx": "0x16e20477fd272d95348d71cbfdc5f44f3616604888484cee9daba57f5abeff4c",
+   "ts": 1798307094,
+   "args": {
+    "user": "0x6ab6b47a45a536456cf1d8ec20bddc838d57f410",
+    "amount": "1462500000000000"
+   }
   }
  ],
  "legacyEvents": [
@@ -25601,13 +25667,13 @@
  "crossCheck": {
   "source": "rpc:arb1.arbitrum.io",
   "fromBlock": 416593974,
-  "toBlock": 536876623,
-  "primary": 1436,
-  "secondary": 1436,
+  "toBlock": 536978791,
+  "primary": 1440,
+  "secondary": 1440,
   "ok": true
  },
  "completeness": {
-  "atBlock": 536876623,
+  "atBlock": 536978791,
   "bountyCounter": 172,
   "bountyCreatedEvents": 172,
   "bountyIdsMissing": [],

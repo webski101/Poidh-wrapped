@@ -4,10 +4,10 @@
  "contract": "0xe731dfadbff20542e10d09d26fc71445c70d4232",
  "source": "etherscan-v2",
  "fromBlock": 24136053,
- "lastBlock": 26721895,
- "lastBlockTs": 1798377287,
+ "lastBlock": 26724577,
+ "lastBlockTs": 1798409639,
  "complete": false,
- "updatedAt": "2026-12-27T13:17:33.201Z",
+ "updatedAt": "2026-12-27T22:16:29.310Z",
  "events": [
   {
    "chain": "mainnet",
@@ -14173,7 +14173,7 @@
   "claimCreated": 0
  },
  "completeness": {
-  "atBlock": 26721895,
+  "atBlock": 26724577,
   "bountyCounter": 58,
   "bountyCreatedEvents": 58,
   "bountyIdsMissing": [],

@@ -4,10 +4,10 @@
  "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
  "source": "etherscan-v2",
  "fromBlock": 416593974,
- "lastBlock": 537154339,
- "lastBlockTs": 1798377381,
+ "lastBlock": 537262508,
+ "lastBlockTs": 1798409717,
  "complete": false,
- "updatedAt": "2026-12-27T13:17:35.037Z",
+ "updatedAt": "2026-12-27T22:16:30.825Z",
  "events": [
   {
    "chain": "arbitrum",
@@ -25267,6 +25267,25 @@
     "imageUri": "https://raw.githubusercontent.com/3784127193/poidh-onboarding-journey/main/claim-screenshot.png",
     "round": "0"
    }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "ClaimCreated",
+   "block": 537227756,
+   "logIndex": 2,
+   "tx": "0x1ff86820e04176dc0dfef478751f8c335d66c97e7495365e45199e88dc4a6270",
+   "ts": 1798399004,
+   "args": {
+    "id": "784",
+    "issuer": "0xe5136d98357b7b3a0eb1f871beb503b07b42a0ea",
+    "bountyId": "116",
+    "bountyIssuer": "0x4200ac338555e25b20c8fe82ac02a5c8d4e5a5b4",
+    "title": "in Morgan Hill State Forest",
+    "description": "https://share.google/5jiHreZwxciEbGbUa ;L",
+    "createdAt": "1798399004",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmWVU486EqnzbizZodzwpU98F9PjpY8BQ3GTooykDnynfB",
+    "round": "0"
+   }
   }
  ],
  "legacyEvents": [
@@ -25752,18 +25771,18 @@
  "crossCheck": {
   "source": "rpc:arb1.arbitrum.io",
   "fromBlock": 416593974,
-  "toBlock": 537154339,
-  "primary": 1446,
-  "secondary": 1446,
+  "toBlock": 537262508,
+  "primary": 1447,
+  "secondary": 1447,
   "ok": true
  },
  "completeness": {
-  "atBlock": 537154339,
+  "atBlock": 537262508,
   "bountyCounter": 172,
   "bountyCreatedEvents": 172,
   "bountyIdsMissing": [],
-  "claimCounter": 784,
-  "claimCreatedEvents": 783,
+  "claimCounter": 785,
+  "claimCreatedEvents": 784,
   "claimIdsMissing": [],
   "ok": true
  }

@@ -4,10 +4,10 @@
  "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
  "source": "etherscan-v2",
  "fromBlock": 416593974,
- "lastBlock": 536978791,
- "lastBlockTs": 1798321746,
+ "lastBlock": 537065844,
+ "lastBlockTs": 1798350285,
  "complete": false,
- "updatedAt": "2026-12-26T21:50:33.968Z",
+ "updatedAt": "2026-12-27T05:46:03.524Z",
  "events": [
   {
    "chain": "arbitrum",
@@ -25182,6 +25182,72 @@
     "user": "0x6ab6b47a45a536456cf1d8ec20bddc838d57f410",
     "amount": "1462500000000000"
    }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "BountyCancelled",
+   "block": 537004166,
+   "logIndex": 10,
+   "tx": "0x5dae7956b005063cee365b0998c22ffcc7e0b843eb80058b9d2bc924ca5ad443",
+   "ts": 1798330137,
+   "args": {
+    "bountyId": "42",
+    "issuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "issuerRefund": "4400000000000000",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "BountyCancelled",
+   "block": 537004236,
+   "logIndex": 0,
+   "tx": "0x7eb0dd7a80b6be8c1cbe54b4ba0240fbc6043b3caacead760df0206317221f03",
+   "ts": 1798330159,
+   "args": {
+    "bountyId": "43",
+    "issuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "issuerRefund": "4400000000000000",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "BountyCancelled",
+   "block": 537004301,
+   "logIndex": 0,
+   "tx": "0xff3dd235e6e34bc063fbeddec538ed72fa190b8c1861d6b243056636562e092d",
+   "ts": 1798330179,
+   "args": {
+    "bountyId": "44",
+    "issuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "issuerRefund": "4400000000000000",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "Withdrawal",
+   "block": 537004721,
+   "logIndex": 3,
+   "tx": "0xfab01f43e09bab1d052a78855732783c09fe409e7cb90f1bc754ad1211844b42",
+   "ts": 1798330311,
+   "args": {
+    "user": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "amount": "13200000000000000"
+   }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "Withdrawal",
+   "block": 537023389,
+   "logIndex": 0,
+   "tx": "0x506d05dd7bb9eb2bcf4cfd95d503cd74cd6713972782a86ba2c289a2581acdda",
+   "ts": 1798336392,
+   "args": {
+    "user": "0x9a6c3498bdc8d02c9d8946af8e0be34263c6eaae",
+    "amount": "1462500000000000"
+   }
   }
  ],
  "legacyEvents": [
@@ -25667,13 +25733,13 @@
  "crossCheck": {
   "source": "rpc:arb1.arbitrum.io",
   "fromBlock": 416593974,
-  "toBlock": 536978791,
-  "primary": 1440,
-  "secondary": 1440,
+  "toBlock": 537065844,
+  "primary": 1445,
+  "secondary": 1445,
   "ok": true
  },
  "completeness": {
-  "atBlock": 536978791,
+  "atBlock": 537065844,
   "bountyCounter": 172,
   "bountyCreatedEvents": 172,
   "bountyIdsMissing": [],

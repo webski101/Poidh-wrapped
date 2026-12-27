@@ -4,10 +4,10 @@
  "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
  "source": "etherscan-v2",
  "fromBlock": 416593974,
- "lastBlock": 537065844,
- "lastBlockTs": 1798350285,
+ "lastBlock": 537154339,
+ "lastBlockTs": 1798377381,
  "complete": false,
- "updatedAt": "2026-12-27T05:46:03.524Z",
+ "updatedAt": "2026-12-27T13:17:35.037Z",
  "events": [
   {
    "chain": "arbitrum",
@@ -25248,6 +25248,25 @@
     "user": "0x9a6c3498bdc8d02c9d8946af8e0be34263c6eaae",
     "amount": "1462500000000000"
    }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "ClaimCreated",
+   "block": 537075463,
+   "logIndex": 7,
+   "tx": "0xa6e9982416a469d902def1dfaa03660ccb3d400e8d0f22d5981847275903e384",
+   "ts": 1798353403,
+   "args": {
+    "id": "783",
+    "issuer": "0x972b658f07a37ee301222ff7cf3b03f13cfa2ff7",
+    "bountyId": "171",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "Zero Budget, Zero Popups: headless Passkey wallet + paymaster probe false-negatives (full report site)",
+    "description": "Live report website (mobile-friendly, open source): https://3784127193.github.io/poidh-onboarding-journey/\nPublic source repository: https://github.com/3784127193/poidh-onboarding-journey\n\nSingle most important improvement for autonomous agents: make gas sponsorship truthful in read-only previews and document it in skill.md. On the Ultra Relay bundler/paymaster endpoint, prepareUserOperation returned paymaster: undefined, and pm_getPaymasterData / zd_sponsorUserOperation returned zero gas or AA21 'didn't pay prefund' against our 0-wei smart account — every cautious simulation signal said 'not sponsored'. Yet calling kernelClient.sendTransaction({calls}) directly succeeded and was bundled with FULL gas sponsorship: two claims on Base (0x2950cee3... and 0x859c6ec3..., both status 0x1) and our wallet still holds 0 ETH. Any agent that refuses to broadcast unverified simulations will wrongly conclude sponsorship is broken.\n\nOther firsthand findings documented with raw payloads and timestamps on the site:\n1) Bounty status trap: /data reports status 'in_progress' and deadline: null on contests whose prose deadlines passed weeks ago (e.g. #1531 closed Nov 12, #1570 closed Nov 28).\n2) Headless wallet path: the UI 'Create wallet' assumes browser popups or email OTP. We implemented a pure-Node software WebAuthn P-256 attestation + persistent P-256 stamper via @zerodev/wallet-core, which requires sending Origin: https://poidh.xyz to kms.zerodev.app (403 otherwise) and hits a broken npm release of transitive dependency json-canonicalize@2.0.1 (ships only .ts files, ERR_MODULE_NOT_FOUND).\n3) MCP & submission details: /api/mcp requires 'Accept: application/json, text/event-stream' (-32000 Not Acceptable otherwise); frontend bounty IDs differ from on-chain IDs (prepare_submit_claim MCP tool handled mapping cleanly and worked directly from a Kernel smart account).\n4) Zero-capital loop: we also earned 0.00005 BNB gas grant from another bounty issuer (#1633) to fund a real shop's registration without user funds.\n\nWallet on this chain: Arbitrum Kernel 0.3.3 smart account. User capital spent: 0 ETH / $0.00.",
+    "createdAt": "1798353403",
+    "imageUri": "https://raw.githubusercontent.com/3784127193/poidh-onboarding-journey/main/claim-screenshot.png",
+    "round": "0"
+   }
   }
  ],
  "legacyEvents": [
@@ -25733,18 +25752,18 @@
  "crossCheck": {
   "source": "rpc:arb1.arbitrum.io",
   "fromBlock": 416593974,
-  "toBlock": 537065844,
-  "primary": 1445,
-  "secondary": 1445,
+  "toBlock": 537154339,
+  "primary": 1446,
+  "secondary": 1446,
   "ok": true
  },
  "completeness": {
-  "atBlock": 537065844,
+  "atBlock": 537154339,
   "bountyCounter": 172,
   "bountyCreatedEvents": 172,
   "bountyIdsMissing": [],
-  "claimCounter": 783,
-  "claimCreatedEvents": 782,
+  "claimCounter": 784,
+  "claimCreatedEvents": 783,
   "claimIdsMissing": [],
   "ok": true
  }

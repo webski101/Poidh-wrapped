@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T05:47:51.339Z",
+ "generatedAt": "2026-12-27T13:19:18.945Z",
  "window": {
   "from": "2026-01-01T00:00:00Z",
   "to": "2026-12-31T23:59:59Z"
@@ -9,8 +9,8 @@
    "contract": "0xe731dfadbff20542e10d09d26fc71445c70d4232",
    "source": "etherscan-v2",
    "fromBlock": 24136053,
-   "lastBlock": 26719660,
-   "lastBlockTime": "2026-12-27T05:43:35.000Z",
+   "lastBlock": 26721895,
+   "lastBlockTime": "2026-12-27T13:14:47.000Z",
    "complete": false,
    "firstEvent": {
     "ts": 1778735771,
@@ -21,7 +21,7 @@
    "events": 819,
    "legacyEvents": 0,
    "completeness": {
-    "atBlock": 26719660,
+    "atBlock": 26721895,
     "bountyCounter": 58,
     "bountyCreatedEvents": 58,
     "bountyIdsMissing": [],
@@ -35,8 +35,8 @@
    "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
    "source": "etherscan-v2",
    "fromBlock": 416593974,
-   "lastBlock": 537065844,
-   "lastBlockTime": "2026-12-27T05:44:45.000Z",
+   "lastBlock": 537154339,
+   "lastBlockTime": "2026-12-27T13:16:21.000Z",
    "complete": false,
    "firstEvent": {
     "ts": 1768937835,
@@ -44,24 +44,24 @@
     "tx": "0xf65e17d7a5074eb7cd03dae833fc45e18efb4b1930466ab63ce477d8b5b46fab",
     "name": "BountyCreated"
    },
-   "events": 1445,
+   "events": 1446,
    "legacyEvents": 25,
    "completeness": {
-    "atBlock": 537065844,
+    "atBlock": 537154339,
     "bountyCounter": 172,
     "bountyCreatedEvents": 172,
     "bountyIdsMissing": [],
-    "claimCounter": 783,
-    "claimCreatedEvents": 782,
+    "claimCounter": 784,
+    "claimCreatedEvents": 783,
     "claimIdsMissing": [],
     "ok": true
    },
    "crossCheck": {
     "source": "rpc:arb1.arbitrum.io",
     "fromBlock": 416593974,
-    "toBlock": 537065844,
-    "primary": 1445,
-    "secondary": 1445,
+    "toBlock": 537154339,
+    "primary": 1446,
+    "secondary": 1446,
     "ok": true
    }
   },
@@ -69,8 +69,8 @@
    "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
    "source": "rpc:base.gateway.tenderly.co",
    "fromBlock": 40218127,
-   "lastBlock": 75799881,
-   "lastBlockTime": "2026-12-27T05:45:51.000Z",
+   "lastBlock": 75935338,
+   "lastBlockTime": "2026-12-27T13:17:23.000Z",
    "complete": false,
    "firstEvent": {
     "ts": 1768930349,
@@ -78,32 +78,32 @@
     "tx": "0x820316aaa715e7f89bcc6f2e3c03c04fd166bc63f7040b62f6b442874562ac75",
     "name": "BountyCreated"
    },
-   "events": 9075,
+   "events": 9109,
    "legacyEvents": 165,
    "completeness": {
-    "atBlock": 75799881,
+    "atBlock": 75935338,
     "bountyCounter": 653,
     "bountyCreatedEvents": 653,
     "bountyIdsMissing": [],
-    "claimCounter": 6096,
-    "claimCreatedEvents": 6095,
+    "claimCounter": 6128,
+    "claimCreatedEvents": 6127,
     "claimIdsMissing": [],
     "ok": true
    }
   }
  },
  "totals": {
-  "wallets": 1862,
+  "wallets": 1865,
   "bountiesPosted": 898,
   "openBounties": 749,
   "ethPostedWei": "19073716071696163745",
   "joins": 723,
   "bountiesWithContributors": 361,
   "ethJoinedWei": "8299977663316425808",
-  "claimsSubmitted": 7457,
-  "claimsAccepted": 564,
-  "ethPaidOutWei": "13960133562089234048",
-  "feesWei": "357952142617672667",
+  "claimsSubmitted": 7490,
+  "claimsAccepted": 565,
+  "ethPaidOutWei": "13963546062089234048",
+  "feesWei": "358039642617672667",
   "bountiesCancelled": 215,
   "votingRounds": 283,
   "votesCast": 271,
@@ -128,14 +128,14 @@
    "cashedOutWei": "13642124100000000000"
   },
   "arbitrum": {
-   "wallets": 349,
+   "wallets": 350,
    "bountiesPosted": 175,
    "openBounties": 154,
    "ethPostedWei": "1607337000000000000",
    "joins": 62,
    "bountiesWithContributors": 45,
    "ethJoinedWei": "1767844000000000000",
-   "claimsSubmitted": 798,
+   "claimsSubmitted": 799,
    "claimsAccepted": 126,
    "ethPaidOutWei": "2957302725000000000",
    "feesWei": "75828275000000000",
@@ -145,17 +145,17 @@
    "cashedOutWei": "3289416250000000000"
   },
   "base": {
-   "wallets": 1620,
+   "wallets": 1623,
    "bountiesPosted": 665,
    "openBounties": 542,
    "ethPostedWei": "5786088862181686715",
    "joins": 552,
    "bountiesWithContributors": 284,
    "ethJoinedWei": "3514340663316425808",
-   "claimsSubmitted": 6219,
-   "claimsAccepted": 402,
-   "ethPaidOutWei": "6412644912089234048",
-   "feesWei": "164426792617672667",
+   "claimsSubmitted": 6251,
+   "claimsAccepted": 403,
+   "ethPaidOutWei": "6416057412089234048",
+   "feesWei": "164514292617672667",
    "bountiesCancelled": 157,
    "votingRounds": 220,
    "votesCast": 216,
@@ -303,11 +303,11 @@
   },
   "2026-12": {
    "BountyCreated": 80,
-   "ClaimCreated": 1344,
+   "ClaimCreated": 1377,
    "RefundClaimed": 3,
    "Withdrawal": 82,
-   "ClaimAccepted": 65,
-   "VotingResolved": 25,
+   "ClaimAccepted": 66,
+   "VotingResolved": 26,
    "VotingStarted": 26,
    "VoteCast": 34,
    "BountyCancelled": 15,
@@ -550,6 +550,7 @@
    "3705000000000000",
    "3607500000000000",
    "3510000000000000",
+   "3412500000000000",
    "3412500000000000",
    "3412500000000000",
    "3217500000000000",
@@ -852,7 +853,7 @@
   ],
   "claims": [
    "131",
-   "99",
+   "100",
    "90",
    "87",
    "80",
@@ -941,9 +942,9 @@
    "17",
    "17",
    "17",
+   "17",
    "16",
    "16",
-   "16",
    "15",
    "15",
    "15",
@@ -996,6 +997,7 @@
    "12",
    "12",
    "12",
+   "12",
    "11",
    "11",
    "11",
@@ -1012,6 +1014,7 @@
    "11",
    "11",
    "11",
+   "11",
    "10",
    "10",
    "10",
@@ -1147,6 +1150,7 @@
    "6",
    "6",
    "6",
+   "6",
    "5",
    "5",
    "5",
@@ -1305,7 +1309,8 @@
    "4",
    "4",
    "4",
-   "3",
+   "4",
+   "4",
    "3",
    "3",
    "3",
@@ -1438,8 +1443,6 @@
    "3",
    "3",
    "3",
-   "2",
-   "2",
    "2",
    "2",
    "2",
@@ -1676,6 +1679,7 @@
    "2",
    "2",
    "2",
+   "1",
    "1",
    "1",
    "1",
@@ -2776,7 +2780,7 @@
  "archetypes": {
   "patron": 242,
   "degen": 54,
-  "hunter": 1565,
+  "hunter": 1568,
   "juror": 1
  },
  "ruleChecks": {
@@ -2844,20 +2848,20 @@
     "of": 552
    },
    "payoutPlusFeeIsPot": {
-    "ok": 401,
-    "of": 401
+    "ok": 402,
+    "of": 402
    },
    "feeIs2_5Percent": {
-    "ok": 401,
-    "of": 401
+    "ok": 402,
+    "of": 402
    },
    "issuerRefundIsOwnStake": {
     "ok": 154,
     "of": 154
    },
    "voteRule": {
-    "ok": 216,
-    "of": 216
+    "ok": 217,
+    "of": 217
    },
    "voteTies": 0
   }
@@ -3443,7 +3447,7 @@
    },
    {
     "address": "0x45c94696330e6f730c59f378821e19e6a0730932",
-    "value": "99",
+    "value": "100",
     "count": 2
    },
    {

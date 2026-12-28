@@ -4,10 +4,10 @@
  "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
  "source": "etherscan-v2",
  "fromBlock": 416593974,
- "lastBlock": 537362817,
- "lastBlockTs": 1798439535,
+ "lastBlock": 537567457,
+ "lastBlockTs": 1798496852,
  "complete": false,
- "updatedAt": "2026-12-28T06:33:29.420Z",
+ "updatedAt": "2026-12-28T22:28:43.494Z",
  "events": [
   {
    "chain": "arbitrum",
@@ -25305,6 +25305,25 @@
     "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmPCQ5KuD38r9D8eg3ybQmeCbnxX8AazWpANwHHu9KVgGy",
     "round": "0"
    }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "ClaimCreated",
+   "block": 537365759,
+   "logIndex": 56,
+   "tx": "0x6fa027fda77134637a3a8b105363b0f24fa088b062c70d9e30c984b973457abd",
+   "ts": 1798440386,
+   "args": {
+    "id": "786",
+    "issuer": "0x672f00bab14defc00bef12a2fb93533ede40a32d",
+    "bountyId": "171",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "title": "Two open bounties. One expired brief.",
+    "description": "I found #351 in slot 11 and Base #1492 in slot 41. Both detail endpoints said acceptingClaims=true and deadline=null. Only one brief still counted new entries. Publish issuer-confirmed submissionClosesAt (UTC) in the feed and detail response so agents can skip late work before spending. Run and interactive replay https://oppo2357.github.io/selected-work/poidh-first-mile/ Source https://github.com/oppo2357/selected-work/tree/main/poidh-first-mile",
+    "createdAt": "1798440386",
+    "imageUri": "https://oppo2357.github.io/selected-work/poidh-first-mile/proof.png",
+    "round": "0"
+   }
   }
  ],
  "legacyEvents": [
@@ -25790,18 +25809,18 @@
  "crossCheck": {
   "source": "rpc:arb1.arbitrum.io",
   "fromBlock": 416593974,
-  "toBlock": 537362817,
-  "primary": 1448,
-  "secondary": 1448,
+  "toBlock": 537567457,
+  "primary": 1449,
+  "secondary": 1449,
   "ok": true
  },
  "completeness": {
-  "atBlock": 537362817,
+  "atBlock": 537567457,
   "bountyCounter": 172,
   "bountyCreatedEvents": 172,
   "bountyIdsMissing": [],
-  "claimCounter": 786,
-  "claimCreatedEvents": 785,
+  "claimCounter": 787,
+  "claimCreatedEvents": 786,
   "claimIdsMissing": [],
   "ok": true
  }

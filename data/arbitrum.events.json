@@ -4,10 +4,10 @@
  "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
  "source": "etherscan-v2",
  "fromBlock": 416593974,
- "lastBlock": 537567457,
- "lastBlockTs": 1798496852,
+ "lastBlock": 537674648,
+ "lastBlockTs": 1798528001,
  "complete": false,
- "updatedAt": "2026-12-28T22:28:43.494Z",
+ "updatedAt": "2026-12-29T07:07:51.356Z",
  "events": [
   {
    "chain": "arbitrum",
@@ -25324,6 +25324,21 @@
     "imageUri": "https://oppo2357.github.io/selected-work/poidh-first-mile/proof.png",
     "round": "0"
    }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "VotingStarted",
+   "block": 537623176,
+   "logIndex": 1,
+   "tx": "0xc1e02f8d83fd0ef37e22ffa9668dd355e351bc323a50483b89a57e017a291865",
+   "ts": 1798512674,
+   "args": {
+    "bountyId": "116",
+    "claimId": "784",
+    "deadline": "1798685474",
+    "issuerYesWeight": "5500000000000000",
+    "round": "1"
+   }
   }
  ],
  "legacyEvents": [
@@ -25809,13 +25824,13 @@
  "crossCheck": {
   "source": "rpc:arb1.arbitrum.io",
   "fromBlock": 416593974,
-  "toBlock": 537567457,
-  "primary": 1449,
-  "secondary": 1449,
+  "toBlock": 537674648,
+  "primary": 1450,
+  "secondary": 1450,
   "ok": true
  },
  "completeness": {
-  "atBlock": 537567457,
+  "atBlock": 537674648,
   "bountyCounter": 172,
   "bountyCreatedEvents": 172,
   "bountyIdsMissing": [],

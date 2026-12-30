@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-29T20:02:24.126Z",
+ "generatedAt": "2026-12-30T06:32:25.333Z",
  "source": "https://poidh.xyz/account/{address}/data",
  "scope": "v3, v2 and interim contracts on Ethereum, Arbitrum and Base; items created 2026-01-01..2026-12-31 UTC and no later than each chain's snapshot block",
  "snapshotCutoff": {
-  "mainnet": "2026-12-29T19:55:35.000Z",
-  "arbitrum": "2026-12-29T19:56:51.000Z",
-  "base": "2026-12-29T19:57:53.000Z"
+  "mainnet": "2026-12-30T06:25:23.000Z",
+  "arbitrum": "2026-12-30T06:26:47.000Z",
+  "base": "2026-12-30T06:27:45.000Z"
  },
  "wallets": 50,
  "walletsFetched": 50,
@@ -461,7 +461,7 @@
   },
   {
    "address": "0x2481e29895b43e87e547a50fb0bb5aa1e70585eb",
-   "eventCount": 132,
+   "eventCount": 134,
    "allMatch": false,
    "fields": {
     "posted": {
@@ -479,8 +479,8 @@
      "onlyTheirs": []
     },
     "claimsSubmitted": {
-     "ours": 91,
-     "theirs": 90,
+     "ours": 93,
+     "theirs": 92,
      "match": false,
      "onlyOurs": [
       "base:5485"
@@ -1325,7 +1325,7 @@
   },
   {
    "address": "0x9e6c590252af9ebb8c97c962e1fade65e5f23901",
-   "eventCount": 60,
+   "eventCount": 61,
    "allMatch": true,
    "fields": {
     "posted": {
@@ -1343,8 +1343,8 @@
      "onlyTheirs": []
     },
     "claimsSubmitted": {
-     "ours": 48,
-     "theirs": 48,
+     "ours": 49,
+     "theirs": 49,
      "match": true,
      "onlyOurs": [],
      "onlyTheirs": []
@@ -2182,6 +2182,59 @@
    "differences": []
   },
   {
+   "address": "0x8f2d6752254fb6d25431b21469aa413a2362954e",
+   "eventCount": 43,
+   "allMatch": false,
+   "fields": {
+    "posted": {
+     "ours": 0,
+     "theirs": 0,
+     "match": true,
+     "onlyOurs": [],
+     "onlyTheirs": []
+    },
+    "funded": {
+     "ours": 0,
+     "theirs": 0,
+     "match": true,
+     "onlyOurs": [],
+     "onlyTheirs": []
+    },
+    "claimsSubmitted": {
+     "ours": 39,
+     "theirs": 38,
+     "match": false,
+     "onlyOurs": [
+      "arbitrum:479"
+     ],
+     "onlyTheirs": []
+    },
+    "claimsWon": {
+     "ours": 2,
+     "theirs": 2,
+     "match": true,
+     "onlyOurs": [],
+     "onlyTheirs": []
+    },
+    "fundedEthWei": {
+     "ours": "0",
+     "theirs": "0",
+     "match": true
+    }
+   },
+   "differences": [
+    {
+     "field": "claimsSubmitted",
+     "item": "arbitrum:479",
+     "side": "onchain_only",
+     "reason": "not_listed_on_poidh_xyz",
+     "tx": "0x491d57023a4573f26d3c72273ee961724a4a69e0eb6c6fb86dac635fef9dcbe3",
+     "txUrl": "https://arbiscan.io/tx/0x491d57023a4573f26d3c72273ee961724a4a69e0eb6c6fb86dac635fef9dcbe3",
+     "poidhUrl": "https://poidh.xyz/arbitrum/bounty/296"
+    }
+   ]
+  },
+  {
    "address": "0x6e9cbbc2de389e41db1fa7fed477bc1842fcf766",
    "eventCount": 43,
    "allMatch": false,
@@ -2579,59 +2632,6 @@
     }
    },
    "differences": []
-  },
-  {
-   "address": "0x8f2d6752254fb6d25431b21469aa413a2362954e",
-   "eventCount": 42,
-   "allMatch": false,
-   "fields": {
-    "posted": {
-     "ours": 0,
-     "theirs": 0,
-     "match": true,
-     "onlyOurs": [],
-     "onlyTheirs": []
-    },
-    "funded": {
-     "ours": 0,
-     "theirs": 0,
-     "match": true,
-     "onlyOurs": [],
-     "onlyTheirs": []
-    },
-    "claimsSubmitted": {
-     "ours": 38,
-     "theirs": 37,
-     "match": false,
-     "onlyOurs": [
-      "arbitrum:479"
-     ],
-     "onlyTheirs": []
-    },
-    "claimsWon": {
-     "ours": 2,
-     "theirs": 2,
-     "match": true,
-     "onlyOurs": [],
-     "onlyTheirs": []
-    },
-    "fundedEthWei": {
-     "ours": "0",
-     "theirs": "0",
-     "match": true
-    }
-   },
-   "differences": [
-    {
-     "field": "claimsSubmitted",
-     "item": "arbitrum:479",
-     "side": "onchain_only",
-     "reason": "not_listed_on_poidh_xyz",
-     "tx": "0x491d57023a4573f26d3c72273ee961724a4a69e0eb6c6fb86dac635fef9dcbe3",
-     "txUrl": "https://arbiscan.io/tx/0x491d57023a4573f26d3c72273ee961724a4a69e0eb6c6fb86dac635fef9dcbe3",
-     "poidhUrl": "https://poidh.xyz/arbitrum/bounty/296"
-    }
-   ]
   },
   {
    "address": "0xdf5a944221ca0590a70d9754bcb78e0bef9cdac2",

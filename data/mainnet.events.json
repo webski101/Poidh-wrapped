@@ -4,10 +4,10 @@
  "contract": "0xe731dfadbff20542e10d09d26fc71445c70d4232",
  "source": "etherscan-v2",
  "fromBlock": 24136053,
- "lastBlock": 26741313,
- "lastBlockTs": 1798611923,
+ "lastBlock": 26745206,
+ "lastBlockTs": 1798658975,
  "complete": false,
- "updatedAt": "2026-12-30T06:27:55.531Z",
+ "updatedAt": "2026-12-30T19:32:06.407Z",
  "events": [
   {
    "chain": "mainnet",
@@ -14210,6 +14210,51 @@
     "user": "0xe2fd6f0b8c0fc0999ac2a36f67c07e6fb1068926",
     "amount": "80000000000000000"
    }
+  },
+  {
+   "chain": "mainnet",
+   "name": "RefundClaimed",
+   "block": 26744026,
+   "logIndex": 1175,
+   "tx": "0xd0988da396bcb4bedbc2914c93a5eeab732c1d435f5c84b461d8d21894d2c005",
+   "ts": 1798644671,
+   "args": {
+    "bountyId": "28",
+    "participant": "0x4200ac338555e25b20c8fe82ac02a5c8d4e5a5b4",
+    "amount": "2500000000000000",
+    "round": "0"
+   }
+  },
+  {
+   "chain": "mainnet",
+   "name": "Withdrawal",
+   "block": 26744029,
+   "logIndex": 408,
+   "tx": "0x735ff40837d5619c17197797853675d284628411963fc9c0b399ac75bc3df939",
+   "ts": 1798644707,
+   "args": {
+    "user": "0x4200ac338555e25b20c8fe82ac02a5c8d4e5a5b4",
+    "amount": "2500000000000000"
+   }
+  },
+  {
+   "chain": "mainnet",
+   "name": "ClaimCreated",
+   "block": 26744091,
+   "logIndex": 312,
+   "tx": "0xb26900676afeee694279c18b8e939a632cd4e307bee6b7b00541e6774a4ca8c9",
+   "ts": 1798645451,
+   "args": {
+    "id": "442",
+    "issuer": "0x37c2495678224fd36cea01b19fa1640908b98991",
+    "bountyId": "53",
+    "bountyIssuer": "0x4200ac338555e25b20c8fe82ac02a5c8d4e5a5b4",
+    "title": "The Last Ferry of 2026",
+    "description": "A crossing for one small sound and one sentence. I built illustrated tickets so the stories can travel together. https://poidh.xyz/base/bounty/1644 · https://breakout-rounds.run402.com/ferry.html",
+    "createdAt": "1798645451",
+    "imageUri": "https://breakout-rounds.run402.com/ferry-ticket.png",
+    "round": "0"
+   }
   }
  ],
  "legacyEvents": [],
@@ -14218,12 +14263,12 @@
   "claimCreated": 0
  },
  "completeness": {
-  "atBlock": 26741313,
+  "atBlock": 26745206,
   "bountyCounter": 58,
   "bountyCreatedEvents": 58,
   "bountyIdsMissing": [],
-  "claimCounter": 442,
-  "claimCreatedEvents": 441,
+  "claimCounter": 443,
+  "claimCreatedEvents": 442,
   "claimIdsMissing": [],
   "ok": true
  }

@@ -4,10 +4,10 @@
  "contract": "0xe731dfadbff20542e10d09d26fc71445c70d4232",
  "source": "etherscan-v2",
  "fromBlock": 24136053,
- "lastBlock": 26748435,
- "lastBlockTs": 1798697987,
+ "lastBlock": 26752448,
+ "lastBlockTs": 1798746527,
  "complete": false,
- "updatedAt": "2026-12-31T06:22:22.018Z",
+ "updatedAt": "2026-12-31T19:51:20.192Z",
  "events": [
   {
    "chain": "mainnet",
@@ -14274,6 +14274,25 @@
     "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmUhSsnH5hYbmTLkr1jbuMXAAHqVJsy39tyG8NjCpM7Brj",
     "round": "0"
    }
+  },
+  {
+   "chain": "mainnet",
+   "name": "ClaimCreated",
+   "block": 26749121,
+   "logIndex": 305,
+   "tx": "0xa9af2ad886133c6ec34eccdad99ad3507361d746fcdd10e13955e28ff32d892d",
+   "ts": 1798706291,
+   "args": {
+    "id": "444",
+    "issuer": "0xf6455398289eb4d8b11f18aac4f8f8ab59eacf4e",
+    "bountyId": "53",
+    "bountyIssuer": "0x4200ac338555e25b20c8fe82ac02a5c8d4e5a5b4",
+    "title": "My Entry for Best Bounty (December 2026)",
+    "description": "I created many bounties in December, and this one is my favourite. It received 17 transactions and a great response from many people. I feel happy when people join my bounties, so I will keep creating more.\n\nMy bounty link: \nhttps://poidh.xyz/base/bounty/1605\n\n",
+    "createdAt": "1798706291",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmUz6hFKMFE1TuUjZ5utEjrWn8DvTecc9Fv2Y7byKNX2he",
+    "round": "0"
+   }
   }
  ],
  "legacyEvents": [],
@@ -14282,12 +14301,12 @@
   "claimCreated": 0
  },
  "completeness": {
-  "atBlock": 26748435,
+  "atBlock": 26752448,
   "bountyCounter": 58,
   "bountyCreatedEvents": 58,
   "bountyIdsMissing": [],
-  "claimCounter": 444,
-  "claimCreatedEvents": 443,
+  "claimCounter": 445,
+  "claimCreatedEvents": 444,
   "claimIdsMissing": [],
   "ok": true
  }

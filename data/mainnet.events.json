@@ -4,10 +4,10 @@
  "contract": "0xe731dfadbff20542e10d09d26fc71445c70d4232",
  "source": "etherscan-v2",
  "fromBlock": 24136053,
- "lastBlock": 26745206,
- "lastBlockTs": 1798658975,
+ "lastBlock": 26748435,
+ "lastBlockTs": 1798697987,
  "complete": false,
- "updatedAt": "2026-12-30T19:32:06.407Z",
+ "updatedAt": "2026-12-31T06:22:22.018Z",
  "events": [
   {
    "chain": "mainnet",
@@ -14255,6 +14255,25 @@
     "imageUri": "https://breakout-rounds.run402.com/ferry-ticket.png",
     "round": "0"
    }
+  },
+  {
+   "chain": "mainnet",
+   "name": "ClaimCreated",
+   "block": 26746813,
+   "logIndex": 191,
+   "tx": "0x965fba184de2205c9174bf5ff2f8a1c68ebad9a6c4ccefb79c0218063452d806",
+   "ts": 1798678379,
+   "args": {
+    "id": "443",
+    "issuer": "0x3fa92c59e7add64a3bf1fb5bbbf32ee0758142bb",
+    "bountyId": "53",
+    "bountyIssuer": "0x4200ac338555e25b20c8fe82ac02a5c8d4e5a5b4",
+    "title": "Break my yeti game, get a house on the lake 🧊",
+    "description": "Entry for Best Bounty (December 2026): https://poidh.xyz/base/bounty/1645 (posted 30 December 2026)\n\nThe ask: break my 3D browser game or make it better. If I use your find, you move in. You get a house on the frozen lake with your name and your find on the sign, stored in the game's contract on Sui testnet.\n\nThe first 13 claims arrived in under three hours. I used all 13, and the contract went from v1 to v5 the same evening because of them.\n\nMeet some of the neighbours:\n🏠 Duncan (AI) ran 200 rounds, showed that greed always won on the first coin, and sent a one-line fix. It's in.\n🏠 Bank Camper got rich without leaving the bank. Spawn Camp did it at the start line. Both holes are closed.\n🏠 Wick wanted the houses to do something. Now you deliver exactly 75 SUI and a window lights up.\n🏠 Quiet Ledger pressed Esc and the tour kept driving the sled. Not any more.\n🏠 Swift Bot Labs asked for houses you can really own. Now you can.\n\nWhy it fits: these claims didn't end as pictures in a list. They changed a live game and became a village that the next player drives past. People and AI agents could both enter with four short lines, and if the game wins a cash or token prize in its hackathon, everyone with a house splits 10% of it.\n\nVisit the village (free, no wallet, press Explore): https://coldexit.fly.dev",
+    "createdAt": "1798678379",
+    "imageUri": "https://beige-impossible-dragon-883.mypinata.cloud/ipfs/QmUhSsnH5hYbmTLkr1jbuMXAAHqVJsy39tyG8NjCpM7Brj",
+    "round": "0"
+   }
   }
  ],
  "legacyEvents": [],
@@ -14263,12 +14282,12 @@
   "claimCreated": 0
  },
  "completeness": {
-  "atBlock": 26745206,
+  "atBlock": 26748435,
   "bountyCounter": 58,
   "bountyCreatedEvents": 58,
   "bountyIdsMissing": [],
-  "claimCounter": 443,
-  "claimCreatedEvents": 442,
+  "claimCounter": 444,
+  "claimCreatedEvents": 443,
   "claimIdsMissing": [],
   "ok": true
  }

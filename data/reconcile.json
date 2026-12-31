@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-30T19:36:46.360Z",
+ "generatedAt": "2026-12-31T06:26:44.590Z",
  "source": "https://poidh.xyz/account/{address}/data",
  "scope": "v3, v2 and interim contracts on Ethereum, Arbitrum and Base; items created 2026-01-01..2026-12-31 UTC and no later than each chain's snapshot block",
  "snapshotCutoff": {
-  "mainnet": "2026-12-30T19:29:35.000Z",
-  "arbitrum": "2026-12-30T19:30:57.000Z",
-  "base": "2026-12-30T19:31:56.000Z"
+  "mainnet": "2026-12-31T06:19:47.000Z",
+  "arbitrum": "2026-12-31T06:21:13.000Z",
+  "base": "2026-12-31T06:22:11.000Z"
  },
  "wallets": 50,
  "walletsFetched": 50,
@@ -60,7 +60,7 @@
  "results": [
   {
    "address": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
-   "eventCount": 661,
+   "eventCount": 662,
    "allMatch": false,
    "fields": {
     "posted": {
@@ -471,7 +471,7 @@
   },
   {
    "address": "0x2481e29895b43e87e547a50fb0bb5aa1e70585eb",
-   "eventCount": 136,
+   "eventCount": 137,
    "allMatch": false,
    "fields": {
     "posted": {
@@ -489,8 +489,8 @@
      "onlyTheirs": []
     },
     "claimsSubmitted": {
-     "ours": 95,
-     "theirs": 94,
+     "ours": 96,
+     "theirs": 95,
      "match": false,
      "onlyOurs": [
       "base:5485"
@@ -524,7 +524,7 @@
   },
   {
    "address": "0xd34f10e24ecce7b943aaa859460d7cd5c6e50f60",
-   "eventCount": 113,
+   "eventCount": 114,
    "allMatch": true,
    "fields": {
     "posted": {
@@ -542,8 +542,8 @@
      "onlyTheirs": []
     },
     "claimsSubmitted": {
-     "ours": 87,
-     "theirs": 87,
+     "ours": 88,
+     "theirs": 88,
      "match": true,
      "onlyOurs": [],
      "onlyTheirs": []
@@ -1841,7 +1841,7 @@
   },
   {
    "address": "0x3fa92c59e7add64a3bf1fb5bbbf32ee0758142bb",
-   "eventCount": 51,
+   "eventCount": 52,
    "allMatch": true,
    "fields": {
     "posted": {
@@ -1859,8 +1859,8 @@
      "onlyTheirs": []
     },
     "claimsSubmitted": {
-     "ours": 39,
-     "theirs": 39,
+     "ours": 40,
+     "theirs": 40,
      "match": true,
      "onlyOurs": [],
      "onlyTheirs": []

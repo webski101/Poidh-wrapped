@@ -4,10 +4,10 @@
  "contract": "0x5555fa783936c260f77385b4e153b9725fef1719",
  "source": "etherscan-v2",
  "fromBlock": 416593974,
- "lastBlock": 538140177,
- "lastBlockTs": 1798659057,
+ "lastBlock": 538277533,
+ "lastBlockTs": 1798698073,
  "complete": false,
- "updatedAt": "2026-12-30T19:32:08.294Z",
+ "updatedAt": "2026-12-31T06:22:23.541Z",
  "events": [
   {
    "chain": "arbitrum",
@@ -25339,6 +25339,24 @@
     "issuerYesWeight": "5500000000000000",
     "round": "1"
    }
+  },
+  {
+   "chain": "arbitrum",
+   "name": "ClaimAccepted",
+   "block": 538262343,
+   "logIndex": 2,
+   "tx": "0x4e080ac55011a8f444e8472731ed42c22a1d4ae7e9f570a90a92b310222060e7",
+   "ts": 1798693608,
+   "args": {
+    "bountyId": "171",
+    "claimId": "777",
+    "claimIssuer": "0x81e58307f38d088f5e722db4020943883d01c454",
+    "bountyIssuer": "0x10fc964ef70c8467cd8c53e9ed9347422adf96a8",
+    "bountyAmount": "2000000000000000",
+    "payout": "1950000000000000",
+    "fee": "50000000000000",
+    "round": "0"
+   }
   }
  ],
  "legacyEvents": [
@@ -25824,13 +25842,13 @@
  "crossCheck": {
   "source": "rpc:arb1.arbitrum.io",
   "fromBlock": 416593974,
-  "toBlock": 538140177,
-  "primary": 1450,
-  "secondary": 1450,
+  "toBlock": 538277533,
+  "primary": 1451,
+  "secondary": 1451,
   "ok": true
  },
  "completeness": {
-  "atBlock": 538140177,
+  "atBlock": 538277533,
   "bountyCounter": 172,
   "bountyCreatedEvents": 172,
   "bountyIdsMissing": [],
